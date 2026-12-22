@@ -63,3 +63,35 @@ title: 網路基礎 + Web 安全 + 逆向工程
 - [Lesson 34：動態分析（gdb 下斷點、改暫存器）](lessons/unit7-lesson5.html)
 - [Lesson 35：crackme 練習（找密碼比對、patch 跳轉）](lessons/unit7-lesson6.html)
 - [Lesson 36：加密 exe 實戰（連網驗證怎麼看）](lessons/unit7-lesson7.html)
+
+### 第八單元：Pwn 基礎
+
+- [Lesson 37：Pwn 是什麼（記憶體漏洞、pwntools 環境）](lessons/unit8-lesson1.html)
+- [Lesson 38：Stack 與 return address（函式呼叫怎麼存返回位置）](lessons/unit8-lesson2.html)
+- [Lesson 39：Buffer overflow 入門（ret2win 實作）](lessons/unit8-lesson3.html)
+- [Lesson 40：保護機制（canary、NX、PIE、ASLR、RELRO）](lessons/unit8-lesson4.html)
+- [Lesson 41：Format string 漏洞（%x 洩漏、%n 寫入）](lessons/unit8-lesson5.html)
+- [Lesson 42：ROP 入門（gadget、ret2libc 概念）](lessons/unit8-lesson6.html)
+
+### 第九單元：Crypto 基礎
+
+- [Lesson 43：編碼不是加密（Base64、hex、ROT13）](lessons/unit9-lesson1.html)
+- [Lesson 44：古典密碼與 XOR（Caesar、Vigenère、單字節 XOR 爆破）](lessons/unit9-lesson2.html)
+- [Lesson 45：Hash 與密碼爆破（MD5/SHA、john、hashcat 概念）](lessons/unit9-lesson3.html)
+- [Lesson 46：RSA 基礎（質數、模運算、小 e 攻擊概念）](lessons/unit9-lesson4.html)
+- [Lesson 47：對稱加密與模式弱點（AES、ECB 洩漏、padding oracle 概念）](lessons/unit9-lesson5.html)
+
+### 第十單元：Forensics 基礎
+
+- [Lesson 48：檔案鑑識入門（file、strings、exiftool、binwalk）](lessons/unit10-lesson1.html)
+- [Lesson 49：圖片隱寫（LSB、steghide、zsteg）](lessons/unit10-lesson2.html)
+- [Lesson 50：封包分析（Wireshark、tshark、追蹤串流）](lessons/unit10-lesson3.html)
+- [Lesson 51：Log 分析（找異常登入、時間線）](lessons/unit10-lesson4.html)
+- [Lesson 52：記憶體與磁碟鑑識概念（Volatility 入門）](lessons/unit10-lesson5.html)
+
+### 第十一單元：Misc 基礎
+
+- [Lesson 53：OSINT 基礎（公開資訊搜集、圖片定位概念）](lessons/unit11-lesson1.html)
+- [Lesson 54：資料格式雜題（QR code、JSON、條碼、音訊頻譜）](lessons/unit11-lesson2.html)
+- [Lesson 55：Python 腳本解雜題（自動化處理、連線互動）](lessons/unit11-lesson3.html)
+- [Lesson 56：Jail 逃逸概念（Python jail、受限環境繞過）](lessons/unit11-lesson4.html)
