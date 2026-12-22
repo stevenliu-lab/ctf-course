@@ -39,4 +39,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，用 `diff` 比對兩
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 9 SSH 金鑰與網路基礎](unit2-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 11 排程任務、腳本與 PIN 爆破 →](unit2-lesson6.html)

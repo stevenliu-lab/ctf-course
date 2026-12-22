@@ -55,4 +55,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，嘗試用 vim/less/a
 
 > 建議學習節奏：每段概念先動手練習指令範例，再完成概念驗證題，最後挑戰對應 Bandit 關卡。卡住時先看提示一，仍無法解決再看提示二，最後參考摺疊區的解答方向，但不要直接複製 Bandit 密碼。
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 13 Git 基礎操作](unit2-lesson8.html) | [回課程目錄](../index.html) | [下一課：Lesson 15 HTTP 請求與回應 →](unit3-lesson1.html)

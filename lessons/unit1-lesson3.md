@@ -64,4 +64,4 @@ nc -zv localhost 22
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 2 子網路 /24 與 DNS](unit1-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 4 Port →](unit1-lesson4.html)

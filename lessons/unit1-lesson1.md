@@ -64,4 +64,4 @@ ping -c 4 192.168.1.1
 
 ---
 
-[← 回課程目錄](../index.html)
+[回課程目錄](../index.html) | [下一課：Lesson 2 子網路 /24 與 DNS →](unit1-lesson2.html)

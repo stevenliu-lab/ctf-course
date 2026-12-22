@@ -77,4 +77,4 @@ curl -u 'natas26:<你的 Natas 26 密碼>' 'http://natas26.natas.labs.overthewir
 4. `php -r '...'`（需先以 `sudo pacman -S php` 安裝）。
 </details>
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 27 Natas 22-25（PHP 行為）](unit6-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 29 Natas 29-33（Perl / PHP 內部） →](unit6-lesson3.html)

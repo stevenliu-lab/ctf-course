@@ -40,4 +40,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，嘗試以 vim/less �
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 11 排程任務、腳本與 PIN 爆破](unit2-lesson6.html) | [回課程目錄](../index.html) | [下一課：Lesson 13 Git 基礎操作 →](unit2-lesson8.html)

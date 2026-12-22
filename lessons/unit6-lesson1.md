@@ -71,4 +71,4 @@ curl -u 'natas22:<你的 Natas 22 密碼>' 'http://natas22.natas.labs.overthewir
 4. `php`（需先以 `sudo pacman -S php` 安裝）。
 </details>
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 26 SSRF、檔案上傳進階](unit5-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 28 Natas 26-28（反序列化） →](unit6-lesson2.html)

@@ -40,4 +40,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，用 `git log`、`git
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 12 逃脫受限 shell](unit2-lesson7.html) | [回課程目錄](../index.html) | [下一課：Lesson 14 shell escape 脫出受限環境 →](unit2-lesson9.html)

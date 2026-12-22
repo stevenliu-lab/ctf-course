@@ -73,4 +73,4 @@ diff resp1.txt resp2.txt
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 24 XSS](unit5-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 26 SSRF、檔案上傳進階 →](unit5-lesson5.html)

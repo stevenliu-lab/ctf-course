@@ -39,4 +39,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先用 `ls -a` 列�
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 5 綜合實作](unit1-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 7 尋找檔案與判斷類型 →](unit2-lesson2.html)

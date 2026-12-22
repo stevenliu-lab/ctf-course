@@ -81,4 +81,4 @@ curl -s http://example.com | grep -o 'href="[^"]*"'
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 19 用 curl 手動發 HTTP 請求](unit4-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 21 Burp Suite 攔截與修改請求 →](unit4-lesson3.html)

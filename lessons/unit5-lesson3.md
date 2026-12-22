@@ -71,4 +71,4 @@ ss -tuln | grep ':80'
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 23 Session 攻擊](unit5-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 25 越權/IDOR →](unit5-lesson4.html)

@@ -79,4 +79,4 @@ curl -F "file=@/path/to/image.jpg" 'http://localhost:8080/upload'
 - [Natas (OverTheWire)](https://overthewire.org/wargames/natas/)
 - Arch Linux Wiki：[Web security](https://wiki.archlinux.org/title/Security)
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 25 越權/IDOR](unit5-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 27 Natas 22-25（PHP 行為） →](unit6-lesson1.html)

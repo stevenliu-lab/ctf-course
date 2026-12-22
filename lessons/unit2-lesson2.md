@@ -39,4 +39,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先用 `file` 判斷
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 6 特殊檔名與隱藏檔](unit2-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 8 文字處理與編碼 →](unit2-lesson3.html)

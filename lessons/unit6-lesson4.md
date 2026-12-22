@@ -72,4 +72,4 @@ ldd ./program
 4. `objdump -d`（需先以 `sudo pacman -S binutils` 安裝）。
 </details>
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 29 Natas 29-33（Perl / PHP 內部）](unit6-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 31 朋友加密 exe 挑戰 →](unit6-lesson5.html)

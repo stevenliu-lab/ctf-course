@@ -75,4 +75,4 @@ Natas 提示：本處不寫出 Natas 密碼。Natas 4-7 主要考「信任客戶
 
 > 建議學習節奏：每課先閱讀概念並動手練習 Arch Linux 指令範例，再完成概念驗證題，最後挑戰對應 Natas 關卡。卡住時先看提示一，仍無法解決再看提示二，最後參考摺疊區的解答方向，但不要直接複製 Natas 密碼。
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 17 Cookie / Session](unit3-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 19 用 curl 手動發 HTTP 請求 →](unit4-lesson1.html)

@@ -53,4 +53,4 @@ Natas 提示：本處不寫出 Natas 密碼。Natas 0-3 主要考的是「看原
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 15 HTTP 請求與回應](unit3-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 17 Cookie / Session →](unit3-lesson3.html)

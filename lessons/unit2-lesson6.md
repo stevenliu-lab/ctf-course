@@ -43,4 +43,4 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先檢查 crontab �
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 10 比較差異、提權與監聽](unit2-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 12 逃脫受限 shell →](unit2-lesson7.html)

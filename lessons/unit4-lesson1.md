@@ -96,4 +96,4 @@ curl -H "User-Agent: Mozilla/5.0" -i http://example.com
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 18 同源政策 Same-Origin Policy](unit3-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 20 瀏覽器開發者工具看流量 →](unit4-lesson2.html)

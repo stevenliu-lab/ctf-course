@@ -79,4 +79,4 @@ curl -u 'natas14:<你的 Natas 14 密碼>' 'http://natas14.natas.labs.overthewir
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 21 Burp Suite 攔截與修改請求](unit4-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 23 Session 攻擊 →](unit5-lesson2.html)

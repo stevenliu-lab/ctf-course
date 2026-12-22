@@ -55,4 +55,4 @@ Natas 提示：本處不寫出 Natas 密碼。若卡住，先用瀏覽器開發�
 
 ---
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 16 HTTPS/TLS 加密通訊](unit3-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 18 同源政策 Same-Origin Policy →](unit3-lesson4.html)

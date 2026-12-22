@@ -117,4 +117,4 @@ Repeater 適合人工手動修改參數並逐條觀察回應；Intruder 則能�
 
 > 提醒：這些工具僅限用於你有權限測試的系統（如 Natas 練習關卡）。未經授權對他人系統進行滲透測試是違法的。
 
-[← 回課程目錄](../index.html)
+[← 上一課：Lesson 20 瀏覽器開發者工具看流量](unit4-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 22 SQL injection →](unit5-lesson1.html)
