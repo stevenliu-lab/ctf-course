@@ -6,14 +6,15 @@ title: "Lesson 24：XSS（PortSwigger lab）"
 
 ### 1. 概念講解
 
-XSS（Cross-Site Scripting，跨站腳本）是攻擊者在網頁中註入惡意腳本（通常是 JavaScript），當其他使用者瀏覽該網頁時，腳本就在受害者的瀏覽器裡執行。攻擊者因此能竊取 Cookie、冒充受害者操作，或竄改頁面內容。
+XSS（Cross-Site Scripting，跨站腳本）是一種網頁安全漏洞，攻擊者將惡意腳本註入到受信任的網頁中，當其他使用者瀏覽該頁面時，腳本就在受害者的瀏覽器裡執行。攻擊者因此能竊取 Cookie、冒充受害者身分、或竄改頁面內容，甚至進一步控制受害者的瀏覽器。
 
 生活例子：XSS 就像在公共留言板上貼了一張「請將你的家門鑰匙交給隔壁王先生」的便條，並假扮成管理員張貼。不 suspect 的讀者看到便條後，真的把鑰匙交出去，便條張貼者就能開門進屋。網頁上的腳本就是那張便條，受害者的瀏覽器就是那位讀者。
 
-XSS 主要分類：
-- **儲存型 XSS（Stored XSS）**：腳本被儲存在伺服器（如留言、個人檔案），每位瀏覽該頁面的人都會執行。
-- **反射型 XSS（Reflected XSS）**：腳本透過 URL 參數傳遞，伺服器將輸出回頁面，攻擊者誘導受害者點擊惡意連結。
-- **DOM 型 XSS**：腳本完全在瀏覽器端的 JavaScript 處理中執行，伺服器未必參與。
+為什麼會發生 XSS？根本原因在於網頁把使用者輸入的內容，直接當成可執行的程式碼插回頁面，而沒有先做逸出或驗證。瀏覽器無法分辨這段程式碼是網站本身寫的，還是攻擊者偷偷加進去的，於是就聽命執行。攻擊者不需要入侵伺服器，只需要讓受害者造訪一個被竄改的頁面即可。
+
+常見誤解：很多人以為 XSS 只能彈出 alert 視窗，其實 alert 只是測試用的無害載荷，真正的 XSS 可以竊取 session Cookie、發送偽造請求、記錄按鍵，甚至把受害者導向釣魚網站，危險遠大於一個跳窗。另一個誤解是以為只要關掉 JavaScript 就完全安全，但許多網站在無腳本狀態下無法正常運作，且現代攻擊也不一定仰賴 JavaScript。
+
+跟 CTF 的關係：XSS 是 Web 類 CTF 題目中最常見的考點之一。從 PortSwigger Web Security Academy 到 picoCTF，都有大量 XSS 實驗室，考驗發現注入點、繞過過濾器、構造載荷的能力。掌握 XSS 原理，對攻防側的 Web 漏洞分析都非常重要，也是學習更進階用戶端攻擊的基礎。在防禦側，了解 XSS 也能幫助你寫出更安全的程式，避免自己的專案成為別人的練習題。
 
 ### 2. 指令範例（Arch Linux）
 
@@ -23,17 +24,23 @@ XSS 主要分類：
 curl 'http://localhost:8080/search?q=<script>alert(1)</script>'
 ```
 
+這行在看：把一段含有 script 標籤的查詢參數丟給本機伺服器，看網頁會不會把它當成 JavaScript 執行。
+
 使用 curl 並自訂 User-Agent（有時 XSS 能透過標頭觸發）：
 
 ```bash
 curl -A '<img src=x onerror=alert(1)>' 'http://localhost:8080/page'
 ```
 
+這行在看：偽裝瀏覽器識別字串，同時把一個帶 onerror 的 img 標籤當作 User-Agent 傳過去，測試標頭位置能否觸發腳本。
+
 檢查本機是否有網頁伺服器在監聽 80 埠（PortSwigger lab 常以本機伺服器運行）：
 
 ```bash
 ss -tuln | grep ':80'
 ```
+
+這行在看：列出本機所有開啟的網路埠，過濾出 80 號埠，確認有沒有伺服器在監聽，方便接著測試。
 
 ### 3. 講義後作業
 **概念驗證題**
@@ -50,7 +57,7 @@ ss -tuln | grep ':80'
 - PortSwigger：DOM XSS（apprentice 級）— 透過 URL 片段（#）觸發。
 - picoCTF：相關 XSS Web Exploitation 題目。
 
-### 4. 分級提示
+### 4. 分級提示與參考作答
 
 **提示一**：嘗試在輸入欄位插入 `<script>alert(1)</script>` 或 `<img src=x onerror=alert(1)>`，觀察頁面是否把它當成 HTML 執行，還是原樣顯示為文字。
 

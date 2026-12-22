@@ -4,42 +4,53 @@ title: "Lesson 19：用 curl 手動發 HTTP 請求"
 ---
 
 
-### 概念講解
+### 1. 概念講解
 
-HTTP 是瀏覽器與伺服器溝通的語言。當你在瀏覽器網址列輸入網址並按下 Enter，瀏覽器會幫你組好一份「請求」送給伺服器，伺服器再回覆一份「回應」。
+HTTP 是瀏覽器跟伺服器溝通的語言。結論先說：curl 是一個終端機工具，讓你不用瀏覽器，也能自己組織並發送 HTTP 請求，直接跟伺服器對話，看見最原始的請求與回應。
 
-curl 是一個終端機工具，可以讓你**自己寫**請求，不需要瀏覽器幫忙。
+生活例子：點外送。瀏覽器就像外送APP，你在畫面點幾下就下單，APP幫你把訂單格式化好再送給店家；curl 就像你拿紙筆自己寫訂單條，把「要什麼、送哪裡、聯絡電話」每一欄都親自填好，直接交給店家。店家收到訂單條後會回覆一份確認單（就是 HTTP 回應），curl 會把這份回覆原樣印在終端機上，讓你看得一清二楚。
 
-生活例子：點外送。瀏覽器像是外送APP，你點幾下就下單；curl 就像你拿紙筆自己寫訂單條，直接交給店家，每一欄（要什麼、地址、電話）你都自己決定。
+為什麼要學 curl？因為瀏覽器會自動幫你處理很多細節，例如自動加入 Cookie、處理重新導向、渲染網頁，這些自動行為有時會掩蓋伺服器真實的回應。用 curl 發請求，你看到的是沒有被瀏覽器修飾的原始內容，對除錯與滲透測試非常重要。
 
-常見 curl 選項：
-- `-X`：指定方法（GET、POST、PUT、DELETE）。
-- `-d`：發送 POST 資料（表單內容）。
-- `-H`：加入自訂 header（例如 Cookie、Content-Type）。
-- `-b`：帶入 Cookie。
-- `-u`：基本認證（使用者名稱:密碼）。
-- `-i`：顯示回應 header。
-- `-v`：顯示詳細請求與回應過程（偵錯用）。
+常見誤解：以為 curl 跟瀏覽器一樣受「同源政策」限制，其實 curl 不是瀏覽器，不受同源政策約束，可以直接請求任何網域。另外，curl 預設只印出回應內容（body），不印出回應 header，要看 header 需要加上 `-i` 或 `-v` 選項。
 
-### Arch Linux 指令範例
+跟 CTF 的關係：在 Natas 等 Web 關卡中，很多關卡需要你帶認證（`-u`）、發表單資料（`-d`）、攜帶 Cookie（`-b`）或偽裝 Header（`-H`），這些全都可以用 curl 在終端機手動完成。curl 是 Web 滲透測試最基礎、最常用的工具之一，學會它才能進一步使用 Burp Suite 等進階工具。
 
-發送 GET 請求並看回應 header：
+### 2. 指令範例（Arch Linux）
+
+在 Arch Linux 終端機下，可用以下 curl 指令練習手動發送 HTTP 請求：
+
+發送 GET 請求並顯示回應 header：
 
 ```bash
 curl -i https://example.com
 ```
 
-帶認證（Natas 關卡格式）並看詳細過程：
+這一條在取得 `example.com` 的網頁，並把回應的狀態碼與 header 一起印出來。
+
+顯示詳細的請求與回應過程：
 
 ```bash
-curl -u natas8:你的密碼 -v http://natas8.natas.labs.overthewire.org
+curl -v https://example.com
 ```
 
-發送 POST 資料（模擬登入表單）：
+這一條在開啟偵錯模式，讓你看見 curl 發出的請求細節與伺服器的完整回應，適合排除問題。
+
+發送 POST 資料，模擬登入表單：
 
 ```bash
 curl -X POST -d "username=admin&password=1234" http://example.com/login
 ```
+
+這一條在用 POST 方法把表單資料放在請求本體傳給伺服器，模擬提交登入表單。
+
+帶基本認證存取 Natas 關卡：
+
+```bash
+curl -u 'natas8:你的密碼' http://natas8.natas.labs.overthewire.org
+```
+
+這一條在用使用者名稱與密碼進行基本認證，存取需要登入的 Natas 關卡頁面。
 
 帶 Cookie 發請求：
 
@@ -47,13 +58,17 @@ curl -X POST -d "username=admin&password=1234" http://example.com/login
 curl -b "session=abc123" -i http://example.com/profile
 ```
 
-加入自訂 header（例如偽裝瀏覽器）：
+這一條在把名為 session 的 Cookie 帶上請求，讓伺服器辨識你的登入狀態。
+
+加入自訂 Header，偽裝成瀏覽器：
 
 ```bash
 curl -H "User-Agent: Mozilla/5.0" -i http://example.com
 ```
 
-### 作業
+這一條在加上 User-Agent Header，讓伺服器認為請求來自一般瀏覽器而非 curl。
+
+### 3. 講義後作業
 
 #### 概念驗證題
 
@@ -63,23 +78,11 @@ curl -H "User-Agent: Mozilla/5.0" -i http://example.com
 
 提示二：想把資料「寄出去」用 `-d`，只想「讀取」資料用 `-X GET`（或直接省略，因為 curl 預設就是 GET）。
 
-<details>
-<summary>點我查看答案</summary>
-
-`-d` 會把 curl 自動改成 POST 方法，並把資料放在請求本體（body）傳給伺服器，適合提交表單。`-X GET` 明確指定用 GET 方法，資料通常放在網址後面（查詢字串），適合讀取頁面。兩者可搭配，例如用 `-X POST` 與 `-d` 一起發表單。
-</details>
-
 **Q2. 你要查詢 `http://example.com/search?q=ctf` 並且看回應 header，該下什麼 curl 指令？**
 
 提示一：GET 請求可以省略 `-X GET`，直接寫網址即可。
 
 提示二：用 `-i` 可以讓回應包含 header 區塊一起印出來。
-
-<details>
-<summary>點我查看答案</summary>
-
-`curl -i "http://example.com/search?q=ctf"`。若要更詳細也可以加上 `-v`：`curl -iv "http://example.com/search?q=ctf"`。
-</details>
 
 #### Natas 關卡挑戰
 
@@ -93,6 +96,30 @@ curl -H "User-Agent: Mozilla/5.0" -i http://example.com
 - Natas 11：觀察回應中的隱藏資訊，找出 XOR 加密的規律。
 
 > 提示：不會做時先看網頁原始碼與提示文字，不要直接找答案。
+
+### 4. 分級提示與參考作答
+
+**提示一**：`-d` 會讓 curl 自動改用 POST 方法，並把資料放在請求本體（body）傳給伺服器；`-X` 只是指定請求方法，不會附帶本體資料。
+
+**提示二**：`-i` 能讓回應的 header 與內容一起印出；若要更詳細的請求與回應過程，可加上 `-v`。
+
+<details>
+<summary>參考作答（點擊展開，不含 Natas 密碼與完整攻擊答案）</summary>
+
+Q1 答案：`-d` 會把 curl 自動改成 POST 方法，並把資料放在請求本體（body）傳給伺服器，適合提交表單。`-X GET` 明確指定用 GET 方法，資料通常放在網址後面（查詢字串），適合讀取頁面。兩者可搭配，例如用 `-X POST` 與 `-d` 一起發表單。
+
+Q2 答案：`curl -i "http://example.com/search?q=ctf"`。若要更詳細也可以加上 `-v`：`curl -iv "http://example.com/search?q=ctf"`。
+
+Natas 提示：本處不寫出 Natas 密碼。Natas 8-11 主要考驗帶認證請求、POST 表單資料、編碼解碼與弱加密；建議先用瀏覽器看頁面提示，再用 curl 驗證猜測，不要直接找完整答案。
+</details>
+
+### 5. 完成勾選框
+
+- [ ] 第 10 課：curl 手動發請求（Natas 8-11）已完成
+- [ ] Natas 8 完成
+- [ ] Natas 9 完成
+- [ ] Natas 10 完成
+- [ ] Natas 11 完成
 
 ---
 
