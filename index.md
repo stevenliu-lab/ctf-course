@@ -56,6 +56,16 @@ title: 網路基礎 + Web 安全
 - [Lesson 30：Ghidra / 組合語言](lessons/unit6-lesson4.html)
 - [Lesson 31：朋友加密 exe 挑戰](lessons/unit6-lesson5.html)
 
+### 第七單元：逆向工程入門
+
+- [Lesson 32：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）](lessons/unit7-lesson1.html)
+- [Lesson 33：組合語言入門（mov、cmp、jmp、call）](lessons/unit7-lesson2.html)
+- [Lesson 34：ELF / PE 檔案結構（file、strings、objdump）](lessons/unit7-lesson3.html)
+- [Lesson 35：Ghidra 靜態分析（反編譯、找 main、追字串）](lessons/unit7-lesson4.html)
+- [Lesson 36：動態分析（gdb 下斷點、改暫存器）](lessons/unit7-lesson5.html)
+- [Lesson 37：crackme 練習（找密碼比對、patch 跳轉）](lessons/unit7-lesson6.html)
+- [Lesson 38：加密 exe 實戰（連網驗證怎麼看）](lessons/unit7-lesson7.html)
+
 ## 挑戰提示
 
 - [Bandit 分級提示](challenges/bandit.html)

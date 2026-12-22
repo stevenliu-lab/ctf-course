@@ -80,4 +80,4 @@ strings ./friend_encrypted.exe | head -50
 ---
 > 說明：本課程只寫概念與分級提示，不公開任何關卡密碼或完整攻擊答案，請自己破關。所有技術只能用在練習平台和自己有權限的系統上。
 
-[← 上一課：Lesson 30 Ghidra / 組合語言](unit6-lesson4.html) | [回課程目錄](../index.html)
+[← 上一課：Lesson 30 Ghidra / 組合語言](unit6-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 32 程式怎麼跑的 →](unit7-lesson1.html)
