@@ -95,3 +95,7 @@ title: 網路基礎 + Web 安全 + 逆向工程
 - [Lesson 54：資料格式雜題（QR code、JSON、條碼、音訊頻譜）](lessons/unit11-lesson2.html)
 - [Lesson 55：Python 腳本解雜題（自動化處理、連線互動）](lessons/unit11-lesson3.html)
 - [Lesson 56：Jail 逃逸概念（Python jail、受限環境繞過）](lessons/unit11-lesson4.html)
+
+## 進階課程
+
+- [Reverse 逆向工程大綱](advanced/reverse.html)
