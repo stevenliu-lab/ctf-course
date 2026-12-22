@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 11 課：瀏覽器開發者工具看流量"
+title: "Lesson 20：瀏覽器開發者工具看流量"
 ---
 
 

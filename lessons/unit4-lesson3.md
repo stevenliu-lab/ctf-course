@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 12 課：Burp Suite 攔截與修改請求"
+title: "Lesson 21：Burp Suite 攔截與修改請求"
 ---
 
 

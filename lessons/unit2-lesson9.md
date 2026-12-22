@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 9 段：shell escape 脫出受限環境（Bandit 32-33）"
+title: "Lesson 14：shell escape 脫出受限環境（Bandit 32-33）"
 ---
 
 

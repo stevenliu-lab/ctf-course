@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 2 段：尋找檔案與判斷類型（Bandit 4-7）"
+title: "Lesson 7：尋找檔案與判斷類型（Bandit 4-7）"
 ---
 
 

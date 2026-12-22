@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 5 段：比較差異、提權與監聽（Bandit 17-21）"
+title: "Lesson 10：比較差異、提權與監聽（Bandit 17-21）"
 ---
 
 

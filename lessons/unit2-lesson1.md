@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 1 段：特殊檔名與隱藏檔（Bandit 0-4）"
+title: "Lesson 6：特殊檔名與隱藏檔（Bandit 0-4）"
 ---
 
 

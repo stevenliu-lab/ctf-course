@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課二：子網路 /24 與 DNS（同網段判斷、網址轉 IP）"
+title: "Lesson 2：子網路 /24 與 DNS（同網段判斷、網址轉 IP）"
 ---
 
 

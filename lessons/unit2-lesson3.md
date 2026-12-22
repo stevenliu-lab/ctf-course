@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 3 段：文字處理與編碼（Bandit 7-13）"
+title: "Lesson 8：文字處理與編碼（Bandit 7-13）"
 ---
 
 

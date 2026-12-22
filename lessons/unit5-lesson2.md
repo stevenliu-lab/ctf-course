@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 14：Session 攻擊（Natas 18-21）"
+title: "Lesson 23：Session 攻擊（Natas 18-21）"
 ---
 
 

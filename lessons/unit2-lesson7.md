@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 7 段：逃脫受限 shell（Bandit 25-27）"
+title: "Lesson 12：逃脫受限 shell（Bandit 25-27）"
 ---
 
 

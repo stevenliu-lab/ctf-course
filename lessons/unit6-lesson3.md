@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 20：Natas 29-33（Perl / PHP 內部）"
+title: "Lesson 29：Natas 29-33（Perl / PHP 內部）"
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 8 段：Git 基礎操作（Bandit 27-32）"
+title: "Lesson 13：Git 基礎操作（Bandit 27-32）"
 ---
 
 

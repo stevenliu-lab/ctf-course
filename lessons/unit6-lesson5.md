@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 22：朋友加密 exe 挑戰"
+title: "Lesson 31：朋友加密 exe 挑戰"
 ---
 
 

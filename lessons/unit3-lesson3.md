@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 3 課：Cookie / Session（Natas 4-7）"
+title: "Lesson 17：Cookie / Session（Natas 4-7）"
 ---
 
 

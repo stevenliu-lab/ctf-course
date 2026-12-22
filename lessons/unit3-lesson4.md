@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 4 課：同源政策 Same-Origin Policy（Natas 4-7）"
+title: "Lesson 18：同源政策 Same-Origin Policy（Natas 4-7）"
 ---
 
 

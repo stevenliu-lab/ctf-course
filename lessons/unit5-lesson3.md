@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 15：XSS（PortSwigger lab）"
+title: "Lesson 24：XSS（PortSwigger lab）"
 ---
 
 

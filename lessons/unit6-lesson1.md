@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 18：Natas 22-25（PHP 行為）"
+title: "Lesson 27：Natas 22-25（PHP 行為）"
 ---
 
 

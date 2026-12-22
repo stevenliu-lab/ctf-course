@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 6 段：排程任務、腳本與 PIN 爆破（Bandit 21-25）"
+title: "Lesson 11：排程任務、腳本與 PIN 爆破（Bandit 21-25）"
 ---
 
 

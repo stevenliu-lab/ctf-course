@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 13：SQL injection（Natas 14-17）"
+title: "Lesson 22：SQL injection（Natas 14-17）"
 ---
 
 

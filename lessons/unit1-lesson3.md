@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課三：TCP vs UDP（三次握手、可靠 vs 快速）"
+title: "Lesson 3：TCP vs UDP（三次握手、可靠 vs 快速）"
 ---
 
 

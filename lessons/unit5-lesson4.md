@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 16：越權/IDOR（PortSwigger lab）"
+title: "Lesson 25：越權/IDOR（PortSwigger lab）"
 ---
 
 

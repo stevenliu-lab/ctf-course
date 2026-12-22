@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 21：Ghidra / 組合語言"
+title: "Lesson 30：Ghidra / 組合語言"
 ---
 
 

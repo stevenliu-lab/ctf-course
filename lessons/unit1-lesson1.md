@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課一：IP 位址（私有/公開、192.168）"
+title: "Lesson 1：IP 位址（私有/公開、192.168）"
 ---
 
 

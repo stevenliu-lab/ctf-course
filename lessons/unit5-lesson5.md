@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 17：SSRF、檔案上傳進階（PortSwigger lab）"
+title: "Lesson 26：SSRF、檔案上傳進階（PortSwigger lab）"
 ---
 
 

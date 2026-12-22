@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 4 段：SSH 金鑰與網路基礎（Bandit 13-17）"
+title: "Lesson 9：SSH 金鑰與網路基礎（Bandit 13-17）"
 ---
 
 

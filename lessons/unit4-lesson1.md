@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "第 10 課：用 curl 手動發 HTTP 請求"
+title: "Lesson 19：用 curl 手動發 HTTP 請求"
 ---
 
 

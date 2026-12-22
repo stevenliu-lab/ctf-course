@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "課 19：Natas 26-28（反序列化）"
+title: "Lesson 28：Natas 26-28（反序列化）"
 ---
 
 
