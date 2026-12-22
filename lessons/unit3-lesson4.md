@@ -3,7 +3,6 @@ layout: page
 title: "第 4 課：同源政策 Same-Origin Policy（Natas 4-7）"
 ---
 
-# 第 4 課：同源政策 Same-Origin Policy（Natas 4-7）
 
 ## 概念講解
 

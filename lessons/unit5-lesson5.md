@@ -3,7 +3,6 @@ layout: page
 title: "課 17：SSRF、檔案上傳進階（PortSwigger lab）"
 ---
 
-## 課 17：SSRF、檔案上傳進階（PortSwigger lab）
 
 ### 1. 概念講解
 

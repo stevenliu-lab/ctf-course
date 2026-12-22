@@ -3,7 +3,6 @@ layout: page
 title: "第 3 課：Cookie / Session（Natas 4-7）"
 ---
 
-# 第 3 課：Cookie / Session（Natas 4-7）
 
 ## 概念講解
 

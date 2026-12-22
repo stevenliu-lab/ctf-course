@@ -3,7 +3,6 @@ layout: page
 title: "第 9 段：shell escape 脫出受限環境（Bandit 32-33）"
 ---
 
-# 第 9 段：shell escape 脫出受限環境（Bandit 32-33）
 
 ## 概念講解
 shell escape 像是「從遊戲裡跑出來」：有些程式雖然只讓你做有限的動作，但內部呼叫的功能（例如編輯器、分頁器、man 頁面、awk）可以被利用來執行任意指令，從而跳出受限環境、讀取不該讀的檔案或取得更高權限。

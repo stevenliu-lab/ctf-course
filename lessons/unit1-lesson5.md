@@ -3,7 +3,6 @@ layout: page
 title: "課五：綜合實作（串起 IP/子網路/DNS/TCP-UDP/Port，nmap 掃 port 與 Bandit 13-17）"
 ---
 
-## 課五：綜合實作（串起 IP/子網路/DNS/TCP-UDP/Port，nmap 掃 port 與 Bandit 13-17）
 
 ### 1. 概念講解
 

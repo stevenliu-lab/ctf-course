@@ -3,7 +3,6 @@ layout: page
 title: "課 15：XSS（PortSwigger lab）"
 ---
 
-## 課 15：XSS（PortSwigger lab）
 
 ### 1. 概念講解
 

@@ -3,7 +3,6 @@ layout: page
 title: "第 1 課：HTTP 請求與回應（Natas 0-3）"
 ---
 
-# 第 1 課：HTTP 請求與回應（Natas 0-3）
 
 ## 概念講解
 

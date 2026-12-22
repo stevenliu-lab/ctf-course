@@ -3,7 +3,6 @@ layout: page
 title: "課 14：Session 攻擊（Natas 18-21）"
 ---
 
-## 課 14：Session 攻擊（Natas 18-21）
 
 ### 1. 概念講解
 

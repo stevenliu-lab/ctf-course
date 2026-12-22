@@ -3,7 +3,6 @@ layout: page
 title: "第 7 段：逃脫受限 shell（Bandit 25-27）"
 ---
 
-# 第 7 段：逃脫受限 shell（Bandit 25-27）
 
 ## 概念講解
 受限 shell（restricted shell，如 rbash）就像「被鎖在房間裡」，只能執行系統允許的指令，不能自由切換目錄或修改環境變數。但很多程式（例如 vim、less、more、man）內部又能呼叫外部指令，這些就是「窗戶」，可以用來逃出受限環境。

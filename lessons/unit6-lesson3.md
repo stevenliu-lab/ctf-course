@@ -3,7 +3,6 @@ layout: page
 title: "課 20：Natas 29-33（Perl / PHP 內部）"
 ---
 
-## 課 20：Natas 29-33（Perl / PHP 內部）
 
 ### 1. 概念講解
 

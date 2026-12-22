@@ -3,7 +3,6 @@ layout: page
 title: "課三：TCP vs UDP（三次握手、可靠 vs 快速）"
 ---
 
-## 課三：TCP vs UDP（三次握手、可靠 vs 快速）
 
 ### 1. 概念講解
 

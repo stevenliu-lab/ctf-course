@@ -3,7 +3,6 @@ layout: page
 title: "第 10 課：用 curl 手動發 HTTP 請求"
 ---
 
-## 第 10 課：用 curl 手動發 HTTP 請求
 
 ### 概念講解
 

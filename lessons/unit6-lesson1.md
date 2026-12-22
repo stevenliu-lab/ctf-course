@@ -3,7 +3,6 @@ layout: page
 title: "課 18：Natas 22-25（PHP 行為）"
 ---
 
-## 課 18：Natas 22-25（PHP 行為）
 
 ### 1. 概念講解
 

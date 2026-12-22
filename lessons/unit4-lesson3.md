@@ -3,7 +3,6 @@ layout: page
 title: "第 12 課：Burp Suite 攔截與修改請求"
 ---
 
-## 第 12 課：Burp Suite 攔截與修改請求
 
 ### 概念講解
 

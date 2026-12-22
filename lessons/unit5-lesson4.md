@@ -3,7 +3,6 @@ layout: page
 title: "課 16：越權/IDOR（PortSwigger lab）"
 ---
 
-## 課 16：越權/IDOR（PortSwigger lab）
 
 ### 1. 概念講解
 

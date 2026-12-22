@@ -3,7 +3,6 @@ layout: page
 title: "課 13：SQL injection（Natas 14-17）"
 ---
 
-## 課 13：SQL injection（Natas 14-17）
 
 ### 1. 概念講解
 
