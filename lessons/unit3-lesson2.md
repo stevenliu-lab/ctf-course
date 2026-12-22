@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 16：HTTPS/TLS 加密通訊（Natas 0-3）"
+title: "Lesson 16：HTTPS/TLS 加密通訊（Natas 2-3）"
 ---
 
 
@@ -55,9 +55,7 @@ Q2. 瀏覽器網址列出現鎖頭圖示，代表什麼？
 
 #### Natas 關卡挑戰
 
-繼續完成 Natas 0 到 Natas 3，確認所有關卡皆可透過 HTTPS 存取，並留意請求與回應的 header 資訊。
-
-本課只要求完成 Natas 0 到 3。
+完成 Natas 2 到 Natas 3，練習找隱藏檔案、看目錄列表與 robots.txt，取得下一關密碼。
 
 
 ### 4. 分級提示與參考作答
@@ -69,13 +67,13 @@ Q2. 瀏覽器網址列出現鎖頭圖示，代表什麼？
 <details><summary>參考作答（點擊展開，不含 Natas 密碼）</summary>
 Q1 答案：B。HTTPS 在 HTTP 基礎上加上 TLS 加密，防止內容被竊聽與竄改。
 Q2 答案：該網站正使用 HTTPS 加密連線，且伺服器憑證經過驗證（出現鎖頭圖示）。
-Natas 提示：本處不寫出 Natas 密碼。Natas 0-3 主要考的是「看原始碼與尋找隱藏資源」，與 HTTP/HTTPS 是否加密無關，請專注於 HTML 原始碼與隱藏檔案。
+Natas 提示：本處不寫出 Natas 密碼。Natas 2-3 主要考的是「尋找隱藏資源」，與 HTTP/HTTPS 是否加密無關，請專注於 HTML 原始碼與隱藏檔案。
 </details>
 
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 16 HTTPS/TLS 加密通訊（Natas 0-3）已完成
+- [ ] Lesson 16 HTTPS/TLS 加密通訊（Natas 2-3）已完成
 
 ---
 

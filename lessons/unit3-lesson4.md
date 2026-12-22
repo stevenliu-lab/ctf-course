@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 18：同源政策 Same-Origin Policy（Natas 4-7）"
+title: "Lesson 18：同源政策 Same-Origin Policy（Natas 6-7）"
 ---
 
 
@@ -61,7 +61,7 @@ A. `http://example.com:80` 與 `https://example.com:80`　B. `http://example.com
 
 #### Natas 關卡挑戰
 
-繼續完成 Natas 4 到 Natas 7，留意某些關卡雖可透過 `curl` 繞過瀏覽器限制，但實際攻擊情境中同源政策仍會阻擋惡意網頁跨站竊取資料。
+完成 Natas 6 到 Natas 7，練習找被 include 的秘密檔案、以及檔案包含（LFI）讀取系統檔案，取得下一關密碼。
 
 
 ### 4. 分級提示與參考作答
@@ -73,19 +73,12 @@ A. `http://example.com:80` 與 `https://example.com:80`　B. `http://example.com
 <details><summary>參考解答（點擊展開，不含 Natas 密碼）</summary>
 Q1 答案：B。同源政策限制瀏覽器網頁跨來源讀取資源，防止惡意網站竊取其他網站資料。
 Q2 答案：D。協定、網域、埠號全部相同才算同源。
-Natas 提示：本處不寫出 Natas 密碼。Natas 4-7 主要考「信任客戶端」：修改 header、cookie、嘗試檔案包含；同源政策在此單元主要作為概念認識，實作上可用 `curl` 繞過瀏覽器限制進行測試。
+Natas 提示：本處不寫出 Natas 密碼。Natas 6 的秘密藏在伺服器端被 include 的檔案裡，想辦法直接讀它；Natas 7 的 page 參數可以指向系統檔案路徑。
 </details>
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 15：HTTP 請求與回應（Natas 0-3）
-- [ ] Lesson 16：HTTPS/TLS 加密通訊（Natas 0-3）
-- [ ] Lesson 17：Cookie / Session（Natas 4-7）
-- [ ] Lesson 18：同源政策（Natas 4-7）
-
----
-- [ ] Natas 0　- [ ] Natas 1　- [ ] Natas 2　- [ ] Natas 3
-- [ ] Natas 4　- [ ] Natas 5　- [ ] Natas 6　- [ ] Natas 7
+- [ ] Lesson 18 同源政策（Natas 6-7）已完成
 
 ---
 

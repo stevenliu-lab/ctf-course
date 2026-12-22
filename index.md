@@ -29,10 +29,10 @@ title: 網路基礎 + Web 安全 + 逆向工程
 
 ### 第三單元：Web 怎麼運作
 
-- [Lesson 15：HTTP 請求與回應（Natas 0-3）](lessons/unit3-lesson1.html)
-- [Lesson 16：HTTPS/TLS 加密通訊（Natas 0-3）](lessons/unit3-lesson2.html)
-- [Lesson 17：Cookie / Session（Natas 4-7）](lessons/unit3-lesson3.html)
-- [Lesson 18：同源政策 Same-Origin Policy（Natas 4-7）](lessons/unit3-lesson4.html)
+- [Lesson 15：HTTP 請求與回應（Natas 0-1）](lessons/unit3-lesson1.html)
+- [Lesson 16：HTTPS/TLS 加密通訊（Natas 2-3）](lessons/unit3-lesson2.html)
+- [Lesson 17：Cookie / Session（Natas 4-5）](lessons/unit3-lesson3.html)
+- [Lesson 18：同源政策 Same-Origin Policy（Natas 6-7）](lessons/unit3-lesson4.html)
 
 ### 第四單元：工具實作
 

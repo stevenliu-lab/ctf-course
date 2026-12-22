@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 17：Cookie / Session（Natas 4-7）"
+title: "Lesson 17：Cookie / Session（Natas 4-5）"
 ---
 
 
@@ -16,7 +16,7 @@ Cookie 與 Session 的配合方式：伺服器先生成一個 Session ID，把�
 
 常見誤解：很多人以為 Cookie 儲存在伺服器，其實 Cookie 是存在瀏覽器端的文字檔案；另一個誤解是認為 Session 資料也存在 Cookie 裡，實際上 Session 主要存在伺服器，Cookie 通常只帶一個 Session ID，敏感資料（如密碼、個人資料）不應放在 Cookie。還有一種誤解是認為只要有 Cookie 就能免登入，但現代網站通常會對 Cookie 做簽名或加密，隨意修改 Cookie 值可能會被伺服器偵測到並拒絕請求。
 
-跟 CTF 的關係：在 Natas 4-7 等 Web CTF 關卡中，很多弱點來自「伺服器過度信任客戶端送來的資訊」，例如改 Cookie 值、改 Referer 或 User-Agent header，就可能繞過檢查取得下一關。理解 Cookie / Session 如何運作，才能找出這些「信任客戶端」的典型弱點，例如偽造已登入的 Cookie、偽造來源頁面、偽造瀏覽器類型，進而繞過伺服器的驗證邏輯。
+跟 CTF 的關係：在 Natas 4-5 等 Web CTF 關卡中，很多弱點來自「伺服器過度信任客戶端送來的資訊」，例如改 Cookie 值、改 Referer 或 User-Agent header，就可能繞過檢查取得下一關。理解 Cookie / Session 如何運作，才能找出這些「信任客戶端」的典型弱點，例如偽造已登入的 Cookie、偽造來源頁面、偽造瀏覽器類型，進而繞過伺服器的驗證邏輯。
 
 另外，有些人會以為改 Cookie 就能直接取得 flag，但現代網站通常會對 Cookie 做簽名或加密，隨意修改可能會被伺服器偵測到，這也是 Natas 關卡要你練習的地方。在 CTF 中，觀察瀏覽器開發人員工具（F12）的 Request Header 與 Cookie，並用 curl 工具逐一修改這些值，是找出這類漏洞的基本技巧。
 
@@ -60,7 +60,7 @@ Q2. HTTP 為什麼被稱為「無狀態」？
 
 Natas 關卡挑戰：
 
-完成 Natas 4 到 Natas 7，練習修改 Referer header、User-Agent、Cookie 值，以及嘗試檔案包含（LFI），取得下一關密碼。
+完成 Natas 4 到 Natas 5，練習修改 Referer header 與 Cookie 值，取得下一關密碼。
 
 
 
@@ -70,12 +70,12 @@ Natas 關卡挑戰：
 
 提示二（指令操作）：如果想測試修改 Cookie 的效果，可以用 curl -b 帶入自訂的 Cookie 值；如果想觀察伺服器回傳什麼 Cookie，可以用 curl -v 查看完整的 Response Header；如果想維持 Session，可以用 -c 與 -b 同時指定同一個 Cookie 檔案。
 
-提示三（Natas 關卡方向）：Natas 4 檢查 Referer，Natas 5 檢查 User-Agent，Natas 6 檢查 Cookie，Natas 7 涉及檔案包含（LFI），嘗試透過 URL 參數讀取不該讀取的系統檔案（僅作路徑範例，不代表實際答案）。
+提示三（Natas 關卡方向）：Natas 4 檢查 Referer 是不是從指定的頁面來的，Natas 5 檢查 Cookie 裡的登入狀態值。
 
 <details><summary>參考解答（點擊展開，不含 Natas 密碼）</summary>
 Q1 答案：B。Cookie 讓伺服器能在無狀態的 HTTP 上辨認並記住使用者身份。
 Q2 答案：伺服器每次處理請求都獨立，不會預設記得之前與同一瀏覽器的互動，需靠 Cookie / Session 輔助維持狀態。
-Natas 提示：本處不寫出 Natas 密碼。若卡住，先用瀏覽器開發人員工具（F12）查看 Request Header 與 Cookie，再用 curl -H / -b 逐一嘗試修改；LFI 關卡嘗試將 URL 參數指向系統敏感路徑。
+Natas 提示：本處不寫出 Natas 密碼。若卡住，先用瀏覽器開發人員工具（F12）查看 Request Header 與 Cookie，再用 curl -H / -b 逐一嘗試修改。
 </details>
 
 
@@ -84,7 +84,7 @@ Natas 提示：本處不寫出 Natas 密碼。若卡住，先用瀏覽器開發�
 - [ ] 完成概念驗證題 Q1、Q2
 - [ ] 在 Arch Linux 上執行各指令範例，並觀察輸出結果
 - [ ] 閱讀分級提示，嘗試自行作答
-- [ ] Natas 4–7 關卡
+- [ ] Natas 4–5 關卡
 
 
 ---
