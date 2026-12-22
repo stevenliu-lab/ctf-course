@@ -52,9 +52,9 @@ ss -tuln | grep ':80'
 
 **對應挑戰（PortSwigger lab）**
 
-- PortSwigger：Reflected XSS（apprentice 級）— 在搜尋欄位觸發 alert。
-- PortSwigger：Stored XSS（apprentice 級）— 在留言或個人檔案中觸發 alert。
-- PortSwigger：DOM XSS（apprentice 級）— 透過 URL 片段（#）觸發。
+- [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)（apprentice 級）— 在搜尋欄位觸發 alert。
+- Stored XSS（apprentice 級）— 在留言中觸發 alert，題目在 [全部 labs 清單](https://portswigger.net/web-security/all-labs) 搜尋 Stored XSS into HTML context with nothing encoded。
+- DOM XSS（apprentice 級）— 題目在 [DOM-based XSS 主題頁](https://portswigger.net/web-security/cross-site-scripting/dom-based)，先做 document.write 那題。
 - picoCTF：相關 XSS Web Exploitation 題目。
 
 ### 4. 分級提示與參考作答
@@ -74,7 +74,7 @@ ss -tuln | grep ':80'
 
 ### 5. 完成勾選框
 
-- [ ] 課 15 XSS（PortSwigger lab）已完成
+- [ ] Lesson 24 XSS（PortSwigger lab）已完成
 
 ---
 

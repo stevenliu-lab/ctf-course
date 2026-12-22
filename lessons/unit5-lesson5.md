@@ -53,8 +53,9 @@ curl -F "file=@/path/to/image.jpg" 'http://localhost:8080/upload'
 
 **對應挑戰（PortSwigger lab）**
 
-- PortSwigger：SSRF（apprentice 級）— 讓伺服器存取內部資源。
-- PortSwigger：檔案上傳進階（apprentice 級）— 繞過檔案類型檢查。
+- [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost)（apprentice 級）— 讓伺服器存取自己的 admin 頁。
+- [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload)（apprentice 級）— 上傳 web shell 讀 secret。
+- [Web shell upload via Content-Type restriction bypass](https://portswigger.net/web-security/file-upload/lab-file-upload-web-shell-upload-via-content-type-restriction-bypass)（apprentice 級）— 繞過檔案類型檢查。
 - picoCTF：相關 SSRF / 檔案上傳 Web Exploitation 題目。
 
 ### 4. 分級提示
@@ -75,7 +76,7 @@ curl -F "file=@/path/to/image.jpg" 'http://localhost:8080/upload'
 
 ### 5. 完成勾選框
 
-- [ ] 課 17 SSRF、檔案上傳進階（PortSwigger lab）已完成
+- [ ] Lesson 26 SSRF、檔案上傳進階（PortSwigger lab）已完成
 
 ---
 

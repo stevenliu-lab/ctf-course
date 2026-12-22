@@ -67,7 +67,8 @@ diff resp1.txt resp2.txt
 
 **對應挑戰（PortSwigger lab）**
 
-- PortSwigger：IDOR（Insecure Direct Object Reference，apprentice 級）— 透過修改 ID 存取他人資源。
+- [User ID controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter)（apprentice 級）— 改 id 參數看別人的帳號頁。
+- [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids)（apprentice 級）— ID 變成 GUID 時去哪裡找。
 - picoCTF：相關越權/IDOR Web Exploitation 題目。
 
 ### 4. 分級提示與參考作答
@@ -89,7 +90,7 @@ diff resp1.txt resp2.txt
 
 ### 5. 完成勾選框
 
-- [ ] 課 16 越權/IDOR（PortSwigger lab）已完成
+- [ ] Lesson 25 越權/IDOR（PortSwigger lab）已完成
 
 ---
 
