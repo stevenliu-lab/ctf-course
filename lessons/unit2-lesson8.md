@@ -109,7 +109,6 @@ Bandit 關卡挑戰：
 
 完成 Bandit 27 到 Bandit 32，練習 git clone、查看 history/branch/tag，並從 Git 儲存庫中找出下一關密碼。
 
-> 延後註記：部分較進階的 Git 操作（例如處理大型歷史紀錄或跨分支合併）先不用做，等 Lesson 9 再回頭練習，這裡只需先掌握基本的 clone、log、branch、tag、show、checkout 即可。
 
 ### 4. 分級提示與參考作答
 

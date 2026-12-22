@@ -67,7 +67,6 @@ Q2. 想找出目前目錄下所有「你有讀取權限」的一般檔案，應�
 
 完成 Bandit 4 到 Bandit 7，搭配 `file` 與 `find` 尋找隱藏的下一關密碼檔案。
 
-> 延後註記：某些 Bandit 關卡先不用做，等 Lesson 9 再做。
 
 ### 4. 分級提示與參考作答
 
@@ -85,7 +84,7 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先用 `file` 判斷
 
 - [ ] 理解 `file` 判斷檔案類型的原理，知道不看副檔名
 - [ ] 能使用 `find` 搭配 `-type f`、`-readable`、`-user`、`-size` 等參數搜尋檔案
-- [ ] 完成 Bandit 4 到 Bandit 7（部分關卡先不用做，等 Lesson 9 再做）
+- [ ] 完成 Bandit 4 到 Bandit 7
 - [ ] 能說明 `file` 與 `find` 在 CTF 中的實際應用場景
 
 ---

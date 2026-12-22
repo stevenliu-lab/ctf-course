@@ -63,7 +63,6 @@ Bandit 關卡挑戰：
 
 完成 Bandit 17 到 Bandit 21，練習 diff 比較差異、利用 setuid 程式提權、開 listener 監聽連線。
 
-※ 這些 Bandit 關卡先不用做，等到 Lesson 9 再進行練習。
 
 
 ### 4. 分級提示與參考作答
@@ -86,7 +85,8 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，用 `diff` 比對兩
 - [ ] 完成概念驗證題 Q1、Q2
 - [ ] 在 Arch Linux 上執行各指令範例，並觀察輸出結果
 - [ ] 閱讀分級提示，嘗試自行作答
-- [ ] Bandit 17–21 關卡：先不用做，等 Lesson 9 再進行
+- [ ] Bandit 17–21 關卡
+
 
 ---
 

@@ -62,7 +62,6 @@ Natas 關卡挑戰：
 
 完成 Natas 4 到 Natas 7，練習修改 Referer header、User-Agent、Cookie 值，以及嘗試檔案包含（LFI），取得下一關密碼。
 
-> 延後註記：某些 Natas 關卡先不用做，等 Lesson 9 再做。
 
 
 ### 4. 分級提示與參考作答
@@ -85,7 +84,8 @@ Natas 提示：本處不寫出 Natas 密碼。若卡住，先用瀏覽器開發�
 - [ ] 完成概念驗證題 Q1、Q2
 - [ ] 在 Arch Linux 上執行各指令範例，並觀察輸出結果
 - [ ] 閱讀分級提示，嘗試自行作答
-- [ ] Natas 4–7 關卡：先不用做，等 Lesson 9 再進行
+- [ ] Natas 4–7 關卡
+
 
 ---
 

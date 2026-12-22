@@ -86,7 +86,6 @@ Q2. `base64 -d` 的作用是什麼？
 
 完成 Bandit 7 到 Bandit 13，練習 grep/sort/uniq/strings/base64/ROT13 處理文字，並解開多層壓縮。
 
-> 延後註記：某些 Bandit 關卡先不用做，等 Lesson 9 再做。
 
 ### 4. 分級提示與參考作答
 
@@ -106,7 +105,7 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，嘗試將可疑檔�
 - [ ] 能使用 `strings` 從二進位檔撈出可讀文字
 - [ ] 能使用 `base64 -d` 與 `tr` 解碼常見編碼內容
 - [ ] 能使用 `zcat`、`tar` 查看壓縮檔內容
-- [ ] 完成 Bandit 7 到 Bandit 13（部分關卡先不用做，等 Lesson 9 再做）
+- [ ] 完成 Bandit 7 到 Bandit 13
 
 ---
 
