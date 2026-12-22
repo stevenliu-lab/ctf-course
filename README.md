@@ -49,3 +49,7 @@
 ## 說明
 
 挑戰平台為 [OverTheWire](https://overthewire.org/wargames/)（Bandit / Natas），免費公開。本課程只寫概念和分級提示，不公開任何關卡密碼或完整答案，請自己破關。所有技術只能用在練習平台和自己有權限的系統上。
+
+## 授權
+
+MITNC-1.0（MIT + NO CLAUDE），詳見 [LICENSE](LICENSE)。
