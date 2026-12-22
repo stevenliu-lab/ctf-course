@@ -50,6 +50,7 @@ openssl s_client -connect localhost:30001
 3. Bandit 17 需透過非標準 SSH 埠連入，請說明指令應如何修改。
 
 **Bandit 對應挑戰**
+> 先不用做：等讀到 Lesson 9、重跑 Bandit 0-13 拿到密碼後再一起做，這裡先看概念就好。
 - Bandit 17：使用 `ssh -p 2220 bandit17@bandit.labs.overthewire.org` 連入本機非標準 SSH 埠，並比對兩個密碼檔案的差異。
 
 ### 4. 分級提示

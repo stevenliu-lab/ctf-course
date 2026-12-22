@@ -13,6 +13,12 @@ TCP（Transmission Control Protocol）與 UDP（User Datagram Protocol）是兩�
 
 生活例子：TCP 像「掛號信」，收件人簽收後寄件者才知道送到了，沒收到會再寄；UDP 像「明信片」，直接寄出不確認是否送達，速度快但可能遺失。
 
+打 CTF 還要多知道三件事：
+
+- **nmap 掃 TCP port** 就是利用三次握手：送 SYN，收到 SYN-ACK 代表 port 開著，收到 RST 代表關著。這叫 SYN scan，不用真的完成連線。
+- **UDP 掃描很難判**：UDP 沒回應不代表 port 關著，可能是開著但不理你，所以 UDP 掃描又慢又不準，實戰通常先掃 TCP。
+- **DNS 主要用 UDP 53**，但回應太大時會改用 TCP 53；HTTP/3（QUIC）則是跑在 UDP 上，自己在 UDP 之上重做可靠傳輸。所以「網頁=TCP」是大多數情況，不是絕對。
+
 ### 2. 指令範例（Arch Linux）
 
 使用 `ss` 查看本機目前的 TCP/UDP 連線與監聽埠：
@@ -41,6 +47,7 @@ nc -zv localhost 22
 3. 執行 `ss -tuln` 後，哪幾列是 TCP？哪幾列是 UDP？（觀察 proto 欄位）
 
 **Bandit 對應挑戰**
+> 先不用做：等讀到 Lesson 9、重跑 Bandit 0-13 拿到密碼後再一起做，這裡先看概念就好。
 - Bandit 15：使用 `openssl s_client -connect localhost:30001` 透過 TLS（建基於 TCP 的加密連線）與伺服器通訊，體驗可靠連線上的加密傳輸。
 
 ### 4. 分級提示

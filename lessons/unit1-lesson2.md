@@ -46,7 +46,7 @@ ip -br addr
 3. 執行 `dig +short example.com` 得到的 IP 是什麼？它與 `ping example.com` 顯示的 IP 是否一致？
 
 **Bandit 對應挑戰**
-- Bandit 14：透過 `nc localhost 30000` 將 Bandit 13 取得的密碼送往本機 30000 端口，取得下一關密碼。
+- 先不用做。Bandit 14（用 `nc` 連本機 port 送密碼）等讀到 Lesson 9、重跑 Bandit 0-13 拿到密碼後再一起做。
 
 ### 4. 分級提示
 
