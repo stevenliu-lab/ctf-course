@@ -78,10 +78,10 @@ Natas 提示：本處不寫出 Natas 密碼。Natas 4-7 主要考「信任客戶
 
 ### 5. 完成勾選框
 
-- [ ] 第 1 課：HTTP 請求與回應（Natas 0-3）
-- [ ] 第 2 課：HTTPS/TLS 加密通訊（Natas 0-3）
-- [ ] 第 3 課：Cookie / Session（Natas 4-7）
-- [ ] 第 4 課：同源政策（Natas 4-7）
+- [ ] Lesson 15：HTTP 請求與回應（Natas 0-3）
+- [ ] Lesson 16：HTTPS/TLS 加密通訊（Natas 0-3）
+- [ ] Lesson 17：Cookie / Session（Natas 4-7）
+- [ ] Lesson 18：同源政策（Natas 4-7）
 
 ---
 - [ ] Natas 0　- [ ] Natas 1　- [ ] Natas 2　- [ ] Natas 3
