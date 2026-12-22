@@ -1,3 +1,7 @@
+---
+layout: page
+---
+
 # Unit 3：Web 怎麼運作（文字課 + Natas 前段）
 
 ## 課程說明

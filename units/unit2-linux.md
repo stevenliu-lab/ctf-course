@@ -1,3 +1,7 @@
+---
+layout: page
+---
+
 # Unit 2：Linux 指令補完（Bandit）
 
 ## 課程說明

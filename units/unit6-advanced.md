@@ -1,3 +1,7 @@
+---
+layout: page
+---
+
 # Unit 6：進階
 
 ## 課程說明
@@ -95,11 +99,6 @@ curl -u 'natas22:<你的 Natas 22 密碼>' 'http://natas22.natas.labs.overthewir
 4. `php`（需先以 `sudo pacman -S php` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 1 Natas 22-25（PHP 行為）已完成
-
----
 
 ## 課 2：Natas 26-28（反序列化）
 
@@ -176,11 +175,6 @@ curl -u 'natas26:<你的 Natas 26 密碼>' 'http://natas26.natas.labs.overthewir
 4. `php -r '...'`（需先以 `sudo pacman -S php` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 2 Natas 26-28（反序列化）已完成
-
----
 
 ## 課 3：Natas 29-33（Perl / PHP 內部）
 
@@ -252,11 +246,6 @@ curl -u 'natas29:<你的 Natas 29 密碼>' 'http://natas29.natas.labs.overthewir
 4. `perl`（需先以 `sudo pacman -S perl` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 3 Natas 29-33（Perl / PHP 內部）已完成
-
----
 
 ## 課 4：Ghidra / 組合語言
 
@@ -328,11 +317,6 @@ ldd ./program
 4. `objdump -d`（需先以 `sudo pacman -S binutils` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 4 Ghidra / 組合語言基礎已完成
-
----
 
 ## 課 5：朋友加密 exe 挑戰
 
@@ -400,19 +384,6 @@ strings ./friend_encrypted.exe | head -50
 4. `wine`（需先以 `sudo pacman -S wine` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 5 朋友加密 exe 挑戰已完成
-
----
-
-## 進度勾選框
-
-- [ ] 課 1：Natas 22-25（PHP 行為）
-- [ ] 課 2：Natas 26-28（反序列化）
-- [ ] 課 3：Natas 29-33（Perl / PHP 內部）
-- [ ] 課 4：Ghidra / 組合語言基礎
-- [ ] 課 5：朋友加密 exe 挑戰
 
 ## 參考資源
 
