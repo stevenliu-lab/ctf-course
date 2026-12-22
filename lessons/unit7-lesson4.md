@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 35：Ghidra 靜態分析（反編譯、找 main、追字串）"
+title: "Lesson 33：Ghidra 靜態分析（反編譯、找 main、追字串）"
 ---
 
 ### 1. 概念講解
@@ -112,8 +112,8 @@ strings ./example
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 35 Ghidra 靜態分析（反編譯、找 main、追字串）已完成
+- [ ] Lesson 33 Ghidra 靜態分析（反編譯、找 main、追字串）已完成
 
 ---
  
-[← 上一課：Lesson 34 ELF / PE 檔案結構](unit7-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 36 動態分析 →](unit7-lesson5.html)
+[← 上一課：Lesson 32 ELF / PE 檔案結構](unit7-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 34 動態分析 →](unit7-lesson5.html)

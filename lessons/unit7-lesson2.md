@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 33：組合語言入門（mov、cmp、jmp、call）"
+title: "Lesson 31：組合語言入門（mov、cmp、jmp、call）"
 ---
 
 
@@ -131,9 +131,9 @@ quit
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 33 組合語言入門（mov、cmp、jmp、call）已完成
+- [ ] Lesson 31 組合語言入門（mov、cmp、jmp、call）已完成
 
 ---
 
 
-[← 上一課：Lesson 32 程式怎麼跑的](unit7-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 34 ELF / PE 檔案結構 →](unit7-lesson3.html)
+[← 上一課：Lesson 30 程式怎麼跑的](unit7-lesson1.html) | [回課程目錄](../index.html) | [下一課：Lesson 32 ELF / PE 檔案結構 →](unit7-lesson3.html)

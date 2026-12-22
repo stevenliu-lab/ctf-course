@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 37：crackme 練習（找密碼比對、patch 跳轉）"
+title: "Lesson 35：crackme 練習（找密碼比對、patch 跳轉）"
 ---
 
 ### 1. 概念講解
@@ -159,8 +159,8 @@ patch 後備份測試，執行修改後的檔案觀察行為變化：
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 37 crackme 練習（找密碼比對、patch 跳轉）已完成
+- [ ] Lesson 35 crackme 練習（找密碼比對、patch 跳轉）已完成
 
 ---
   
-[← 上一課：Lesson 36 動態分析](unit7-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 38 加密 exe 實戰 →](unit7-lesson7.html)
+[← 上一課：Lesson 34 動態分析](unit7-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 36 加密 exe 實戰 →](unit7-lesson7.html)

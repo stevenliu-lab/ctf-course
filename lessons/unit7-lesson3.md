@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 34：ELF / PE 檔案結構（file、strings、objdump）"
+title: "Lesson 32：ELF / PE 檔案結構（file、strings、objdump）"
 ---
 
 
@@ -131,10 +131,10 @@ objdump -d -M intel crackme_demo | grep -A 60 '<check_password>:'
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 34 ELF / PE 檔案結構（file、strings、objdump）已完成
+- [ ] Lesson 32 ELF / PE 檔案結構（file、strings、objdump）已完成
 
 ---
 
 
 
-[← 上一課：Lesson 33 組合語言入門](unit7-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 35 Ghidra 靜態分析 →](unit7-lesson4.html)
+[← 上一課：Lesson 31 組合語言入門](unit7-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 33 Ghidra 靜態分析 →](unit7-lesson4.html)

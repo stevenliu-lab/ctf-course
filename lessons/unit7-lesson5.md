@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 36：動態分析（gdb 下斷點、改暫存器）"
+title: "Lesson 34：動態分析（gdb 下斷點、改暫存器）"
 ---
 
 ### 1. 概念講解
@@ -156,8 +156,8 @@ quit
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 36 動態分析（gdb 下斷點、改暫存器）已完成
+- [ ] Lesson 34 動態分析（gdb 下斷點、改暫存器）已完成
 
 ---
  
-[← 上一課：Lesson 35 Ghidra 靜態分析](unit7-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 37 crackme 練習 →](unit7-lesson6.html)
+[← 上一課：Lesson 33 Ghidra 靜態分析](unit7-lesson4.html) | [回課程目錄](../index.html) | [下一課：Lesson 35 crackme 練習 →](unit7-lesson6.html)

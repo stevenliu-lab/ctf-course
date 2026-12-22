@@ -72,4 +72,4 @@ curl -u 'natas29:<你的 Natas 29 密碼>' 'http://natas29.natas.labs.overthewir
 4. `perl`（需先以 `sudo pacman -S perl` 安裝）。
 </details>
 
-[← 上一課：Lesson 28 Natas 26-28（反序列化）](unit6-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 30 Ghidra / 組合語言 →](unit6-lesson4.html)
+[← 上一課：Lesson 28 Natas 26-28（反序列化）](unit6-lesson2.html) | [回課程目錄](../index.html) | [下一課：Lesson 30 程式怎麼跑的 →](unit7-lesson1.html)

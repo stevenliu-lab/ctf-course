@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 32：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）"
+title: "Lesson 30：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）"
 ---
 
 
@@ -134,10 +134,10 @@ readelf -S ./show_addr
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 32 程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）已完成
+- [ ] Lesson 30 程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）已完成
 
 ---
 
 
 
-[← 上一課：Lesson 31 朋友加密 exe 挑戰](unit6-lesson5.html) | [回課程目錄](../index.html) | [下一課：Lesson 33 組合語言入門 →](unit7-lesson2.html)
+[← 上一課：Lesson 29 Natas 29-33（Perl / PHP 內部）](unit6-lesson3.html) | [回課程目錄](../index.html) | [下一課：Lesson 31 組合語言入門 →](unit7-lesson2.html)

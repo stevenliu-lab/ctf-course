@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Lesson 38：加密 exe 實戰（連網驗證怎麼看）"
+title: "Lesson 36：加密 exe 實戰（連網驗證怎麼看）"
 ---
 
 ### 1. 概念講解
@@ -136,8 +136,8 @@ sudo tcpdump -i any -n port 80 or port 443
 
 ### 5. 完成勾選框
 
-- [ ] Lesson 38 加密 exe 實戰（連網驗證怎麼看）已完成
+- [ ] Lesson 36 加密 exe 實戰（連網驗證怎麼看）已完成
 
 ---
   
-[← 上一課：Lesson 37 crackme 練習](unit7-lesson6.html) | [回課程目錄](../index.html)
+[← 上一課：Lesson 35 crackme 練習](unit7-lesson6.html) | [回課程目錄](../index.html)
