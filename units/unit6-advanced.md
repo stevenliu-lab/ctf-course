@@ -14,11 +14,11 @@ layout: page
 
 | 課 | 概念（一句說明） | 對應挑戰 | 完成 |
 |----|------------------|----------|------|
-| 1 | Natas 22-25 涉及 PHP 特殊行與語法細節（寬鬆比較、型別轉換、檔案包含） | Natas 22-25 | [ ] |
-| 2 | 反序列化漏洞讓攻擊者透過偽造物件執行指令 | Natas 26-28 | [ ] |
-| 3 | Natas 29-33 涉及 Perl / PHP 內部機制與特殊變數 | Natas 29-33 | [ ] |
-| 4 | Ghidra 反組譯工具可將二進制檔還原為組合語言與擬似碼 | Ghidra / 組合語言 | [ ] |
-| 5 | 朋友加密 exe 挑戰：分析並破解自訂加密的執行檔 | 朋友加密 exe | [ ] |
+| 18 | Natas 22-25 涉及 PHP 特殊行與語法細節（寬鬆比較、型別轉換、檔案包含） | Natas 22-25 | [ ] |
+| 19 | 反序列化漏洞讓攻擊者透過偽造物件執行指令 | Natas 26-28 | [ ] |
+| 20 | Natas 29-33 涉及 Perl / PHP 內部機制與特殊變數 | Natas 29-33 | [ ] |
+| 21 | Ghidra 反組譯工具可將二進制檔還原為組合語言與擬似碼 | Ghidra / 組合語言 | [ ] |
+| 22 | 朋友加密 exe 挑戰：分析並破解自訂加密的執行檔 | 朋友加密 exe | [ ] |
 
 ## 對應挑戰
 
@@ -30,7 +30,7 @@ layout: page
 
 ---
 
-## 課 1：Natas 22-25（PHP 行為）
+## 課 18：Natas 22-25（PHP 行為）
 
 ### 1. 概念講解
 
@@ -100,7 +100,7 @@ curl -u 'natas22:<你的 Natas 22 密碼>' 'http://natas22.natas.labs.overthewir
 </details>
 
 
-## 課 2：Natas 26-28（反序列化）
+## 課 19：Natas 26-28（反序列化）
 
 ### 1. 概念講解
 
@@ -176,7 +176,7 @@ curl -u 'natas26:<你的 Natas 26 密碼>' 'http://natas26.natas.labs.overthewir
 </details>
 
 
-## 課 3：Natas 29-33（Perl / PHP 內部）
+## 課 20：Natas 29-33（Perl / PHP 內部）
 
 ### 1. 概念講解
 
@@ -247,7 +247,7 @@ curl -u 'natas29:<你的 Natas 29 密碼>' 'http://natas29.natas.labs.overthewir
 </details>
 
 
-## 課 4：Ghidra / 組合語言
+## 課 21：Ghidra / 組合語言
 
 ### 1. 概念講解
 
@@ -318,7 +318,7 @@ ldd ./program
 </details>
 
 
-## 課 5：朋友加密 exe 挑戰
+## 課 22：朋友加密 exe 挑戰
 
 ### 1. 概念講解
 

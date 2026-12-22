@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "課 4：Ghidra / 組合語言"
+title: "課 21：Ghidra / 組合語言"
 ---
 
-## 課 4：Ghidra / 組合語言
+## 課 21：Ghidra / 組合語言
 
 ### 1. 概念講解
 

@@ -5,7 +5,7 @@ layout: page
 # Natas 挑戰對照
 
 規則：先自己想，卡住再依序看提示一、提示二。不放密碼、不放完整答案。
-入口：natas0.natas.labs.overthewire.org（帳密都是 natas0）
+入口：natas0.natas.labs.overthewire.org（起始帳號請參考 OverTheWire 官方說明，講義不提供密碼）
 
 | 關卡段 | 概念 | 提示一 | 提示二 |
 |---|---|---|---|

@@ -28,7 +28,7 @@ nmap -p 31000-32000 localhost
 以 SSH 連入 Bandit（TCP 22，指定私有金鑰）：
 
 ```bash
-ssh -i 私有金鑰檔 -p 2220 bandit13@bandit.labs.overthewire.org
+ssh -i 私有金鑰檔 -p 2220 bandit14@bandit.labs.overthewire.org
 ```
 
 以 netcat 測試本機埠（TCP/UDP）：

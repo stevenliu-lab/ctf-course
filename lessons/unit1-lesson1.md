@@ -42,7 +42,7 @@ ping -c 4 192.168.1.1
 3. 兩台分別擁有 `192.168.1.10` 與 `10.0.0.5` 的電腦，能直接互相 ping 通嗎？為什麼？
 
 **Bandit 對應挑戰**
-- Bandit 13：使用 `ssh -i 私有金鑰檔 -p 2220 bandit13@bandit.labs.overthewire.org` 登入，體驗 SSH 與私有金鑰的連線。
+- Bandit 13：使用 `ssh -i 私有金鑰檔 -p 2220 bandit14@bandit.labs.overthewire.org` 登入，體驗 SSH 與私有金鑰的連線。
 
 ### 4. 分級提示
 

@@ -50,11 +50,11 @@ title: 網路基礎 + Web 安全
 
 ### 第六單元：進階
 
-- [課 1：Natas 22-25（PHP 行為）](lessons/unit6-lesson1.html)
-- [課 2：Natas 26-28（反序列化）](lessons/unit6-lesson2.html)
-- [課 3：Natas 29-33（Perl / PHP 內部）](lessons/unit6-lesson3.html)
-- [課 4：Ghidra / 組合語言](lessons/unit6-lesson4.html)
-- [課 5：朋友加密 exe 挑戰](lessons/unit6-lesson5.html)
+- [課 18：Natas 22-25（PHP 行為）](lessons/unit6-lesson1.html)
+- [課 19：Natas 26-28（反序列化）](lessons/unit6-lesson2.html)
+- [課 20：Natas 29-33（Perl / PHP 內部）](lessons/unit6-lesson3.html)
+- [課 21：Ghidra / 組合語言](lessons/unit6-lesson4.html)
+- [課 22：朋友加密 exe 挑戰](lessons/unit6-lesson5.html)
 
 ## 挑戰提示
 

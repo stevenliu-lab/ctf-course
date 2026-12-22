@@ -6,14 +6,14 @@ layout: page
 
 ## 課程說明
 
-學習 Web 滲透測試常用工具：curl 手動發請求、瀏覽器開發者工具看流量、Burp Suite 攔截改請求，搭配 Natas 8-13 關卡實作。
+學習 Web 滲透測試常用工具：curl 手動發請求、瀏覽器開發者工具看流量、Burp Suite 攔截改請求，搭配 Natas 12-13 關卡實作。
 
 你會學到：
 - 用 curl 在終端機手動組裝 HTTP 請求，不靠瀏覽器。
 - 用瀏覽器開發者工具（F12）查看請求與回應的 header 與內容。
 - 用 Burp Suite 攔截、修改並重發 HTTP 請求。
 
-搭配挑戰：Natas 8-13（編碼、弱加密、命令注入、檔案上傳）。
+搭配挑戰：Natas 12-13（編碼、弱加密、命令注入、檔案上傳）。
 
 ## 課表
 
@@ -21,7 +21,7 @@ layout: page
 |----|------------------|------|----------|------|
 | 10 | curl 可在終端機手動組裝並發送 HTTP 請求 | curl | Natas 8-11 | [ ] |
 | 11 | 瀏覽器開發者工具可檢視請求與回應的 header 與內容 | Firefox/Chromium 開發者工具 | Natas 8-11 | [ ] |
-| 12 | Burp Suite 可攔截、修改並重發 HTTP 請求 | Burp Suite | Natas 8-13 | [ ] |
+| 12 | Burp Suite 可攔截、修改並重發 HTTP 請求 | Burp Suite | Natas 12-13 | [ ] |
 
 ## 環境準備（Arch Linux）
 
