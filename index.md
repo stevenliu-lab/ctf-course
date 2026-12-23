@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: catalog
 title: CTF 自學課程：基礎到專家
 ---
 
