@@ -5,15 +5,17 @@ title: "Reverse 逆向工程"
 
 把程式拆開看它到底在做什麼：組合語言、反編譯、動態除錯、加殼混淆，最後自己寫 crackme、分析加密 exe。
 
-## 基礎課程（Lesson 30-36）
-
-- [Lesson 30：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）](../lessons/unit7-lesson1.html)
-- [Lesson 31：組合語言入門（mov、cmp、jmp、call）](../lessons/unit7-lesson2.html)
-- [Lesson 32：ELF / PE 檔案結構（file、strings、objdump）](../lessons/unit7-lesson3.html)
-- [Lesson 33：Ghidra 靜態分析（反編譯、找 main、追字串）](../lessons/unit7-lesson4.html)
-- [Lesson 34：動態分析（gdb 下斷點、改暫存器）](../lessons/unit7-lesson5.html)
-- [Lesson 35：crackme 練習（找密碼比對、patch 跳轉）](../lessons/unit7-lesson6.html)
-- [Lesson 36：加密 exe 實戰（連網驗證怎麼看）](../lessons/unit7-lesson7.html)
+<details class="unit-group track-group">
+<summary><span>基礎課程（Lesson 30-36）</span><span class="course-group-meta">7 項</span></summary>
+<ul>
+<li><a href="../lessons/unit7-lesson1.html">Lesson 30：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）</a></li>
+<li><a href="../lessons/unit7-lesson2.html">Lesson 31：組合語言入門（mov、cmp、jmp、call）</a></li>
+<li><a href="../lessons/unit7-lesson3.html">Lesson 32：ELF / PE 檔案結構（file、strings、objdump）</a></li>
+<li><a href="../lessons/unit7-lesson4.html">Lesson 33：Ghidra 靜態分析（反編譯、找 main、追字串）</a></li>
+<li><a href="../lessons/unit7-lesson5.html">Lesson 34：動態分析（gdb 下斷點、改暫存器）</a></li>
+<li><a href="../lessons/unit7-lesson6.html">Lesson 35：crackme 練習（找密碼比對、patch 跳轉）</a></li>
+<li><a href="../lessons/unit7-lesson7.html">Lesson 36：加密 exe 實戰（連網驗證怎麼看）</a></li>
+</ul></details>
 
 ## 之後路線
 

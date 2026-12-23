@@ -5,14 +5,16 @@ title: "Pwn 記憶體漏洞"
 
 程式記憶體被打穿是怎麼回事：stack、buffer overflow、保護機制、format string、ROP。
 
-## 基礎課程（Lesson 37-42）
-
-- [Lesson 37：Pwn 是什麼（記憶體漏洞、pwntools 環境）](../lessons/unit8-lesson1.html)
-- [Lesson 38：Stack 與 return address（函式呼叫怎麼存返回位置）](../lessons/unit8-lesson2.html)
-- [Lesson 39：Buffer overflow 入門（ret2win 實作）](../lessons/unit8-lesson3.html)
-- [Lesson 40：保護機制（canary、NX、PIE、ASLR、RELRO）](../lessons/unit8-lesson4.html)
-- [Lesson 41：Format string 漏洞（%x 洩漏、%n 寫入）](../lessons/unit8-lesson5.html)
-- [Lesson 42：ROP 入門（gadget、ret2libc 概念）](../lessons/unit8-lesson6.html)
+<details class="unit-group track-group">
+<summary><span>基礎課程（Lesson 37-42）</span><span class="course-group-meta">6 項</span></summary>
+<ul>
+<li><a href="../lessons/unit8-lesson1.html">Lesson 37：Pwn 是什麼（記憶體漏洞、pwntools 環境）</a></li>
+<li><a href="../lessons/unit8-lesson2.html">Lesson 38：Stack 與 return address（函式呼叫怎麼存返回位置）</a></li>
+<li><a href="../lessons/unit8-lesson3.html">Lesson 39：Buffer overflow 入門（ret2win 實作）</a></li>
+<li><a href="../lessons/unit8-lesson4.html">Lesson 40：保護機制（canary、NX、PIE、ASLR、RELRO）</a></li>
+<li><a href="../lessons/unit8-lesson5.html">Lesson 41：Format string 漏洞（%x 洩漏、%n 寫入）</a></li>
+<li><a href="../lessons/unit8-lesson6.html">Lesson 42：ROP 入門（gadget、ret2libc 概念）</a></li>
+</ul></details>
 
 ## 之後路線
 

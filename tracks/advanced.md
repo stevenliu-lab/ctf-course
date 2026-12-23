@@ -5,14 +5,16 @@ title: "進階階段"
 
 進階套程度對照 picoCTF Hard、OSED / OSEE。中階同類別讀完再來，這一階段開始碰作業系統底層、韌體與真正的漏洞利用。
 
-## 目前進度
-
-- **Reverse：目錄已建**，[R201-R220](../advanced/reverse-r2.html)，主題含 kernel/driver、韌體與 IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘，講義撰寫中。
-- Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊。
-- Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念。
-- Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念。
-- Forensics（F2xx，規劃中）：進階記憶體鑑識、反鑑識對策、雲端鑑識。
-- Misc（M2xx，規劃中）：硬體雜題、無線電與 SDR 概念。
+<details class="unit-group track-group">
+<summary><span>目前進度</span><span class="course-group-meta">6 項</span></summary>
+<ul>
+<li><strong>Reverse：目錄已建</strong>，<a href="../advanced/reverse-r2.html">R201-R220</a>，主題含 kernel/driver、韌體與 IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘，講義撰寫中。</li>
+<li>Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊。</li>
+<li>Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念。</li>
+<li>Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念。</li>
+<li>Forensics（F2xx，規劃中）：進階記憶體鑑識、反鑑識對策、雲端鑑識。</li>
+<li>Misc（M2xx，規劃中）：硬體雜題、無線電與 SDR 概念。</li>
+</ul></details>
 
 ## 先修
 

@@ -29,7 +29,16 @@ if (!window.__ctfProgressLoaded) {
     path.replace(/^\/ctf-course\//, "/").replace(/^\//, "").replace(/\.html$/, "").replace(/\/$/, "") || "index";
 
   const currentId = lessonIdFromPath(location.pathname);
-  const isLessonPage = /^(lessons\/|advanced\/reverse\/lesson)/.test(currentId);
+  const isLessonPage = /^(lessons\/|advanced\/reverse2?\/lesson)/.test(currentId);
+
+  if (isLessonPage) {
+    const chars = (document.querySelector(".post-content")?.innerText || "").length;
+    const mins = Math.min(90, Math.max(15, Math.round(chars / 350 / 5) * 5));
+    const meta = document.createElement("p");
+    meta.className = "lesson-meta";
+    meta.textContent = `⏱ 預估學習時間：約 ${mins} 分鐘（含作業）`;
+    document.querySelector(".lesson-title")?.after(meta);
+  }
 
   let completed = {};
   try { completed = JSON.parse(localStorage.getItem(LS_KEY) || "{}"); } catch { completed = {}; }

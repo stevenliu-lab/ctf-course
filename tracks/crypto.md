@@ -5,13 +5,15 @@ title: "Crypto 密碼學"
 
 編碼不是加密：古典密碼、XOR、hash 爆破、RSA、AES 與模式弱點。
 
-## 基礎課程（Lesson 43-47）
-
-- [Lesson 43：編碼不是加密（Base64、hex、ROT13）](../lessons/unit9-lesson1.html)
-- [Lesson 44：古典密碼與 XOR（Caesar、Vigenère、單字節 XOR 爆破）](../lessons/unit9-lesson2.html)
-- [Lesson 45：Hash 與密碼爆破（MD5/SHA、john、hashcat 概念）](../lessons/unit9-lesson3.html)
-- [Lesson 46：RSA 基礎（質數、模運算、小 e 攻擊概念）](../lessons/unit9-lesson4.html)
-- [Lesson 47：對稱加密與模式弱點（AES、ECB 洩漏、padding oracle 概念）](../lessons/unit9-lesson5.html)
+<details class="unit-group track-group">
+<summary><span>基礎課程（Lesson 43-47）</span><span class="course-group-meta">5 項</span></summary>
+<ul>
+<li><a href="../lessons/unit9-lesson1.html">Lesson 43：編碼不是加密（Base64、hex、ROT13）</a></li>
+<li><a href="../lessons/unit9-lesson2.html">Lesson 44：古典密碼與 XOR（Caesar、Vigenère、單字節 XOR 爆破）</a></li>
+<li><a href="../lessons/unit9-lesson3.html">Lesson 45：Hash 與密碼爆破（MD5/SHA、john、hashcat 概念）</a></li>
+<li><a href="../lessons/unit9-lesson4.html">Lesson 46：RSA 基礎（質數、模運算、小 e 攻擊概念）</a></li>
+<li><a href="../lessons/unit9-lesson5.html">Lesson 47：對稱加密與模式弱點（AES、ECB 洩漏、padding oracle 概念）</a></li>
+</ul></details>
 
 ## 之後路線
 
