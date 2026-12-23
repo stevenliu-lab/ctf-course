@@ -47,9 +47,9 @@ if (!window.__ctfProgressLoaded) {
   // ---- UI：右上角登入列 ----
   const bar = document.createElement("div");
   bar.style.cssText =
-    "position:fixed;top:8px;right:8px;z-index:9999;background:#fff;border:1px solid #ddd;" +
-    "border-radius:999px;padding:4px 12px;font-size:14px;box-shadow:0 1px 4px rgba(0,0,0,.15)";
-  document.body.appendChild(bar);
+    "margin-left:auto;background:#fff;border:1px solid #DFE2ED;" +
+    "border-radius:999px;padding:4px 14px;font-size:14px;white-space:nowrap";
+  (document.querySelector(".site-header") || document.body).appendChild(bar);
 
   function renderBar() {
     const done = Object.values(completed).filter(Boolean).length;
