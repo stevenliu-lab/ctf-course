@@ -8,7 +8,7 @@ title: "進階階段"
 <details class="unit-group track-group">
 <summary><span>目前進度</span><span class="course-group-meta">6 項</span></summary>
 <ul>
-<li><strong>Reverse：目錄已建</strong>，<a href="../advanced/reverse-r2.html">R201-R220</a>，主題含 kernel/driver、韌體與 IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘，講義撰寫中。</li>
+<li><strong>Reverse：已完成</strong>，<a href="../advanced/reverse-r2.html">R201-R221 共 21 課</a>，主題含 kernel/driver、韌體與 IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘與連網驗證實戰拆解。</li>
 <li>Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊。</li>
 <li>Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念。</li>
 <li>Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念。</li>
