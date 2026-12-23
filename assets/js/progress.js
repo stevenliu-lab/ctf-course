@@ -86,7 +86,10 @@ if (!window.__ctfProgressLoaded) {
       "margin:2em 0;padding:1em;border:1px solid #ddd;border-radius:8px;background:#fafafa;font-size:16px";
     wrap.innerHTML = `<label style="cursor:pointer"><input type="checkbox" id="ctf-done" style="transform:scale(1.4);margin-right:8px">這一課我完成了</label>
       <span id="ctf-done-note" style="color:#888;font-size:13px;margin-left:8px"></span>`;
-    (document.querySelector(".post-content") || document.querySelector("main") || document.body).appendChild(wrap);
+    const content = document.querySelector(".post-content") || document.querySelector("main") || document.body;
+    const nav = [...content.querySelectorAll("p")].find((el) => /回課程目錄|回 Reverse 大綱/.test(el.textContent));
+    if (nav) content.insertBefore(wrap, nav.previousElementSibling && nav.previousElementSibling.tagName === "HR" ? nav.previousElementSibling : nav);
+    else content.appendChild(wrap);
     checkbox = wrap.querySelector("#ctf-done");
     checkbox.checked = !!completed[currentId];
     checkbox.onchange = async () => {
