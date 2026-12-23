@@ -99,5 +99,7 @@ title: 網路基礎 + Web 安全 + 逆向工程
 ## 課程結構與中階以上
 
 - [課程結構：基礎 / 中階 / 進階 / 專家](STRUCTURE.html)
+- [基礎 Reverse（Lesson 30-36）目錄](advanced/reverse-r0.html)
 - [中階 Reverse（R101-R134）目錄](advanced/reverse-r1.html)
 - [進階 Reverse（R201-R220）目錄](advanced/reverse-r2.html)
+- [專家 Reverse（R301-R312）目錄](advanced/reverse-r3.html)
