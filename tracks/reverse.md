@@ -1,0 +1,28 @@
+---
+layout: page
+title: "Reverse 逆向工程"
+---
+
+把程式拆開看它到底在做什麼：組合語言、反編譯、動態除錯、加殼混淆，最後自己寫 crackme、分析加密 exe。
+
+## 基礎課程（Lesson 30-36）
+
+- [Lesson 30：程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）](../lessons/unit7-lesson1.html)
+- [Lesson 31：組合語言入門（mov、cmp、jmp、call）](../lessons/unit7-lesson2.html)
+- [Lesson 32：ELF / PE 檔案結構（file、strings、objdump）](../lessons/unit7-lesson3.html)
+- [Lesson 33：Ghidra 靜態分析（反編譯、找 main、追字串）](../lessons/unit7-lesson4.html)
+- [Lesson 34：動態分析（gdb 下斷點、改暫存器）](../lessons/unit7-lesson5.html)
+- [Lesson 35：crackme 練習（找密碼比對、patch 跳轉）](../lessons/unit7-lesson6.html)
+- [Lesson 36：加密 exe 實戰（連網驗證怎麼看）](../lessons/unit7-lesson7.html)
+
+## 之後路線
+
+目前全課程最完整的一條線，四套都有：基礎 Lesson 30-36 → [中階 R101-R134（34 課，已完成）](../advanced/reverse-r1.html) → [進階 R201-R220（目錄已建）](../advanced/reverse-r2.html) → [專家 R301-R312（目錄已建）](../advanced/reverse-r3.html)。
+
+## 怎麼開始
+
+先照順序讀完上面的基礎課、作業做完，再接中階。還沒讀過網路與 Linux 地基的人，先從[基礎階段](basic.html) Lesson 1 開始，不要直接跳進來。
+
+---
+
+[回課程目錄](../index.html) | [課程結構](../STRUCTURE.html)
