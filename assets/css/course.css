@@ -2,7 +2,7 @@
 body{margin:0;background:#F9F9FE;color:#1A1C1F;font-family:"Instrument Sans","Noto Sans TC",system-ui,sans-serif;line-height:1.75}
 a{color:#30568B;text-decoration:none}
 a:hover{text-decoration:underline}
-.site-header{max-width:1120px;margin:0 auto;padding:28px 24px 8px;padding-right:340px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.site-header{border:none;max-width:1120px;margin:0 auto;padding:28px 24px 8px;padding-right:340px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .brand{color:#1A1C1F;font-family:"Source Code Pro",monospace;font-size:15px;display:flex;align-items:center;gap:10px}
 .brand:hover{text-decoration:none}
 .brand-mark{display:inline-flex;width:36px;height:36px;border-radius:50%;background:#D5E3FF;align-items:center;justify-content:center;font-size:18px}
