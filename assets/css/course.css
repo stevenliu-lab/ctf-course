@@ -102,3 +102,14 @@ details.unit-group.track-group[open]>summary::after{content:"▴"}
 details.unit-group.track-group ul{list-style:none;margin:0;padding:4px 0 8px}
 details.unit-group.track-group li{padding:10px 20px;border-bottom:1px solid #EEEDF2}
 details.unit-group.track-group li:last-child{border-bottom:none}
+.quiz-box{margin:2em 0;padding:20px 24px;border:1px solid #DFE2ED;border-radius:16px;background:#fff}
+.quiz-box h3{margin:0 0 16px}
+.quiz-q{margin:0 0 20px}
+.quiz-q p{margin:0 0 10px}
+.quiz-opt{display:block;width:100%;text-align:left;margin:0 0 8px;padding:12px 16px;border:1px solid #DFE2ED;border-radius:12px;background:#F9F9FE;cursor:pointer;font-size:15px;color:#1A1C1E}
+.quiz-opt:hover:not(:disabled){border-color:#30568B}
+.quiz-opt:disabled{cursor:default;opacity:.85}
+.quiz-opt.quiz-right{background:#DFF3E4;border-color:#2E7D4F;font-weight:600}
+.quiz-opt.quiz-wrong{background:#FBE3E3;border-color:#B3261E}
+.quiz-explain{color:#43474F;font-size:14px;min-height:1em}
+.quiz-score{font-weight:700;font-size:17px}

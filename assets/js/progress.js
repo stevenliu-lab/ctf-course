@@ -110,6 +110,61 @@ if (!window.__ctfProgressLoaded) {
     };
   }
 
+
+  // ---- 課末測驗框 ----
+  if (isLessonPage) {
+    const quizId = currentId.replaceAll("/", "-");
+    const base = location.pathname.replace(/\/(lessons|advanced)\/.*$/, "");
+    fetch(`${base}/assets/quiz/${quizId}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((quiz) => {
+        if (!quiz || !quiz.length) return;
+        const box = document.createElement("div");
+        box.className = "quiz-box";
+        box.innerHTML = `<h3>課末測驗（${quiz.length} 題）</h3>`;
+        let answered = 0, correct = 0;
+        quiz.forEach((item, qi) => {
+          const q = document.createElement("div");
+          q.className = "quiz-q";
+          q.innerHTML = `<p><strong>Q${qi + 1}.</strong> ${item.q}</p>`;
+          const explain = document.createElement("p");
+          explain.className = "quiz-explain";
+          item.options.forEach((opt, oi) => {
+            const btn = document.createElement("button");
+            btn.className = "quiz-opt";
+            btn.textContent = opt;
+            btn.onclick = () => {
+              if (q.dataset.done) return;
+              q.dataset.done = "1"; answered++;
+              const ok = oi === item.answer;
+              if (ok) correct++;
+              btn.classList.add(ok ? "quiz-right" : "quiz-wrong");
+              q.querySelectorAll(".quiz-opt")[item.answer].classList.add("quiz-right");
+              q.querySelectorAll(".quiz-opt").forEach((b) => (b.disabled = true));
+              explain.textContent = (ok ? "答對。" : "答錯。") + (item.explain || "");
+              if (answered === quiz.length) {
+                const score = document.createElement("p");
+                score.className = "quiz-score";
+                score.textContent = `得分 ${correct} / ${quiz.length}` + (correct === quiz.length ? "，全對，可以勾完成了。" : "，錯的題目回頭看講義再勾完成。");
+                box.appendChild(score);
+                const all = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}");
+                all[currentId] = correct;
+                localStorage.setItem("ctf-course-quiz", JSON.stringify(all));
+                if (user) setDoc(doc(db, "users", user.uid), { quiz: { [currentId]: correct } }, { merge: true }).catch(() => {});
+              }
+            };
+            q.appendChild(btn);
+          });
+          q.appendChild(explain);
+          box.appendChild(q);
+        });
+        const content = document.querySelector(".post-content");
+        const doneBox = document.querySelector("#ctf-done")?.closest("div");
+        if (doneBox) content.insertBefore(box, doneBox); else content.appendChild(box);
+      })
+      .catch(() => {});
+  }
+
   function refresh() {
     renderBar(); markLinks();
     if (checkbox) checkbox.checked = !!completed[currentId];
