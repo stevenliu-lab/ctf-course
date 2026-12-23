@@ -106,9 +106,6 @@ int main(int argc, char **argv) {
 
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 12 gdb 進階與 pwndbg 已完成
 
 ---
 

@@ -88,9 +88,6 @@ Natas 提示：本處不寫出 Natas 密碼。建議先用 DevTools 收集資訊
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 第 20 課：瀏覽器開發者工具看流量（Natas 8-11）已完成
 - [ ] Natas 8 完成
 - [ ] Natas 9 完成
 - [ ] Natas 10 完成

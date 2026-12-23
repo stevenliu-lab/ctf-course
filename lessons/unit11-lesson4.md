@@ -73,9 +73,6 @@ pip3 install pwntools
 3. Jail 練習只能在自己的本機受限環境或 CTF 公開練習題進行，不得連入他人伺服器或繞過真實系統的限制。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 56 Jail 逃逸概念（Python jail、受限環境繞過）已完成
 
 ---
 

@@ -129,9 +129,6 @@ objdump -d -M intel crackme_demo | grep -A 60 '<check_password>:'
 3. 程式幾乎一定會用到字串（錯誤訊息、提示文字、URL、版本號），這些字串以明碼存在檔案中；從字串可以推測程式是否有網路連線、是否有密碼比對、以及使用者介面會顯示什麼內容。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 32 ELF / PE 檔案結構（file、strings、objdump）已完成
 
 ---
 

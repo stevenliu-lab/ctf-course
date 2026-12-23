@@ -151,9 +151,6 @@ int main(void) {
 多層 crackme 的一般解題路徑：先用 `strings` 排除明文答案，再在 Ghidra 中找到 `main` 與各驗證函式，查看 `stage1_checksum` 與 `stage2_transform` 的運算公式，反向推導出可通過所有檢查的輸入，或直接在 gdb 中跳過最後的 `jne` 分支。UPX 加殼後，靜態分析會看到 import 表幾乎清空、段區名稱改為 `.upx0`/`.upx1`，入口點指向解密 stub；動態執行到原始 OEP 後才會還原代碼。ptrace 反除錯可在 `call ptrace` 之後強制 `eax/rax` 傳回 0，或直接 `NOP` 掉條件跳轉。時間差檢查則可透過 patch 檢查閾值或跳過時量程式碼來繞過。
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 32 寫自己的 crackme 已完成
 
 ---
 [← 上一課：進階 Reverse 31 加密 exe 完整分析報告](lesson31.html) | [回 Reverse 大綱](../reverse.html)

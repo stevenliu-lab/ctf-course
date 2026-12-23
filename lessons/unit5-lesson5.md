@@ -74,9 +74,6 @@ curl -F "file=@/path/to/image.jpg" 'http://localhost:8080/upload'
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 26 SSRF、檔案上傳進階（PortSwigger lab）已完成
 
 ---
 

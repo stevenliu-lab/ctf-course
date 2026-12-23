@@ -99,13 +99,13 @@ Q2 答案：將 base64 編碼的文字解碼回原始內容。
 Bandit 提示：本處不寫出 Bandit 密碼。若卡住，嘗試將可疑檔案經過 `strings`、`base64 -d`、`tr` 處理，或用 `zcat` / `tar` 解開壓縮再檢查。
 </details>
 
-### 5. 完成勾選框
+### 完成前檢查清單
 
-- [ ] 理解 `grep`、`sort`、`uniq` 等文字處理指令的用途
-- [ ] 能使用 `strings` 從二進位檔撈出可讀文字
-- [ ] 能使用 `base64 -d` 與 `tr` 解碼常見編碼內容
-- [ ] 能使用 `zcat`、`tar` 查看壓縮檔內容
-- [ ] 完成 Bandit 7 到 Bandit 13
+- 理解 `grep`、`sort`、`uniq` 等文字處理指令的用途
+- 能使用 `strings` 從二進位檔撈出可讀文字
+- 能使用 `base64 -d` 與 `tr` 解碼常見編碼內容
+- 能使用 `zcat`、`tar` 查看壓縮檔內容
+- 完成 Bandit 7 到 Bandit 13
 
 ---
 

@@ -87,9 +87,6 @@ int main(void) {
 7. 整個過程請在虛擬機或沙盒中進行，不接觸不明來源的真實惡意樣本。
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 18 手動脫殼找 OEP 已完成
 
 ---
 [← 上一課：進階 Reverse 17 常見殼辨識](lesson17.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 19 字串混淆與控制流平坦化 →](lesson19.html)

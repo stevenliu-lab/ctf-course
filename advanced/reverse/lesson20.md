@@ -110,9 +110,6 @@ public class JavaPractice {
 5. 整個過程請在虛擬機或隔離環境中進行，不接觸不明來源的真實惡意樣本。
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 20 .NET 與 Java 逆向 已完成
 
 ---
 [← 上一課：進階 Reverse 19 字串混淆與控制流平坦化](lesson19.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 21 PyInstaller 解包還原 →](lesson21.html)

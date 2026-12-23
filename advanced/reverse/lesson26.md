@@ -139,9 +139,6 @@ Java_com_example_practice_Verifier_nativeVerify(JNIEnv *env, jclass clazz, jstri
 4. 所有分析皆靜態進行，不需在實體裝置執行未知 APK；改包與安裝請僅在模擬器中進行，執行後用快照還原環境。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 26 APK 結構 已完成
 
 ---
 

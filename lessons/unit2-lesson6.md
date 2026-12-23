@@ -95,9 +95,6 @@ Q2 答案：執行權限（x），通常用 `chmod +x` 加上，並以 `./script
 Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先檢查 crontab 是否有自動執行的任務，寫 shell script 自動化重複動作，並用迴圈嘗試 PIN 組合。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 11 排程任務、腳本與 PIN 爆破（Bandit 21-25）已完成
 
 ---
 

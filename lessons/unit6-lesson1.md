@@ -109,9 +109,6 @@ php test.php
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 27 Natas 22-25（PHP 行為）已完成
 - [ ] Natas 22 完成
 - [ ] Natas 23 完成
 - [ ] Natas 24 完成

@@ -117,9 +117,6 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Android reverse 類題目�
 8. 用 adb install 安裝到模擬器，輸入任意內容確認能繞過驗證。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 27 jadx 與 apktool 改包重簽 已完成
 
 ---
 [← 上一課：進階 Reverse 26 APK 結構](lesson26.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 28 Frida hook Android →](lesson28.html)

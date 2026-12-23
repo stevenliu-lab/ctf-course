@@ -84,9 +84,6 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Native reverse 類題目�
 6. 在隔離環境輸入任意內容，確認驗證可被繞過；比較僅印出參數與修改行為兩種腳本的差異。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 29 Native .so 逆向 已完成
 
 ---
 [← 上一課：進階 Reverse 28 Frida hook Android](lesson28.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 30 CTF 逆向題解題流程 →](lesson30.html)

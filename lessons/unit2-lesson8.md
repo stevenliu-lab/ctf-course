@@ -126,9 +126,6 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，用 `git log`、`git
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 13 Git 基礎操作（Bandit 27-32）已完成
 
 ---
 

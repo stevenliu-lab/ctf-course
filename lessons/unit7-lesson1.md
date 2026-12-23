@@ -132,9 +132,6 @@ readelf -S ./show_addr
 3. return address 存放在 stack 上，屬於目前函式的 stack frame。若輸入資料超過緩衝區大小並蓋過 stack 上的 return address，函式結束返回時 CPU 會跳到攻擊者控制的位址，這就是 buffer overflow 攻擊的基本原理。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 30 程式怎麼跑的（CPU、暫存器、記憶體、stack/heap）已完成
 
 ---
 

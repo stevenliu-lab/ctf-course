@@ -99,9 +99,6 @@ python3 fmt_test.py
 3. 正確寫法應該是 `printf("%s", input)`，讓使用者輸入當作資料；錯誤寫法是 `printf(input)`，讓使用者輸入當成格式指令，才會產生漏洞。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 41 Format string 漏洞（%x 洩漏、%n 寫入）已完成
 
 ---
 

@@ -70,9 +70,6 @@ Bandit 解法方向：本處不寫出 Bandit 密碼或完整指令序列。重�
 </details>
 
 
-### 5. 完成勾選框
-
-- [ ] Lesson 14 shell escape 脫出受限環境（Bandit 32-33）已完成
 
 ---
 

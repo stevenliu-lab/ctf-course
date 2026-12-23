@@ -91,9 +91,6 @@ if __name__ == "__main__":
 9. 若目標為多檔模式（onedir）而非單檔（onefile），解包後會直接得到完整的套件目錄與 .pyc，分析步驟相同。
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 21 PyInstaller 解包還原 已完成
 
 ---
 [← 上一課：進階 Reverse 20 .NET 與 Java 逆向](lesson20.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 22 PE 格式深入 →](lesson22.html)

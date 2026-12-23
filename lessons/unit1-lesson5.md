@@ -88,9 +88,6 @@ openssl s_client -connect localhost:30001
 4. Bandit 17 需透過 `diff` 比對本機兩個密碼相關檔案，找出不同之處即為下一關線索（不直接列出密碼）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課五 綜合實作（串起所有概念，nmap 掃 port 與 Bandit 13-17）已完成
 
 ---
 

@@ -80,12 +80,12 @@ Q2 答案：`find . -type f -readable`。
 Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先用 `file` 判斷可疑檔案類型，再用 `find` 依權限或擁有者縮小範圍。
 </details>
 
-### 5. 完成勾選框
+### 完成前檢查清單
 
-- [ ] 理解 `file` 判斷檔案類型的原理，知道不看副檔名
-- [ ] 能使用 `find` 搭配 `-type f`、`-readable`、`-user`、`-size` 等參數搜尋檔案
-- [ ] 完成 Bandit 4 到 Bandit 7
-- [ ] 能說明 `file` 與 `find` 在 CTF 中的實際應用場景
+- 理解 `file` 判斷檔案類型的原理，知道不看副檔名
+- 能使用 `find` 搭配 `-type f`、`-readable`、`-user`、`-size` 等參數搜尋檔案
+- 完成 Bandit 4 到 Bandit 7
+- 能說明 `file` 與 `find` 在 CTF 中的實際應用場景
 
 ---
 

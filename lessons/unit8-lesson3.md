@@ -122,9 +122,6 @@ python3 ret2win_exploit.py
 3. `p64` 會把位址轉成 8 個位元組的 little-endian 位元組串，適合 64 位元程式；`sendline` 把組好的資料傳給程式，觸發溢位後函式結束會讀取我們蓋進去的位址並跳過去。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 39 Buffer overflow 入門（ret2win 實作）已完成
 
 ---
 

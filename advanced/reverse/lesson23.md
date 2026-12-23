@@ -118,8 +118,6 @@ int main(void) {
 先靜態檢視 PE 匯入表，標記可疑 API；若發現動態載入，追蹤 `GetProcAddress` 回傳的函數指標並下斷點；根據 API 參數與回傳值反推邏輯分支，找到驗證或解密的關鍵點。這裡不給出任何挑戰密碼或 flag。
 </details>
 
-### 完成勾選
-- [ ] 進階 Reverse 23 Windows API 常用面 已完成
 
 ---
 [← 上一課：進階 Reverse 22 PE 格式深入](lesson22.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 24 x64dbg 實作 →](lesson24.html)

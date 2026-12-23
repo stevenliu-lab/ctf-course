@@ -172,9 +172,6 @@ int main(void) {
 
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 2 常用指令精讀 已完成
 
 ---
 [← 上一課：進階 Reverse 1 x86-64 暫存器全貌](lesson1.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 3 System V 呼叫慣例 →](lesson3.html)

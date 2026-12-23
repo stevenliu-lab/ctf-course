@@ -100,9 +100,6 @@ curl -u 'natas29:<你的 Natas 29 密碼>' 'http://natas29.natas.labs.overthewir
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 29 Natas 29-33（Perl / PHP 內部）已完成
 - [ ] Natas 29 完成
 - [ ] Natas 30 完成
 - [ ] Natas 31 完成

@@ -113,9 +113,6 @@ Q2 答案：`curl -i "http://example.com/search?q=ctf"`。若要更詳細也可�
 Natas 提示：本處不寫出 Natas 密碼。Natas 8-11 主要考驗帶認證請求、POST 表單資料、編碼解碼與弱加密；建議先用瀏覽器看頁面提示，再用 curl 驗證猜測，不要直接找完整答案。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 第 10 課：curl 手動發請求（Natas 8-11）已完成
 - [ ] Natas 8 完成
 - [ ] Natas 9 完成
 - [ ] Natas 10 完成

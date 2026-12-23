@@ -97,9 +97,6 @@ int main(int argc, char *argv[]) {
 參考作答應說明：如何在 Ghidra 中找到 verify / check 函式，如何辨識迴圈與終止條件，如何將 C 語言的無號整數溢位模擬為 Python 的 `& 0xFFFFFFFF`，如何逐位組測試輸出，以及如何在 Python 裡重建相同的位元變換並反推合法輸入。實際的合法序號與 flag 請自行透過上述方法產出，不在此處給出。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 9 還原演算法改寫成 Python 已完成。
 
 ---
 

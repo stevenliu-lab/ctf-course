@@ -63,9 +63,6 @@ nc -zv localhost 22
 3. proto 欄位顯示 `tcp` 者為 TCP，`udp` 者為 UDP。
 4. Bandit 15 需先與 30001 端口建立 TLS 連線，再輸入 Bandit 14 的密碼才能取得下一關。
 
-### 5. 完成勾選框
-
-- [ ] 課三 TCP vs UDP（三次握手、可靠 vs 快速）已完成
 
 ---
 

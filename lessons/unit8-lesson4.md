@@ -100,9 +100,6 @@ readelf -l ./prot_default | grep -A 1 GNU_STACK
 3. PIE 是執行檔本身位址隨機化，ASLR 則是作業系統把堆疊、函式庫等載入位址隨機化，兩者都讓攻擊者無法預先知道重要位址，必須先洩漏資訊再計算。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 40 保護機制（canary、NX、PIE、ASLR、RELRO）已完成
 
 ---
 

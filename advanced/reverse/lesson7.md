@@ -185,9 +185,6 @@ gcc -O2 -o practice3 practice3.c
 
 ---
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 7 Ghidra 進階操作 已完成
 
 ---
 

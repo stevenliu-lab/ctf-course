@@ -142,9 +142,6 @@ python3 xor_brute.py
 3. 單字節 XOR 爆破就是把 0~255 每個金鑰都試一次，看哪個解出來像有意義的文字（例如包含 "CTF"、"flag" 或常見英文單字），即為正確金鑰。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 44 古典密碼與 XOR（Caesar、Vigenère、單字節 XOR 爆破）已完成
 
 ---
 

@@ -78,9 +78,6 @@ done
 4. `curl --cookie '名稱=值'`（或 `-b` 簡寫）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 14 Session 攻擊（Natas 18-21）已完成
 
 ---
 

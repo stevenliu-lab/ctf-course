@@ -104,9 +104,6 @@ int main(int argc, char *argv[]) {
 參考作答應說明：如何在 Ghidra 中辨識 accept 與 reject 分支位址，如何用 angr 建立入口狀態並標記 stdin 為符號變數，如何設定 find/avoid 避開路徑爆炸，如何從 found 狀態取得輸入內容，以及如何用 z3 建立位向量與加入約束求解。實際的合法輸入與 flag 請自行透過上述方法產出，不在此處給出。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 10 符號執行 angr 與 z3 已完成。
 
 ---
 

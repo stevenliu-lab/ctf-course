@@ -99,9 +99,6 @@ python3 -c "import codecs; print(codecs.encode(open('rot13.txt').read(), 'rot_13
 3. Python 的 `codecs.encode(s, 'rot_13')` 對同一個字串執行兩次會回到原本，因為 ROT13 移位 13 再移 13 等於沒移。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 43 編碼不是加密（Base64、hex、ROT13）已完成
 
 ---
 

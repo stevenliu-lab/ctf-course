@@ -88,9 +88,6 @@ diff resp1.txt resp2.txt
 4. 伺服器應在每次請求時，於後端驗證使用者是否有權限存取該 ID 對應的資源（伺服器端授權檢查），而不能只信任客戶端傳來的 ID。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 25 越權/IDOR（PortSwigger lab）已完成
 
 ---
 

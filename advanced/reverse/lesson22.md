@@ -104,9 +104,6 @@ int main(void) {
 7. 整個過程請在虛擬機或隔離環境中進行，不接觸不明來源的真實惡意樣本，不將自編譯練習檔案上傳至公開雲端。
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 22 PE 格式深入 已完成
 
 ---
 [← 上一課：進階 Reverse 21 PyInstaller 解包還原](lesson21.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 23 Windows API 常用面 →](lesson23.html)

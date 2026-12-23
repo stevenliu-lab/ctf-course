@@ -77,9 +77,6 @@ volatility -f memdump.raw windows.info
 3. 記憶體與磁碟鑑識只能用公開練習快照檔練習，不得擷取或分析他人電腦的記憶體與磁碟，也不得查詢真實個資。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 52 記憶體與磁碟鑑識概念（Volatility 入門）已完成
 
 ---
 

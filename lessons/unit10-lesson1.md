@@ -102,9 +102,6 @@ binwalk hide.zip
 3. `binwalk` 掃描檔案內容尋找已知檔案簽章（例如 zip、png、pdf），可以發現一個檔案裡是否還藏了其他檔案，並可提取出來。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 48 檔案鑑識入門（file、strings、exiftool、binwalk）已完成
 
 ---
 

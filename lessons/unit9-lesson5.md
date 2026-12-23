@@ -108,9 +108,6 @@ python3 aes_demo.py
 3. Padding oracle 攻擊利用伺服器對「填補正確與否」的不同回應，逐位推斷明文，屬較進階主題，入門只要知道此概念即可。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 47 對稱加密與模式弱點（AES、ECB 洩漏、padding oracle 概念）已完成
 
 ---
 

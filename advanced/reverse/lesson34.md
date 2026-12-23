@@ -107,13 +107,13 @@ IOC 清單範例：
 每個 IOC 皆來自靜態字串與動態監控的交叉驗證，靜態提供線索，動態確認實際發生。
 </details>
 
-### 5. 完成勾選
+### 完成前檢查清單
 
-- [ ] 撰寫含寫檔、連本機埠、改設定的無害練習程式並編譯
-- [ ] 用 strings 與 FLOSS 靜態萃取 IOC 並存為 static_ioc.txt
-- [ ] 在隔離環境中用 Procmon/Wireshark/Regshot 或 strace/ltrace 動態監控
-- [ ] 整理靜態與動態 IOC 成清單並說明來源與意義
-- [ ] 確認所有練習僅使用自己編譯的無害程式，未碰觸真實惡意樣本
+- 撰寫含寫檔、連本機埠、改設定的無害練習程式並編譯
+- 用 strings 與 FLOSS 靜態萃取 IOC 並存為 static_ioc.txt
+- 在隔離環境中用 Procmon/Wireshark/Regshot 或 strace/ltrace 動態監控
+- 整理靜態與動態 IOC 成清單並說明來源與意義
+- 確認所有練習僅使用自己編譯的無害程式，未碰觸真實惡意樣本
 
 ---
 [← 上一課：R133 惡意文件與腳本分析](lesson33.html) | [回中階 Reverse 目錄](../reverse-r1.html) | [下一套：進階 Reverse →](../reverse-r2.html)

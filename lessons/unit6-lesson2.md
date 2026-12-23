@@ -85,9 +85,6 @@ php -r 'class A { function __wakeup() { echo "woke\n"; } } $o = new A(); echo se
 
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 28 Natas 26-28（反序列化）已完成
 - [ ] Natas 26 完成
 - [ ] Natas 27 完成
 - [ ] Natas 28 完成

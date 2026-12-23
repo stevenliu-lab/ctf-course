@@ -81,12 +81,12 @@ Q2 答案：`:!bash` 或 `:shell`（在 vim 命令模式下）。
 Bandit 提示：本處不寫出 Bandit 密碼。若卡住，嘗試以 vim/less 開啟任何可讀檔案，然後在內部執行外部 shell 脫出受限環境。
 </details>
 
-### 5. 完成勾選框
+### 完成前檢查清單
 
-- [ ] 閱讀完「概念講解」，說明受限 shell 的主要限制是什麼。
-- [ ] 在 Arch Linux 上嘗試 vim 的 `:!bash` 與 `:shell`，觀察是否能取得一般 shell。
-- [ ] 試著在 less 內輸入 `!bash`，記錄結果。
-- [ ] 完成 Bandit 25 到 Bandit 27 關卡。
+- 閱讀完「概念講解」，說明受限 shell 的主要限制是什麼。
+- 在 Arch Linux 上嘗試 vim 的 `:!bash` 與 `:shell`，觀察是否能取得一般 shell。
+- 試著在 less 內輸入 `!bash`，記錄結果。
+- 完成 Bandit 25 到 Bandit 27 關卡。
 
 ---
 

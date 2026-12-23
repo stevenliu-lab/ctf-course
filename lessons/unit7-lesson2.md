@@ -129,9 +129,6 @@ quit
 3. `call 函數位址` 會先將「call 下一條指令」的位址壓入 stack（當作回傳位址），再跳到函數開頭執行；函數結束時 `ret` 從 stack 彈出那個回傳位址，跳回去繼續執行。因此 `call` 與 `ret` 成對，stack 上的回傳位址就是 `ret` 知道要回哪裡的依據。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 31 組合語言入門（mov、cmp、jmp、call）已完成
 
 ---
 

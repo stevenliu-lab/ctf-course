@@ -100,9 +100,6 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Android reverse 類題目�
 8. 在模擬器輸入任意內容，確認驗證能被繞過；嘗試將腳本改為只印出參數而不修改行為，比較兩者差異。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 28 Frida hook Android 已完成
 
 ---
 [← 上一課：進階 Reverse 27 jadx 與 apktool 改包重簽](lesson27.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 29 Native .so 逆向 →](lesson29.html)

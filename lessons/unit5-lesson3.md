@@ -72,9 +72,6 @@ ss -tuln | grep ':80'
 4. 對使用者輸入進行正確的逸出/編碼（output encoding），並對輸入做嚴格驗證，不要直接將不可信資料插入 HTML。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 24 XSS（PortSwigger lab）已完成
 
 ---
 

@@ -154,9 +154,6 @@ int main(void) {
 4. 全程在虛擬機或隔離容器中執行，執行後用快照還原環境，不將練習檔案上傳公開雲端，不接觸不明來源的真實惡意樣本。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 25 惡意程式分析概念 已完成
 
 ---
 [← 上一課：進階 Reverse 24 x64dbg 實作](lesson24.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 26 APK 結構 →](lesson26.html)

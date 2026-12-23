@@ -107,9 +107,6 @@ hashcat -m 0 -a 0 hashes.txt wordlist.txt
 3. John the Ripper 與 hashcat 僅能在合法授權範圍使用（如自己的練習檔、CTF 題目），不得用於破解他人真實帳號或密碼。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 45 Hash 與密碼爆破（MD5/SHA、john、hashcat 概念）已完成
 
 ---
 

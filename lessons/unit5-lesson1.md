@@ -89,9 +89,6 @@ curl -u 'natas14:<你的 Natas 14 密碼>' 'http://natas14.natas.labs.overthewir
 4. `sqlite3`（需先以 `sudo pacman -S sqlite` 安裝）。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] 課 13 SQL injection（Natas 14-17）已完成
 
 ---
 

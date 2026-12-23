@@ -92,13 +92,13 @@ PDF JavaScript 分析範例：建立含開啟警告腳本的 PDF，執行 `pdfid
 混淆腳本分析範例：寫一個 PowerShell 腳本，將 "Write-Host 練習結束" 經過 base64 編碼後以 `iex` 執行。直接 `strings` 只能看到亂碼字串，將該字串貼入 CyberChef 的 From Base64 模組即可還原原始命令。這顯示簡單編碼可以繞過字串比對，但無法隱藏執行邏輯本身。grep 搜尋 "iex" 或 "Invoke-Expression" 可以快速定位可疑的動態執行點。
 </details>
 
-### 5. 完成勾選
+### 完成前檢查清單
 
-- [ ] 建立無害 Office 巨集文件並用 olevba/oleid 分析
-- [ ] 建立含 JavaScript 的 PDF 練習檔並用 pdfid/peepdf 分析
-- [ ] 撰寫混淆 JavaScript/PowerShell 腳本並用 CyberChef 解碼還原
-- [ ] 對練習檔使用 strings 與 grep 搜尋可疑關鍵字並寫分析筆記
-- [ ] 確認所有練習僅使用自己產生的無害檔案，未碰觸真實惡意樣本
+- 建立無害 Office 巨集文件並用 olevba/oleid 分析
+- 建立含 JavaScript 的 PDF 練習檔並用 pdfid/peepdf 分析
+- 撰寫混淆 JavaScript/PowerShell 腳本並用 CyberChef 解碼還原
+- 對練習檔使用 strings 與 grep 搜尋可疑關鍵字並寫分析筆記
+- 確認所有練習僅使用自己產生的無害檔案，未碰觸真實惡意樣本
 
 ---
 [← 上一課：R132 寫自己的 crackme](lesson32.html) | [回中階 Reverse 目錄](../reverse-r1.html) | [下一課：R134 IOC 萃取與行為監控 →](lesson34.html)

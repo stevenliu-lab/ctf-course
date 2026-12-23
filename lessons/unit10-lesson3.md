@@ -84,9 +84,6 @@ wireshark practice.pcapng
 3. 追蹤串流（follow stream）會把同一個 TCP 連線的所有封包依序組合，把零碎的資料還原成可讀的請求與回應對話，適合找旗標。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 50 封包分析（Wireshark、tshark、追蹤串流）已完成
 
 ---
 

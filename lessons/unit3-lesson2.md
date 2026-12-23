@@ -71,9 +71,6 @@ Natas 提示：本處不寫出 Natas 密碼。Natas 2-3 主要考的是「尋找
 </details>
 
 
-### 5. 完成勾選框
-
-- [ ] Lesson 16 HTTPS/TLS 加密通訊（Natas 2-3）已完成
 
 ---
 

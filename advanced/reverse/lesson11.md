@@ -258,9 +258,6 @@ int main(int argc, char *argv[]) {
 參考作答應說明：如何在 Ghidra 中辨識分發器迴圈與 handler table，如何透過交叉參考把每個 opcode 對應到 handler 函式，如何反推 operand 編碼與條件分支規則，如何把 bytecode 反組譯成可讀的偽指令並找出通過檢查的輸入條件，以及如何用 gdb 單步驗證 handler 行為。實際的合法輸入與 flag 請自行透過上述方法產出，不在此處給出。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 11 虛擬機保護概念 已完成。
 
 ---
 

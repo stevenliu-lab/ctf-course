@@ -129,9 +129,6 @@ python3 echo_client.py
 3. Python 連線互動練習只能連本機或 CTF 題目伺服器，不得連入他人真實系統，範圍限於本機與 CTF 公開練習題。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 55 Python 腳本解雜題（自動化處理、連線互動）已完成
 
 ---
 

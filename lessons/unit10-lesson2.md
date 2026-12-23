@@ -104,9 +104,6 @@ zsteg -a practice.png
 3. 圖片隱寫練習只能用自己建立的練習圖片，不得檢查他人私人照片或查詢真實個資，範圍限於本機與 CTF 公開練習題。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 49 圖片隱寫（LSB、steghide、zsteg）已完成
 
 ---
 

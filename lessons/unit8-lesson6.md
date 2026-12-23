@@ -90,9 +90,6 @@ strings ./rop_demo
 3. 開啟 ASLR/PIE 後 libc 載入位址會隨機化，所以 ret2libc 必須先洩漏某個 libc 函式的實際位址，再根據偏移計算 system 的位址，這屬較進階的步驟。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 42 ROP 入門（gadget、ret2libc 概念）已完成
 
 ---
 

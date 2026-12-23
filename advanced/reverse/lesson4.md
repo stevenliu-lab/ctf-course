@@ -137,9 +137,6 @@ int main(void) {
 
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 4 Stack frame 完整拆解 已完成
 
 ---
 [← 上一課：進階 Reverse 3 System V 呼叫慣例](lesson3.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 5 編譯器最佳化對反編譯的影響 →](lesson5.html)

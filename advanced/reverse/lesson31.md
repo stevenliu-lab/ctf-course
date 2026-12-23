@@ -100,9 +100,6 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Reverse 類題目，常見
 7. 將靜態偵察結果、關鍵函式位址、解密邏輯、動態擷取內容與驗證結果整理成完整分析報告。
 </details>
 
-### 完成勾選
-
-- [ ] 進階 Reverse 31 加密 exe 完整分析報告 已完成
 
 ---
 [← 上一課：進階 Reverse 30 CTF 逆向題解題流程](lesson30.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 32 寫自己的 crackme →](lesson32.html)

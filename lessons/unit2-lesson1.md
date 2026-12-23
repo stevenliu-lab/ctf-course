@@ -97,9 +97,6 @@ Bandit 提示：本處不寫出 Bandit 密碼。若卡住，先用 `ls -a` 列�
 </details>
 
 
-### 5. 完成勾選框
-
-- [ ] Lesson 6：特殊檔名與隱藏檔（Bandit 0-4）已完成
 
 ---
 

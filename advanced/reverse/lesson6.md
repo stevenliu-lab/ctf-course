@@ -172,9 +172,6 @@ qemu-aarch64 ./practice1
 
 ---
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 6 ARM64 基礎對照 已完成
 
 ---
 

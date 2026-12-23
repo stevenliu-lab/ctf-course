@@ -111,9 +111,6 @@ int main(void) {
 
 </details>
 
-### 5. 完成勾選
-
-- [ ] 進階 Reverse 1 x86-64 暫存器全貌 已完成
 
 ---
 [← 回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 2 常用指令精讀 →](lesson2.html)

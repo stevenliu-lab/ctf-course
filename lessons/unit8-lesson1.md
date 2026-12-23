@@ -103,9 +103,6 @@ python3 pwn_test.py
 3. pwntools 的 `process` 用來啟動本機程式，`sendline` 傳送一行資料，`recvall` 把程式輸出全部讀取，最後記得用 `close` 結束程序，避免殘留行程。
 </details>
 
-### 5. 完成勾選框
-
-- [ ] Lesson 37 Pwn 是什麼（記憶體漏洞、pwntools 環境）已完成
 
 ---
 
