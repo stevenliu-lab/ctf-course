@@ -3,7 +3,7 @@ layout: page
 title: "進階課程：Reverse 逆向工程大綱"
 ---
 
-基礎課程 Lesson 30-36 的延伸。先看大綱，講義之後逐課補上。
+基礎課程 Lesson 30-36 的延伸。共 32 課，依序讀、每課作業真的動手做。
 
 ## 前置條件
 
@@ -13,68 +13,56 @@ title: "進階課程：Reverse 逆向工程大綱"
 
 ## 第一階段：組合語言與呼叫慣例
 
-1. x86-64 暫存器全貌（rax-r15、rip、rsp、rbp、rflags）
-2. 常用指令精讀：mov、lea、cmp、test、條件跳轉、call/ret、push/pop
-3. System V 呼叫慣例：參數傳遞（rdi、rsi、rdx、rcx、r8、r9）、回傳值、caller/callee-saved
-4. Stack frame 完整拆解：區域變數、陣列、結構體在 stack 上的佈局
-5. 編譯器最佳化等級（-O0 到 -O3）對反編譯的影響，inline 與迴圈展開
-6. ARM64 基礎對照（手機與嵌入式題目常見）
-
-練習：自己寫 C 程式、編譯後用 Ghidra 對照原始碼；crackmes.one 難度 1-2。
+1. [進階 Reverse 1：x86-64 暫存器全貌](reverse/lesson1.html)
+2. [進階 Reverse 2：常用指令精讀](reverse/lesson2.html)
+3. [進階 Reverse 3：System V 呼叫慣例](reverse/lesson3.html)
+4. [進階 Reverse 4：Stack frame 完整拆解](reverse/lesson4.html)
+5. [進階 Reverse 5：編譯器最佳化對反編譯的影響](reverse/lesson5.html)
+6. [進階 Reverse 6：ARM64 基礎對照](reverse/lesson6.html)
 
 ## 第二階段：靜態分析進階
 
-7. Ghidra 進階：改型別與結構體、函式簽名、交叉參照（xrefs）、書籤與註解整理
-8. 認出常見函式：字串處理、記憶體操作、加密迴圈、查表（S-box）
-9. 靜態分析還原演算法：把反編譯的邏輯改寫成 Python 重現
-10. 符號執行入門：angr 找輸入路徑、約束求解（z3）解驗證邏輯
-11. 虛擬機保護（VMProtect 類）概念：自訂指令集、handler 辨識
-
-練習：crackmes.one 難度 2-3；picoCTF Reverse Engineering 中階題。
+7. [進階 Reverse 7：Ghidra 進階操作](reverse/lesson7.html)
+8. [進階 Reverse 8：認出常見函式與加密迴圈](reverse/lesson8.html)
+9. [進階 Reverse 9：還原演算法改寫成 Python](reverse/lesson9.html)
+10. [進階 Reverse 10：符號執行 angr 與 z3](reverse/lesson10.html)
+11. [進階 Reverse 11：虛擬機保護概念](reverse/lesson11.html)
 
 ## 第三階段：動態分析進階
 
-12. gdb 進階：條件斷點、watchpoint、追蹤腳本（gdb Python）、pwndbg/GEF
-13. Patch 與繞過：改跳轉、改回傳值、NOP 掉檢查
-14. Frida 動態插樁：hook 函式、改參數與回傳、追蹤加密前後資料
-15. strace/ltrace 系統呼叫與函式庫呼叫追蹤
-16. 反除錯手法與對策：ptrace 檢查、時間檢查、斷點偵測
-
-練習：自己寫帶反除錯的 crackme 再自己破；Frida hook 自己編譯的程式。
+12. [進階 Reverse 12：gdb 進階與 pwndbg](reverse/lesson12.html)
+13. [進階 Reverse 13：Patch 與繞過檢查](reverse/lesson13.html)
+14. [進階 Reverse 14：Frida 動態插樁](reverse/lesson14.html)
+15. [進階 Reverse 15：strace 與 ltrace 追蹤](reverse/lesson15.html)
+16. [進階 Reverse 16：反除錯與對策](reverse/lesson16.html)
 
 ## 第四階段：加殼與混淆
 
-17. 常見殼辨識：UPX、MPRESS、自寫殼的特徵（entropy、section、import 表）
-18. 手動脫殼：找 OEP、dump 記憶體、重建 import 表
-19. 字串與常數混淆：XOR 解密迴圈、控制流平坦化（ollvm）概念
-20. .NET 與 Java 逆向：dnSpy/ILSpy、jadx，IL 與 bytecode 基礎
-21. Python 打包程式逆向：PyInstaller 解包、.pyc 反編譯
-
-練習：UPX 加殼的 crackme 脫殼；PyInstaller 打包的小程式還原原始碼。
+17. [進階 Reverse 17：常見殼辨識](reverse/lesson17.html)
+18. [進階 Reverse 18：手動脫殼找 OEP](reverse/lesson18.html)
+19. [進階 Reverse 19：字串混淆與控制流平坦化](reverse/lesson19.html)
+20. [進階 Reverse 20：.NET 與 Java 逆向](reverse/lesson20.html)
+21. [進階 Reverse 21：PyInstaller 解包還原](reverse/lesson21.html)
 
 ## 第五階段：Windows 逆向
 
-22. PE 格式深入：section、import/export、TLS callback、資源段
-23. Windows API 常用面：檔案、登錄檔、網路、程序建立
-24. x64dbg 實作：下 API 斷點、追蹤序號驗證
-25. 惡意程式分析概念：靜態指標、行為分析、沙箱觀察（只在隔離環境）
-
-練習：crackmes.one Windows 題；FLARE 歷年挑戰的入門題。
+22. [進階 Reverse 22：PE 格式深入](reverse/lesson22.html)
+23. [進階 Reverse 23：Windows API 常用面](reverse/lesson23.html)
+24. [進階 Reverse 24：x64dbg 實作](reverse/lesson24.html)
+25. [進階 Reverse 25：惡意程式分析概念](reverse/lesson25.html)
 
 ## 第六階段：Android 逆向
 
-26. APK 結構：dex、smali、AndroidManifest、簽章
-27. jadx 靜態分析與 apktool 改包重簽
-28. Frida 在 Android 上 hook Java 與 native 層
-29. Native .so 逆向：JNI 介面、Ghidra 分析 ARM64
-
-練習：自己寫的 Android app 改掉驗證邏輯重簽安裝。
+26. [進階 Reverse 26：APK 結構](reverse/lesson26.html)
+27. [進階 Reverse 27：jadx 與 apktool 改包重簽](reverse/lesson27.html)
+28. [進階 Reverse 28：Frida hook Android](reverse/lesson28.html)
+29. [進階 Reverse 29：Native .so 逆向](reverse/lesson29.html)
 
 ## 第七階段：綜合實戰
 
-30. CTF 逆向題解題流程：先分類（本機驗證/連網/演算法還原）再選工具
-31. 加密 exe 實戰（基礎課程 Lesson 57 延伸）：完整分析報告寫法
-32. 寫自己的 crackme 給別人破：驗證邏輯設計、加殼、反除錯
+30. [進階 Reverse 30：CTF 逆向題解題流程](reverse/lesson30.html)
+31. [進階 Reverse 31：加密 exe 完整分析報告](reverse/lesson31.html)
+32. [進階 Reverse 32：寫自己的 crackme](reverse/lesson32.html)
 
 ## 工具清單
 
