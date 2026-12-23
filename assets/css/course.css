@@ -80,3 +80,16 @@ a:hover{text-decoration:underline}
   .page-main{padding:16px}
 }
 @media(max-width:520px){.tier-grid{grid-template-columns:1fr}}
+.catalog details.course-group{background:#fff;border:1px solid #DFE2ED;border-radius:24px;overflow:hidden;margin:0 0 20px}
+.catalog details.course-group>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 28px;font-size:22px;font-weight:700}
+.catalog details.course-group>summary::-webkit-details-marker{display:none}
+.catalog details.course-group>summary::after{content:"▾";color:#30568B;font-size:18px}
+.catalog details.course-group[open]>summary::after{content:"▴"}
+.course-group-meta{color:#43474F;font-size:14px;font-weight:400;white-space:nowrap}
+.course-group-body{padding:0 16px 16px}
+.catalog details.unit-group{border:1px solid #EEEDF2;border-radius:16px;margin:0 0 10px;overflow:hidden}
+.catalog details.unit-group>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 20px;font-weight:600;background:#F9F9FE}
+.catalog details.unit-group>summary::-webkit-details-marker{display:none}
+.catalog details.unit-group>summary::after{content:"▾";color:#30568B}
+.catalog details.unit-group[open]>summary::after{content:"▴"}
+.catalog details.unit-group ul{border:none;border-radius:0;padding:4px 0 8px}
