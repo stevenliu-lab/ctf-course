@@ -7,9 +7,9 @@ title: "課程結構：基礎 / 中階 / 進階 / 專家"
 每一套都是完整結構：讀完一套，該難度該類別的東西都齊了，不用跳套找。
 
 代號規則：類別字母 + 三位數字。R=Reverse、W=Web、P=Pwn、C=Crypto、
-F=Forensics、M=Misc；百位數是套：1=基礎、2=中階、3=進階、4=專家，
-後兩位是課號。例：R201 = 中階 Reverse 第 1 課，R221 = 中階 Reverse
-第 21 課（PyInstaller 解包），R301 = 進階 Reverse 第 1 課。
+F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家（基礎套照舊用 Lesson 編號），
+後兩位是課號。例：R101 = 中階 Reverse 第 1 課，R121 = 中階 Reverse
+第 21 課（PyInstaller 解包），R201 = 進階 Reverse 第 1 課，R301 = 專家 Reverse 第 1 課。
 
 ## 基礎套（已完成，56 課）
 
