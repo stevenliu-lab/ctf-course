@@ -1,55 +1,49 @@
-# 網路基礎 + Web 安全 + 逆向工程
+# CTF 自學課程：基礎到專家
 
-從網路怎麼通，到 Web 漏洞怎麼打。一套自學型課程：文字講義配實戰挑戰，不用看影片，不用等人教，打開就能自己學。
+一套完整的資安自學課程：文字講義配實戰挑戰，不用看影片，不用等人教，打開就能自己學。
 
-## 這套課程在做什麼
+課程分四套難度——**基礎、中階、進階、專家**——每一套都涵蓋六大類：
+Web、Reverse（逆向）、Pwn、Crypto、Forensics（鑑識）、Misc。
+每一套都是完整結構：讀完一套，該難度該類別的東西都齊了。
 
-多數資安入門課程不是太理論，就是直接丟工具叫你背指令。這套不一樣：先把網路和 Web 的運作原理講清楚，再用 OverTheWire 的 Bandit / Natas 挑戰逐關驗證，學完一課就動手破一關，概念和手感一起長。
-
-- **有脈絡**：IP → DNS → TCP/UDP → Port → HTTP → Cookie → 漏洞，每一課都接著上一課，不跳步
-- **自學設計**：每課講義後面有作業，卡住有分級提示（提示一、提示二），答案摺疊自己對，不貼挑戰密碼
-- **文字優先**：講義和挑戰都是文字，隨查隨用，不用拖影片進度條
-
-## 適合誰
-
-- 想打 CTF、對 Web 安全有興趣，但不知道從哪開始的人
-- 會一點 Linux 指令（`ls`、`cat`、`ssh`），想補齊網路和 Web 基礎的人
-- 不想看長影片，喜歡讀講義＋動手破關的人
-
-不需要資安背景。需要一台能跑 Linux 指令的電腦，和願意自己動手的耐心。
+線上閱讀：https://stevenliu-lab.github.io/ctf-course/
 
 ## 怎麼學
 
-1. 照單元順序讀講義，一課一課來
-2. 做每課後面的作業：概念驗證題在自己電腦上做，挑戰作業去 Bandit / Natas 破關
-3. 卡住先看 `challenges/` 的分級提示，提示一不夠再看提示二，最後才展開答案對照
+1. 從基礎套照順序讀，一課一課來
+2. 每課後面有作業：概念驗證題在自己電腦上做，挑戰作業去 Bandit / Natas /
+   PortSwigger / picoCTF / crackmes.one 破關
+3. 卡住先看分級提示（提示一方向、提示二關鍵指令），最後才展開摺疊答案對照
+4. 基礎讀完選一個類別專精，照中階 → 進階 → 專家往上讀
 
-## 六單元總覽
+## 代號規則
 
-| 單元 | 名稱 | 核心內容 | 對應挑戰 |
-|------|------|----------|----------|
-| Unit 1 | 網路怎麼通 | IP、子網路、DNS、TCP/UDP、Port | Bandit 13-17（網路段） |
-| Unit 2 | Linux 指令補完 | 讀檔、find 權限、grep/base64/ROT13、SSH 金鑰、Git | Bandit 0-33 |
-| Unit 3 | Web 怎麼運作 | HTTP、HTTPS/TLS、Cookie/Session、同源政策 | Natas 0-7 |
-| Unit 4 | 工具實作 | curl、瀏覽器開發者工具、Burp Suite | Natas 8-13 |
-| Unit 5 | Web 攻擊入門 | SQL injection、Session 攻擊、XSS、IDOR、SSRF | Natas 14-21、PortSwigger、picoCTF |
-| Unit 6 | 進階 | 反序列化、逆向 Ghidra/組合語言 | Natas 22-33 |
+中階以上用「類別字母 + 三位數字」：R=Reverse、W=Web、P=Pwn、C=Crypto、
+F=Forensics、M=Misc；百位數是套（1=中階、2=進階、3=專家），後兩位是課號。
+例：R121 = 中階 Reverse 第 21 課。基礎套照舊用 Lesson 編號。
 
-## 進度勾選清單
+## 四套總覽
 
-複製這份清單到自己的筆記，學完一項勾一項：
+| 套 | 程度對照 | 內容 |
+|----|----------|------|
+| 基礎 | picoCTF Easy、eJPT / Security+ 入門 | 56 課：網路、Linux、Web、工具、攻擊入門、六大類入門 |
+| 中階 | picoCTF Medium、OSCP 入門 / eCPPT | 六類各一面，Reverse 34 課先行 |
+| 進階 | picoCTF Hard、OSED / OSEE | kernel、韌體、反作弊、heap 全套、格攻擊等 |
+| 專家 | 研究級 | 0day 挖掘、fuzzing、硬體攻擊、寫工具與發表 |
 
-- [ ] 第一單元：網路怎麼通
-- [ ] 第二單元：Linux 指令補完（Bandit 0-33）
-- [ ] 第三單元：Web 怎麼運作 + Natas 0-7
-- [ ] 第四單元：工具實作 + Natas 8-13
-- [ ] 第五單元：Web 攻擊入門
-- [ ] 第六單元：進階
+完整結構與各套目錄連結見 [STRUCTURE.md](STRUCTURE.md)。
 
-## 說明
+## 適合誰
 
-挑戰平台為 [OverTheWire](https://overthewire.org/wargames/)（Bandit / Natas），免費公開。本課程只寫概念和分級提示，不公開任何關卡密碼或完整答案，請自己破關。所有技術只能用在練習平台和自己有權限的系統上。
+- 想打 CTF 或走資安，不知道從哪開始的人
+- 不想看長影片，喜歡讀講義＋動手破關的人
+- 不需要資安背景；需要一台能跑 Linux 指令的電腦
+
+## 規則
+
+- 講義不放挑戰密碼與 flag 答案，提示分級、答案摺疊
+- 所有練習都在練習場或自己的環境做；未授權測試真網站是犯法
 
 ## 授權
 
-MITNC-1.0（MIT + NO CLAUDE），詳見 [LICENSE](LICENSE)。
+MITNC-1.0，見 [LICENSE](LICENSE)。
