@@ -96,6 +96,8 @@ title: 網路基礎 + Web 安全 + 逆向工程
 - [Lesson 55：Python 腳本解雜題（自動化處理、連線互動）](lessons/unit11-lesson3.html)
 - [Lesson 56：Jail 逃逸概念（Python jail、受限環境繞過）](lessons/unit11-lesson4.html)
 
-## 進階課程
+## 課程結構與中階以上
 
-- [Reverse 逆向工程大綱](advanced/reverse.html)
+- [課程結構：基礎 / 中階 / 進階 / 專家](STRUCTURE.html)
+- [中階 Reverse（R101-R134）目錄](advanced/reverse-r1.html)
+- [進階 Reverse（R201-R220）目錄](advanced/reverse-r2.html)
