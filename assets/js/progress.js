@@ -122,15 +122,20 @@ if (!window.__ctfProgressLoaded) {
         const box = document.createElement("div");
         box.className = "quiz-box";
         box.innerHTML = `<h3>課末測驗（${quiz.length} 題）</h3>`;
-        try {
-          const prev = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}")[currentId];
-          if (prev && typeof prev === "object") {
-            const note = document.createElement("p");
-            note.className = "quiz-explain";
-            note.textContent = `上次作答：${prev.score} / ${prev.total}（${new Date(prev.at).toLocaleString("zh-TW")}），可以重答更新紀錄。`;
-            box.appendChild(note);
-          }
-        } catch {}
+        const note = document.createElement("p");
+        note.className = "quiz-explain"; note.id = "quiz-prev"; note.hidden = true;
+        box.appendChild(note);
+        window.__showQuizPrev = () => {
+          try {
+            let prev = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}")[currentId];
+            if (typeof prev === "number") prev = { score: prev, total: quiz.length };
+            if (prev && typeof prev === "object") {
+              note.hidden = false;
+              note.textContent = `上次作答：${prev.score} / ${prev.total}` + (prev.at ? `（${new Date(prev.at).toLocaleString("zh-TW")}）` : "") + "，可以重答更新紀錄。";
+            }
+          } catch {}
+        };
+        window.__showQuizPrev();
         let answered = 0, correct = 0; const picks = [];
         quiz.forEach((item, qi) => {
           const q = document.createElement("div");
@@ -189,6 +194,12 @@ if (!window.__ctfProgressLoaded) {
       try {
         const snap = await getDoc(doc(db, "users", u.uid));
         const remote = snap.exists() ? (snap.data().completed || {}) : {};
+        const remoteQuiz = snap.exists() ? (snap.data().quiz || {}) : {};
+        if (Object.keys(remoteQuiz).length) {
+          const localQuiz = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}");
+          localStorage.setItem("ctf-course-quiz", JSON.stringify({ ...remoteQuiz, ...localQuiz }));
+          window.__showQuizPrev?.();
+        }
         completed = { ...remote, ...completed }; // 本機與雲端聯集，不遺失
         saveLocal();
         await saveRemote();
