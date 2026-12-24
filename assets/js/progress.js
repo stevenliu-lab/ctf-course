@@ -111,6 +111,25 @@ if (!window.__ctfProgressLoaded) {
   }
 
 
+  // ---- 課程內頁：每節包成卡片 ----
+  if (isLessonPage) {
+    const content = document.querySelector(".post-content");
+    if (content && !content.dataset.cardified) {
+      content.dataset.cardified = "1";
+      let card = null;
+      [...content.childNodes].forEach((node) => {
+        if (node.nodeType === 1 && node.tagName === "H3") {
+          card = document.createElement("section");
+          card.className = "lesson-card";
+          content.insertBefore(card, node);
+          card.appendChild(node);
+        } else if (card && !(node.nodeType === 1 && node.tagName === "HR")) {
+          card.appendChild(node);
+        }
+      });
+    }
+  }
+
   // ---- 筆記欄（存 Bandit key 等私人筆記）----
   if (isLessonPage) {
     const content = document.querySelector(".post-content");

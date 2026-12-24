@@ -135,3 +135,40 @@ details.unit-group.track-group li:last-child{border-bottom:none}
 .post-content table{display:block;overflow-x:auto}
 .post-content pre{max-width:100%}
 .quiz-opt{white-space:normal;overflow-wrap:anywhere}
+
+/* ===== Stitch redesign 2026-12-24 ===== */
+body{background:#F6F8FB}
+.site-header{background:#fff;border-bottom:1px solid #DCE3EE;max-width:none;padding:14px max(24px,calc((100% - 1120px)/2));align-items:center}
+.site-footer{background:#fff;border-top:1px solid #DCE3EE;max-width:none;padding:28px max(24px,calc((100% - 1120px)/2)) 40px}
+.brand{font-family:inherit;font-weight:700;font-size:17px}
+.site-nav a{padding:8px 14px;border-radius:999px;font-weight:600}
+.site-nav a:hover{background:#EBF2FC;text-decoration:none;color:#0B4FCE}
+.hero>div:first-child{background:#fff;border:1px solid #DCE3EE;border-radius:24px;padding:36px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.progress-card{border-color:#DCE3EE;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+#progress-fill{background:#0B4FCE}
+#progress-pct{color:#0B4FCE;font-size:22px}
+.tier-card{border:none;border-radius:24px;min-height:170px;display:flex;flex-direction:column}
+.tier-card h3{margin:0 0 24px;font-size:24px}
+.tier-count{background:rgba(255,255,255,.75);border-radius:999px;padding:2px 10px;font-weight:700}
+.cat-card{border-color:#DCE3EE;border-radius:24px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.cat-card h3{color:#0B4FCE}
+.lesson{max-width:860px}
+.lesson-title{border-bottom:none;margin-bottom:10px;padding-bottom:0}
+.lesson-meta{display:inline-block;background:#EBF2FC;color:#1E3A5F;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;margin:0 0 28px}
+.lesson-card{background:#fff;border:1px solid #DCE3EE;border-radius:24px;padding:30px 34px;margin:0 0 24px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.lesson-card>h3:first-child{margin-top:0}
+.post-content details{background:#F1EEFA;border:none;border-radius:999px;padding:14px 22px}
+.post-content details[open]{border-radius:20px}
+.quiz-box{border-color:#DCE3EE;border-radius:24px;padding:30px 34px;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.quiz-q{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quiz-q>p{grid-column:1/-1}
+.quiz-opt{margin:0;background:#EEF3F9;border-color:#D8DEE9;border-radius:6px;padding:12px 16px;min-height:48px}
+.quiz-explain{grid-column:1/-1}
+.quiz-right{background:#D9F2DF!important;border-color:#2E7D46!important;font-weight:700}
+.quiz-wrong{background:#FBE3E3!important;border-color:#C0392B!important}
+@media(max-width:640px){
+  .lesson-card,.quiz-box{padding:22px 20px}
+  .quiz-q{grid-template-columns:1fr}
+  .hero>div:first-child{padding:26px 22px}
+  .tier-card{min-height:0}
+}
