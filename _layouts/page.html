@@ -1,10 +1,231 @@
 ---
-layout: default
 ---
-<article class="lesson">
-  <a class="back-link" href="{{ '/' | relative_url }}">← 返回目錄</a>
-  <h1 class="lesson-title">{{ page.title | escape }}</h1>
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} — stevenliu-lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#495C95',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF2FC',
+        'on-secondary-container': '#1E3A8A',
+        'background': '#F8FAFC',
+        'on-background': '#191B23',
+        'surface': '#FFFFFF',
+        'on-surface': '#191B23',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E7E7F3',
+        'surface-container-high': '#E1E2ED',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#D5D9E6',
+        'pastel-blue': '#EBF2FC',
+        'on-pastel-blue': '#172554',
+        'pastel-mint': '#E9F5EF',
+        'on-pastel-mint': '#14532D',
+        'pastel-lavender': '#F1EEFA',
+        'on-pastel-lavender': '#3B0764',
+        'pastel-peach': '#FBF0E8',
+        'on-pastel-peach': '#7C2D12',
+        'code-surface': '#111827',
+        'on-code-surface': '#F8FAFC',
+        'code-flag': '#60A5FA',
+        'code-string': '#4ADE80',
+        'code-number': '#FACC15',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+<link rel="stylesheet" href="/ctf-course/assets/css/course.css?v=20261224h">
+</head>
+<body class="bg-background text-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared App Header -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+      <a href="https://stevenliu-lab.github.io/" class="inline-flex items-center gap-gutter-sm min-h-[44px] text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-pastel-blue text-primary shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">terminal</span>
+        </span>
+        <span class="font-title text-title-md tracking-tight" data-design-text-token="title-md">stevenliu-lab</span>
+      </a>
+
+      <nav aria-label="主要導覽" class="site-header flex flex-wrap items-center gap-gutter-sm">
+        <a href="/ctf-course/#catalog" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-primary bg-pastel-blue transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">課程目錄</span>
+        </a>
+        <a href="https://stevenliu-lab.github.io/" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-on-surface-variant hover:text-primary hover:bg-pastel-blue transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">回首頁</span>
+        </a>
+
+        </nav>
+    </div>
+  </header>
+<main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+  <a class="back-link" href="/ctf-course/">← 回課程目錄</a>
+  <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">{{ page.title }}</h1>
   <div class="post-content">
 {{ content }}
   </div>
-</article>
+</main>
+  <footer class="bg-surface border-t border-outline-variant mt-section">
+    <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-md text-on-surface-variant text-center sm:text-left" data-design-text-token="body-md">
+        stevenliu-lab · 免費開源 CTF 自學計畫
+      </p>
+      <nav aria-label="頁尾導覽" class="flex flex-wrap items-center justify-center gap-gutter-md">
+        <a href="/ctf-course/#catalog" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">課程目錄</span>
+        </a>
+        <a href="/ctf-course/STRUCTURE.html" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">課程結構</span>
+        </a>
+        <a href="https://stevenliu-lab.github.io/privacy.html" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">Privacy Policy</span>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const questions = document.querySelectorAll('#quiz-container > div[data-question]');
+      const scoreBadge = document.getElementById('quiz-score-badge');
+      const state = { 1: true, 2: true, 3: true, 4: true };
+
+      function updateScore() {
+        const correct = Object.values(state).filter(Boolean).length;
+        if (scoreBadge) {
+          scoreBadge.textContent = '得分：' + correct + ' / 4';
+        }
+      }
+
+      questions.forEach((qEl) => {
+        const qId = qEl.getAttribute('data-question');
+        const answer = qEl.getAttribute('data-answer');
+        const explain = qEl.getAttribute('data-explain');
+        const feedbackEl = qEl.querySelector('.quiz-feedback');
+        const buttons = qEl.querySelectorAll('button.quiz-opt');
+
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const chosen = btn.getAttribute('data-option');
+            const isCorrect = chosen === answer;
+            state[qId] = isCorrect;
+
+            buttons.forEach((b) => {
+              b.className = 'quiz-opt min-h-[44px] w-full text-left px-gutter-md py-gutter-sm rounded-DEFAULT border border-outline-variant bg-surface-container-low hover:border-primary font-body text-body-md text-on-surface transition-colors duration-state-change';
+            });
+
+            if (isCorrect) {
+              btn.className = 'quiz-opt min-h-[44px] w-full text-left px-gutter-md py-gutter-sm rounded-DEFAULT border border-success bg-success-container text-on-success-container font-body text-body-md font-semibold transition-colors duration-state-change';
+              if (feedbackEl) {
+                feedbackEl.className = 'quiz-feedback font-body text-body-md text-on-success-container bg-success-container px-gutter-md py-gutter-sm rounded-DEFAULT';
+                feedbackEl.textContent = '解說：' + explain;
+              }
+            } else {
+              btn.className = 'quiz-opt min-h-[44px] w-full text-left px-gutter-md py-gutter-sm rounded-DEFAULT border border-error bg-error-container text-on-error-container font-body text-body-md font-semibold transition-colors duration-state-change';
+              buttons.forEach((b) => {
+                if (b.getAttribute('data-option') === answer) {
+                  b.className = 'quiz-opt min-h-[44px] w-full text-left px-gutter-md py-gutter-sm rounded-DEFAULT border border-success bg-success-container text-on-success-container font-body text-body-md font-semibold transition-colors duration-state-change';
+                }
+              });
+              if (feedbackEl) {
+                feedbackEl.className = 'quiz-feedback font-body text-body-md text-on-error-container bg-error-container px-gutter-md py-gutter-sm rounded-DEFAULT';
+                feedbackEl.textContent = '答錯了，正確答案是「' + answer + '」。解說：' + explain;
+              }
+            }
+            updateScore();
+          });
+        });
+      });
+
+      const saveBtn = document.getElementById('save-notes-btn');
+      const saveStatus = document.getElementById('notes-save-status');
+      if (saveBtn && saveStatus) {
+        saveBtn.addEventListener('click', () => {
+          saveStatus.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+<script type="module" src="/ctf-course/assets/js/progress.js?v=20261224f"></script>
+</body></html>
