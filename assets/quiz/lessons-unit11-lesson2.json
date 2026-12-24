@@ -1,0 +1,46 @@
+[
+  {
+    "q": "JSON 在 CTF Misc 題目中常見的用途是什麼？",
+    "options": [
+      "JSON 需要專業掃描設備才能讀取",
+      "JSON 只能用於音訊檔案",
+      "JSON 一定需要密碼才能讀取",
+      "JSON 用鍵值對儲存資料，可用 jq 或 Python json 模組讀出欄位內容"
+    ],
+    "answer": 3,
+    "explain": "JSON 用鍵值對儲存資料，旗標可能藏在某個欄位裡，用文字編輯器、jq 或 Python 的 json 模組即可讀出。"
+  },
+  {
+    "q": "zbarimg 這個命令列工具主要用來做什麼？",
+    "options": [
+      "zbarimg 只能讀取 JSON",
+      "zbarimg 需要專業掃描設備",
+      "zbarimg 只能處理音訊",
+      "zbarimg 可掃描圖片中的 QR code 或條碼，印出編碼的文字或數字"
+    ],
+    "answer": 3,
+    "explain": "zbarimg 會掃描圖片中的 QR code 與條碼，印出裡面編碼的文字或數字，不需要專業掃描設備。"
+  },
+  {
+    "q": "拿到一個音訊檔，懷疑旗標藏在音訊頻譜裡，適合的做法是什麼？",
+    "options": [
+      "只靠聽覺聽出旗標",
+      "用頻譜軟體（如 Audacity）將音訊轉成圖形觀察，不需要聽覺",
+      "去掃描他人真實商品條碼",
+      "直接刪除音訊檔"
+    ],
+    "answer": 1,
+    "explain": "音訊頻譜是將音訊以時間與頻率繪成圖形，旗標可能以頻率圖案「畫」在音訊裡，透過頻譜軟體可視化即可觀察。"
+  },
+  {
+    "q": "下列哪個 jq 指令可只取出 JSON 檔案中 code 欄位的值？",
+    "options": [
+      "jq . data.json",
+      "jq -r '.code' data.json",
+      "zbarimg data.json",
+      "cat data.json | tshark"
+    ],
+    "answer": 1,
+    "explain": "jq -r '.code' 會只取出 code 欄位的值並以原始字串輸出，jq . 則是格式化顯示整個 JSON。"
+  }
+]

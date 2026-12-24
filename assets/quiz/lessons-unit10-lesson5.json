@@ -1,0 +1,46 @@
+[
+  {
+    "q": "記憶體鑑識與磁碟鑑識的主要區別是什麼？",
+    "options": [
+      "記憶體斷電就會消失，需要分析 RAM 快照檔；磁碟鑑識分析硬碟上的檔案與殘留資料",
+      "記憶體鑑識一定要現場抓他人記憶體",
+      "刪除的檔案就完全沒了",
+      "只能分析他人電腦的記憶體與磁碟"
+    ],
+    "answer": 0,
+    "explain": "記憶體斷電就會消失，所以記憶體鑑識需要分析快照檔；磁碟鑑識則是分析硬碟上的檔案與殘留資料。"
+  },
+  {
+    "q": "Volatility 常見的用途是什麼？",
+    "options": [
+      "Volatility 必須現場 dump 記憶體",
+      "Volatility 只能分析硬碟",
+      "Volatility 可列出行程、網路連線與系統資訊，幫助找出可疑活動",
+      "Volatility 只能用於他人電腦"
+    ],
+    "answer": 2,
+    "explain": "Volatility 是記憶體鑑識工具，可分析記憶體快照，列出行程、網路連線與系統資訊。"
+  },
+  {
+    "q": "拿到一個公開練習用的記憶體快照 memdump.raw，想找出曾經執行過的可疑行程，適合的做法是什麼？",
+    "options": [
+      "去 dump 他人電腦的記憶體",
+      "用 volatility -f memdump.raw windows.pslist 列出行程",
+      "直接猜測旗標",
+      "刪除快照檔"
+    ],
+    "answer": 1,
+    "explain": "用 Volatility 的 windows.pslist 插件可列出記憶體快照中的行程清單，觀察有哪些程式曾經執行。"
+  },
+  {
+    "q": "下列哪個 Volatility 指令可嘗試偵測記憶體快照的作業系統版本？",
+    "options": [
+      "wireshark memdump.raw",
+      "volatility -f memdump.raw windows.pslist",
+      "volatility -f memdump.raw windows.info",
+      "tshark -r memdump.raw"
+    ],
+    "answer": 2,
+    "explain": "windows.info 嘗試偵測記憶體快照的作業系統版本並顯示基本系統資訊。"
+  }
+]

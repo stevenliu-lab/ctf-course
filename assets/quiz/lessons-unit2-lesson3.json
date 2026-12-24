@@ -1,0 +1,46 @@
+[
+  {
+    "q": "想從 data.txt 找出所有「出現兩次以上的重複列」，但這些重複內容在檔案中不一定相鄰，正確做法是？",
+    "options": [
+      "uniq -c -d data.txt",
+      "sort data.txt | uniq -d",
+      "grep -n \"重複\" data.txt",
+      "cat data.txt | sort | uniq"
+    ],
+    "answer": 1,
+    "explain": "uniq 只能處理「連續」重複的列，必須先用 sort 讓相同內容排到一起，再搭配 uniq -d 才能找出所有重複。"
+  },
+  {
+    "q": "關於 base64 與加密的差別，下列何者正確？",
+    "options": [
+      "base64 需要金鑰才能解碼，類似於 AES 加密",
+      "base64 編碼後內容無法還原，屬於單向雜湊函數",
+      "base64 只是編碼，沒有金鑰任何人都能解碼",
+      "base64 只能處理純英文，中文會亂碼且無法還原"
+    ],
+    "answer": 2,
+    "explain": "base64 只是編碼而非加密，沒有金鑰任何人都能解碼還原，不應拿來保護秘密。"
+  },
+  {
+    "q": "你手上有一個編譯過的二進位程式檔 challenge，懷疑裡面藏著可讀的提示文字，但直接用 cat 會出現一堆亂碼，應該先用哪個指令？",
+    "options": [
+      "grep 提示 challenge",
+      "base64 -d challenge",
+      "zcat challenge.gz",
+      "strings challenge"
+    ],
+    "answer": 3,
+    "explain": "strings 能從二進位檔案中撈出可讀的文字片段，適合摸底檢查隱藏字串。"
+  },
+  {
+    "q": "將 base64 編碼的字串解碼回原始內容，應該用什麼指令？",
+    "options": [
+      "echo 'YWJj' | base64 -d",
+      "echo 'YWJj' | base64 -e",
+      "echo 'YWJj' | strings",
+      "echo 'YWJj' | tr a-z A-Z"
+    ],
+    "answer": 0,
+    "explain": "base64 -d 是將 base64 編碼內容解碼還原為原始資料。"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "q": "Log 分析的主要目的是什麼？",
+    "options": [
+      "讀取系統或應用程式的紀錄，找出異常行為",
+      "直接入侵他人電腦",
+      "Log 完全可信，不會被修改",
+      "必須看完每一行 Log 才能分析"
+    ],
+    "answer": 0,
+    "explain": "Log 分析是讀取紀錄，找出異常行為，例如不尋常的登入失敗或可疑指令執行，不需要逐行閱讀全部。"
+  },
+  {
+    "q": "關於 Log 可信度，下列何者正確？",
+    "options": [
+      "Log 一定完全可信",
+      "攻擊者可能會刪除或修改 Log，分析時要留意有沒有紀錄被清除的痕跡",
+      "Log 只能用來查詢私人個資",
+      "Log 分析必須連入他人電腦"
+    ],
+    "answer": 1,
+    "explain": "Log 不見得完全可信，攻擊者可能刪除或修改 Log，分析時也要留意紀錄是否被清除。"
+  },
+  {
+    "q": "練習 Log 裡出現多筆來自同一 IP 的「Failed password」，適合的判斷是什麼？",
+    "options": [
+      "忽略所有失敗登入",
+      "找出失敗登入次數異常多的 IP，判斷可能是暴力破解",
+      "去查詢該 IP 的私人個資",
+      "只看成功登入紀錄"
+    ],
+    "answer": 1,
+    "explain": "同一 IP 短時間內大量失敗登入是暴力破解的典型痕跡，適合先找出失敗次數最多的來源 IP。"
+  },
+  {
+    "q": "下列哪個指令組合可統計每個失敗登入來源 IP 的次數，找出出現次數最多的 IP？",
+    "options": [
+      "cat practice.log | sort | uniq -c",
+      "grep \"Failed password\" practice.log | awk '{print $NF}' | sort | uniq -c",
+      "less practice.log",
+      "grep \"Accepted password\" practice.log"
+    ],
+    "answer": 1,
+    "explain": "先 grep 找出失敗登入行，awk 取出來源 IP，再用 sort 與 uniq -c 統計每個 IP 出現的次數。"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "q": "受限 shell（如 rbash）的主要限制是什麼？",
+    "options": [
+      "不能讀取檔案，也無法寫入或刪除任何檔案",
+      "只能執行允許的指令，不能自由切換目錄或修改環境變數",
+      "不能連網，所有網路指令都被封鎖",
+      "不能使用鍵盤，只能用滑鼠操作"
+    ],
+    "answer": 1,
+    "explain": "受限 shell 只能執行系統允許的指令集，無法自由切換目錄或修改環境變數，降低被入侵後的破壞面。"
+  },
+  {
+    "q": "除了 vim 之外，下列哪個程式內部也能執行外部指令，可能成為逃脫受限 shell 的路徑？",
+    "options": [
+      "ls -la",
+      "cp file1 file2",
+      "less file",
+      "echo text"
+    ],
+    "answer": 2,
+    "explain": "less、more、man、find、awk 等內部能呼叫外部指令的程式，都可能成為逃脫受限 shell 的路徑。"
+  },
+  {
+    "q": "你登入一台受限 shell，發現 cd 與修改環境變數都被封鎖，但可以用 vim 開啟檔案，想跳出取得一般 shell，應該怎麼做？",
+    "options": [
+      "用 cd 切換到根目錄，再嘗試讀取檔案",
+      "用 export 修改 PATH 變數，加入系統路徑",
+      "用 nmap 掃描本機開放埠號，尋找可連入的服務與漏洞",
+      "在 vim 命令模式輸入 :!bash 或 :shell"
+    ],
+    "answer": 3,
+    "explain": "vim、less 等程式內部可執行外部指令，輸入 :!bash 或 :shell 有機會跳出受限環境取得一般 shell。"
+  },
+  {
+    "q": "在 vim 內，哪個指令可以執行外部的 bash？",
+    "options": [
+      ":!bash",
+      ":wq",
+      ":q!",
+      ":set shell"
+    ],
+    "answer": 0,
+    "explain": "在 vim 命令模式下輸入 :!bash 可執行外部 bash，嘗試跳出受限環境。"
+  }
+]

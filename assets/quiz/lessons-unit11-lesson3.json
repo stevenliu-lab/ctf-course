@@ -1,0 +1,46 @@
+[
+  {
+    "q": "用 Python 腳本解決 CTF 雜題的常見優勢是什麼？",
+    "options": [
+      "Python 只能用於攻擊他人系統",
+      "寫解題腳本需要很強的程式能力",
+      "Python 連線互動可以連任何伺服器",
+      "Python 腳本可自動化重複處理，例如讀檔、轉換、寫檔，適合處理大量資料"
+    ],
+    "answer": 3,
+    "explain": "Python 語法簡單，讀檔、轉換、寫檔即可自動化完成重複的文字處理，不需要懂系統原理也能上手。"
+  },
+  {
+    "q": "Python 的 socket 模組主要用來做什麼？",
+    "options": [
+      "socket 只能連入他人真實系統",
+      "socket 需要記憶體鑑識",
+      "socket 只能處理 JSON",
+      "socket 建立網路連線，用 sendall 傳送資料、recv 接收回應"
+    ],
+    "answer": 3,
+    "explain": "socket 建立網路連線，sendall 傳送資料，recv 接收回應，最後記得 close() 關閉連線。"
+  },
+  {
+    "q": "有一個 lines.txt 練習檔，想把每一行轉成大寫並寫入另一個檔案，適合的做法是什麼？",
+    "options": [
+      "手動逐行複製貼上轉成大寫",
+      "用 Python 讀取檔案，逐行轉換後寫入新檔案",
+      "連入他人伺服器處理",
+      "刪除原始檔案"
+    ],
+    "answer": 1,
+    "explain": "用 Python with open() 讀取每一行，做大寫等轉換後寫入新檔案，即可自動化完成重複處理。"
+  },
+  {
+    "q": "下列哪種寫法可用來讀取檔案並將內容寫入新檔案？",
+    "options": [
+      "tshark -r lines.txt",
+      "whois lines.txt",
+      "wireshark lines.txt",
+      "with open('檔案') as f: 讀取；open('輸出檔','w') 寫入"
+    ],
+    "answer": 3,
+    "explain": "Python 用 with open('檔案') as f: 讀取內容，再用 open('輸出檔','w') 將處理結果寫入新檔案。"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "q": "Python jail 通常會封鎖哪些危險函式？",
+    "options": [
+      "Jail 逃逸一定要用複雜漏洞",
+      "受限環境完全安全，沒有繞過路徑",
+      "Python jail 常封鎖 open、import、eval 等危險函式，防止讀取旗標或執行系統指令",
+      "Jail 僅限封鎖 open 一個函式"
+    ],
+    "answer": 2,
+    "explain": "Python jail 常封鎖 open（讀檔）、import（載入模組）、eval/exec（執行字串程式碼）等，防止使用者讀取旗標或執行系統指令。"
+  },
+  {
+    "q": "Jail 逃逸的基本思路是什麼？",
+    "options": [
+      "Jail 逃逸是直接刪除旗標檔案",
+      "Jail 逃逸只能連入他人伺服器",
+      "Jail 逃逸不需要了解 Python",
+      "Jail 逃逸是在受限環境下找到沒被封鎖的路徑來繞過限制"
+    ],
+    "answer": 3,
+    "explain": "Jail 逃逸是在受限環境下找到沒被封鎖的路徑，例如利用 Python 物件模型或未封鎖的函式，屬較進階主題。"
+  },
+  {
+    "q": "在受限的 Python 環境裡，旗標藏在 /flag.txt 但 open() 被封鎖，適合的思路是什麼？",
+    "options": [
+      "直接用 open('/flag.txt').read()",
+      "找未被封鎖的函式或 Python 物件模型屬性繞過限制",
+      "入侵他人伺服器",
+      "放棄作答"
+    ],
+    "answer": 1,
+    "explain": "open 被封鎖時，應找未被封鎖的函式或利用 Python 物件模型尋找繞過限制的路徑，而非直接呼叫 open。"
+  },
+  {
+    "q": "下列哪個 Python 內建函式可查看物件的屬性與方法，有助於理解 Python 物件模型？",
+    "options": [
+      "tshark -r /flag.txt",
+      "whois /flag.txt",
+      "wireshark /flag.txt",
+      "dir() 可查看物件的屬性與方法"
+    ],
+    "answer": 3,
+    "explain": "dir() 可列出物件的屬性與方法，了解 Python 物件模型對 Jail 逃逸的思路有幫助。"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "q": "ssh -i 的 -i 代表什麼？",
+    "options": [
+      "ignore（不理會任何輸入）",
+      "identity（指定金鑰）",
+      "install（安裝軟體）",
+      "input（輸入資料）"
+    ],
+    "answer": 1,
+    "explain": "-i 是 identity 的縮寫，指定 SSH 登入要用的私密金鑰檔案路徑。"
+  },
+  {
+    "q": "關於 SSH 金鑰，下列何者正確？",
+    "options": [
+      "設定 SSH 金鑰後，所有主機都完全不需要再輸入密碼",
+      "公開金鑰與私密金鑰都傳給遠端主機",
+      "私密金鑰留本機，公開金鑰放遠端，登入不傳密碼",
+      "SSH 金鑰只能使用一次，之後失效"
+    ],
+    "answer": 2,
+    "explain": "私密金鑰只留在本機、公開金鑰放在遠端，登入時密碼不經過網路，但仍視伺服器設定可能額外要求密碼。"
+  },
+  {
+    "q": "你要查詢一台遠端主機開了哪些埠號，例如確認 SSH(22) 與 HTTP(80) 是否開放，應該用哪個工具？",
+    "options": [
+      "ssh -i key user@host -p 22 -v",
+      "nc -v -w 5 host 22",
+      "nmap -sV -p 22,80 host",
+      "openssl s_client host:443"
+    ],
+    "answer": 2,
+    "explain": "nmap 是用來掃描遠端主機開放埠號與服務的工具，適合確認哪些埠號開放。"
+  },
+  {
+    "q": "想用 netcat 連到遠端主機的 443 埠並收發文字訊息，應該用哪個指令？",
+    "options": [
+      "nc -v -w 5 host 443",
+      "ssh -i key user@host -p 22 -v",
+      "nmap -sV -p 443 host",
+      "openssl s_client host:443"
+    ],
+    "answer": 0,
+    "explain": "nc host port 用來連到遠端主機的指定埠號，收發文字訊息。"
+  }
+]
