@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: track
 title: "入門篇：Linux 與 Arch 日常操作"
 ---
 

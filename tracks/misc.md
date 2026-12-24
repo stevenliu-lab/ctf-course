@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: track
 title: "Misc 綜合雜題"
 ---
 

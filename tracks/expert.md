@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: track
 title: "專家階段"
 ---
 

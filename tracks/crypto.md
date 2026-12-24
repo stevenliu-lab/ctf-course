@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: track
 title: "Crypto 密碼學"
 ---
 

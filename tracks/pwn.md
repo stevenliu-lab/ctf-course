@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: track
 title: "Pwn 記憶體漏洞"
 ---
 
