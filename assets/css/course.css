@@ -24,7 +24,7 @@ a:hover{text-decoration:underline}
 .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:48px 0 20px}
 .section-head h2{font-size:28px;margin:0}
 .section-head span{color:#43474F;font-size:14px}
-.tier-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tier-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
 .tier-card{border:1px solid #DFE2ED;border-radius:24px;padding:28px;color:inherit;display:block}
 .tier-card:hover{text-decoration:none;transform:translateY(-2px)}
 .tier-card h3{font-size:22px;margin:36px 0 8px}

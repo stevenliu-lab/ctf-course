@@ -3,22 +3,23 @@ layout: default
 ---
 <section class="hero">
   <div>
-    <p class="hero-badge">免費自學 CTF 課程 · 基礎 56 堂 + 中階 Reverse 34 堂</p>
+    <p class="hero-badge">免費自學 CTF 課程 · 入門 16 堂 + 基礎 56 堂 + Reverse 中階/進階 55 堂</p>
     <h1>CTF 自學課程：基礎到專家</h1>
     <p class="hero-sub">從零開始的免費資訊安全自學路線，文字講義配實戰挑戰，學完一課破一關。</p>
   </div>
   <div class="progress-card">
     <div class="progress-head"><strong>學習進度總覽</strong><span id="progress-pct">0%</span></div>
     <div class="progress-track"><div id="progress-fill"></div></div>
-    <div class="progress-foot"><span id="progress-text">已完成 0 / 111 堂課</span><span>登入後自動同步</span></div>
+    <div class="progress-foot"><span id="progress-text">已完成 0 / 127 堂課</span><span>登入後自動同步</span></div>
   </div>
 </section>
 
 <section class="section-head"><h2>學習階段</h2><span>依難度循序挑戰</span></section>
 <section class="tier-grid">
+  <a class="tier-card peach" href="{{ '/tracks/intro.html' | relative_url }}"><span class="tier-count">16 堂</span><h3>入門</h3><p>Linux 與 Arch 日常操作一條龍，沒碰過 Linux 先讀這套。</p></a>
   <a class="tier-card sky" href="{{ '/tracks/basic.html' | relative_url }}"><span class="tier-count">56 堂</span><h3>基礎</h3><p>網路、Linux、Web、工具與六大類入門。</p></a>
   <a class="tier-card mint" href="{{ '/tracks/intermediate.html' | relative_url }}"><span class="tier-count">Reverse 34 堂</span><h3>中階</h3><p>逆向工程完整路線 R101–R134。</p></a>
-  <a class="tier-card lavender" href="{{ '/tracks/advanced.html' | relative_url }}"><span class="tier-count">目錄已建</span><h3>進階</h3><p>Reverse R201–R220，講義撰寫中。</p></a>
+  <a class="tier-card lavender" href="{{ '/tracks/advanced.html' | relative_url }}"><span class="tier-count">Reverse 21 堂</span><h3>進階</h3><p>Reverse R201–R221 完整講義。</p></a>
   <a class="tier-card peach" href="{{ '/tracks/expert.html' | relative_url }}"><span class="tier-count">目錄已建</span><h3>專家</h3><p>Reverse R301–R312，講義撰寫中。</p></a>
 </section>
 
@@ -37,7 +38,7 @@ layout: default
 </article>
 <script>
 (function(){
-  var total=111;
+  var total=127;
   function update(){
     var done=0;
     try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");done=Object.values(c).filter(Boolean).length;}catch(e){}
