@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CTF 自學課程：基礎到專家 — stevenliu-lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#495C95',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF2FC',
+        'on-secondary-container': '#1E3A8A',
+        'background': '#F8FAFC',
+        'on-background': '#191B23',
+        'surface': '#FFFFFF',
+        'on-surface': '#191B23',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E7E7F3',
+        'surface-container-high': '#E1E2ED',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#D5D9E6',
+        'pastel-blue': '#EBF2FC',
+        'on-pastel-blue': '#172554',
+        'pastel-mint': '#E9F5EF',
+        'on-pastel-mint': '#14532D',
+        'pastel-lavender': '#F1EEFA',
+        'on-pastel-lavender': '#3B0764',
+        'pastel-peach': '#FBF0E8',
+        'on-pastel-peach': '#7C2D12',
+        'code-surface': '#111827',
+        'on-code-surface': '#F8FAFC',
+        'code-flag': '#60A5FA',
+        'code-string': '#4ADE80',
+        'code-number': '#FACC15',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared App Header -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+      <a href="https://stevenliu-lab.github.io/" class="inline-flex items-center gap-gutter-sm min-h-[44px] text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-pastel-blue text-primary shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">terminal</span>
+        </span>
+        <span class="font-title text-title-md tracking-tight" data-design-text-token="title-md">stevenliu-lab</span>
+      </a>
+
+      <nav aria-label="主要導覽" class="site-header flex flex-wrap items-center gap-gutter-sm">
+        <a href="#catalog" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-on-surface-variant hover:text-primary hover:bg-pastel-blue transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">課程目錄</span>
+        </a>
+        <a href="https://stevenliu-lab.github.io/" class="inline-flex items-center min-h-[44px] px-gutter-sm rounded-full font-label text-label-lg text-primary bg-pastel-blue transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">回首頁</span>
+        </a>
+
+        </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-section">
+
+    <!-- Hero + Learning Progress Bento Grid -->
+    <section aria-labelledby="hero-title" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+      <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-center gap-gutter-md">
+        <span class="inline-flex items-center w-fit px-gutter-md py-gutter-xs rounded-full bg-pastel-peach text-on-pastel-peach font-label text-label-sm" data-design-text-token="label-sm">
+          免費自學 CTF 課程 · 入門 16 堂 + 基礎 56 堂 + Reverse 中階/進階 55 堂
+        </span>
+        <h1 id="hero-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">
+          CTF 自學課程：基礎到專家
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          從零開始的免費資訊安全自學路線，文字講義配實戰挑戰，學完一課破一關。
+        </p>
+      </div>
+
+      <!-- Learning Progress Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-blue text-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">monitoring</span>
+            </span>
+            <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">學習進度總覽</h2>
+          </div>
+          <span class="font-display text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg" id="progress-pct">0%</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="w-full h-3 bg-surface-container-low rounded-full overflow-hidden" role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="100" aria-label="課程完成進度 3%">
+            <div id="progress-fill" class="h-full bg-primary rounded-full" style="width:0"></div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg" id="progress-text">已完成 0 / 127 堂課</span>
+            <span class="font-body text-body-md text-outline" data-design-text-token="body-md">登入後自動同步</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Learning Stages: 5 Pastel Bento Cards -->
+    <section id="catalog" aria-labelledby="stages-heading" class="flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+        <h2 id="stages-heading" class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">學習階段</h2>
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">依難度循序挑戰</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+        <!-- Stage 1: 入門 -->
+        <a href="tracks/intro.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pastel-peach rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-pastel-peach shrink-0" data-design-text-token="headline-md">入門</h3>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-pastel-peach font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">16 堂</span>
+          </header>
+          <p class="font-body text-body-md text-on-pastel-peach text-pretty" data-design-text-token="body-md">Linux 與 Arch 日常操作一條龍，沒碰過 Linux 先讀這套。</p>
+        </a>
+
+        <!-- Stage 2: 基礎 -->
+        <a href="tracks/basic.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pastel-blue rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-pastel-blue shrink-0" data-design-text-token="headline-md">基礎</h3>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-primary font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">56 堂</span>
+          </header>
+          <p class="font-body text-body-md text-on-pastel-blue text-pretty" data-design-text-token="body-md">網路、Linux、Web、工具與六大類入門。</p>
+        </a>
+
+        <!-- Stage 3: 中階 -->
+        <a href="tracks/intermediate.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pastel-mint rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-pastel-mint shrink-0" data-design-text-token="headline-md">中階</h3>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-pastel-mint font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">Reverse 34 堂</span>
+          </header>
+          <p class="font-body text-body-md text-on-pastel-mint text-pretty" data-design-text-token="body-md">逆向工程完整路線 R101–R134。</p>
+        </a>
+
+        <!-- Stage 4: 進階 -->
+        <a href="tracks/advanced.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pastel-lavender rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-pastel-lavender shrink-0" data-design-text-token="headline-md">進階</h3>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-pastel-lavender font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">Reverse 21 堂</span>
+          </header>
+          <p class="font-body text-body-md text-on-pastel-lavender text-pretty" data-design-text-token="body-md">Reverse R201–R221 完整講義。</p>
+        </a>
+
+        <!-- Stage 5: 專家 -->
+        <a href="tracks/expert.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="sm:col-span-2 lg:col-span-1 bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-surface shrink-0" data-design-text-token="headline-md">專家</h3>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-pastel-peach text-on-pastel-peach font-label text-label-sm shrink-0" data-design-text-token="label-sm">目錄已建</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Reverse R301–R312，講義撰寫中。</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Six Domains: 6 White Rounded Bento Cards -->
+    <section aria-labelledby="domains-heading" class="flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+        <h2 id="domains-heading" class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">六大領域分類</h2>
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">基礎課程涵蓋全部六類</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- Reverse -->
+        <a href="tracks/reverse.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-lavender text-on-pastel-lavender shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">memory</span>
+              </span>
+              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Reverse</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">逆向工程與二進位分析，基礎到中階最完整。</p>
+        </a>
+
+        <!-- Web -->
+        <a href="tracks/web.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-blue text-on-pastel-blue shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">language</span>
+              </span>
+              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Web</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">網頁安全與伺服器滲透。</p>
+        </a>
+
+        <!-- Pwn -->
+        <a href="tracks/pwn.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-peach text-on-pastel-peach shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bug_report</span>
+              </span>
+              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Pwn</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">記憶體安全與漏洞利用。</p>
+        </a>
+
+        <!-- Crypto -->
+        <a href="tracks/crypto.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-mint text-on-pastel-mint shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">enhanced_encryption</span>
+              </span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Crypto</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">現代密碼學與數論實作。</p>
+        </a>
+
+        <!-- Forensics -->
+        <a href="tracks/forensics.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-blue text-on-pastel-blue shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">troubleshoot</span>
+              </span>
+              <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Forensics</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">數位鑑識與封包還原。</p>
+        </a>
+
+        <!-- Misc -->
+        <a href="tracks/misc.html" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-pastel-lavender text-on-pastel-lavender shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">extension</span>
+              </span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Misc</h3>
+            </div>
+            <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">編碼轉換與綜合實戰。</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared App Footer -->
+  <footer class="bg-surface border-t border-outline-variant mt-section">
+    <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-md text-on-surface-variant text-center sm:text-left" data-design-text-token="body-md">
+        stevenliu-lab · 免費開源 CTF 自學計畫
+      </p>
+      <nav aria-label="頁尾導覽" class="flex flex-wrap items-center justify-center gap-gutter-md">
+        <a href="#catalog" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">課程目錄</span>
+        </a>
+        <a href="STRUCTURE.html" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">課程結構</span>
+        </a>
+        <a href="https://stevenliu-lab.github.io/privacy.html" class="inline-flex items-center min-h-[44px] px-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-4">
+          <span data-design-text-token="label-sm">Privacy Policy</span>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+<script type="module" src="assets/js/progress.js?v=20261224f"></script>
+<script>
+(function(){var total=127;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
+</script>
+</body></html>
