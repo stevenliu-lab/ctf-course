@@ -19,7 +19,7 @@ title: "Reverse 逆向工程"
 
 ## 之後路線
 
-目前全課程最完整的一條線，四套都有：基礎 Lesson 30-36 → [中階 R101-R134（34 課，已完成）](../advanced/reverse-r1.html) → [進階 R201-R221（21 課，已完成）](../advanced/reverse-r2.html) → [專家 R301-R312（目錄已建）](../advanced/reverse-r3.html)。
+目前全課程最完整的一條線，四套都有：基礎 Lesson 30-36 → [中階 R101-R134（34 課，已完成）](../advanced/reverse-r1.html) → [進階 R201-R221（21 課，已完成）](../advanced/reverse-r2.html) → [專家 R301-R312（12 課，已完成）](../advanced/reverse-r3.html)。
 
 ## 怎麼開始
 
