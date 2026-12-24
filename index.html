@@ -356,7 +356,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 
-<script type="module" src="assets/js/progress.js?v=20261224g"></script>
+<script type="module" src="assets/js/progress.js?v=20261224h"></script>
 <script>
 (function(){var total=127;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
 </script>
