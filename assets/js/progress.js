@@ -29,7 +29,7 @@ if (!window.__ctfProgressLoaded) {
     path.replace(/^\/ctf-course\//, "/").replace(/^\//, "").replace(/\.html$/, "").replace(/\/$/, "") || "index";
 
   const currentId = lessonIdFromPath(location.pathname);
-  const isLessonPage = /^(lessons\/|advanced\/reverse2?\/lesson)/.test(currentId);
+  const isLessonPage = /^(lessons\/|intro\/lesson|advanced\/reverse2?\/lesson)/.test(currentId);
 
   if (isLessonPage) {
     const chars = (document.querySelector(".post-content")?.innerText || "").length;
@@ -114,7 +114,7 @@ if (!window.__ctfProgressLoaded) {
   // ---- 課末測驗框 ----
   if (isLessonPage) {
     const quizId = currentId.replaceAll("/", "-");
-    const base = location.pathname.replace(/\/(lessons|advanced)\/.*$/, "");
+    const base = location.pathname.replace(/\/(lessons|advanced|intro)\/.*$/, "");
     fetch(`${base}/assets/quiz/${quizId}.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((quiz) => {
@@ -122,7 +122,16 @@ if (!window.__ctfProgressLoaded) {
         const box = document.createElement("div");
         box.className = "quiz-box";
         box.innerHTML = `<h3>課末測驗（${quiz.length} 題）</h3>`;
-        let answered = 0, correct = 0;
+        try {
+          const prev = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}")[currentId];
+          if (prev && typeof prev === "object") {
+            const note = document.createElement("p");
+            note.className = "quiz-explain";
+            note.textContent = `上次作答：${prev.score} / ${prev.total}（${new Date(prev.at).toLocaleString("zh-TW")}），可以重答更新紀錄。`;
+            box.appendChild(note);
+          }
+        } catch {}
+        let answered = 0, correct = 0; const picks = [];
         quiz.forEach((item, qi) => {
           const q = document.createElement("div");
           q.className = "quiz-q";
@@ -135,7 +144,7 @@ if (!window.__ctfProgressLoaded) {
             btn.textContent = opt;
             btn.onclick = () => {
               if (q.dataset.done) return;
-              q.dataset.done = "1"; answered++;
+              q.dataset.done = "1"; answered++; picks[qi] = oi;
               const ok = oi === item.answer;
               if (ok) correct++;
               btn.classList.add(ok ? "quiz-right" : "quiz-wrong");
@@ -147,10 +156,11 @@ if (!window.__ctfProgressLoaded) {
                 score.className = "quiz-score";
                 score.textContent = `得分 ${correct} / ${quiz.length}` + (correct === quiz.length ? "，全對，可以勾完成了。" : "，錯的題目回頭看講義再勾完成。");
                 box.appendChild(score);
+                const record = { score: correct, total: quiz.length, picks, at: new Date().toISOString() };
                 const all = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}");
-                all[currentId] = correct;
+                all[currentId] = record;
                 localStorage.setItem("ctf-course-quiz", JSON.stringify(all));
-                if (user) setDoc(doc(db, "users", user.uid), { quiz: { [currentId]: correct } }, { merge: true }).catch(() => {});
+                if (user) setDoc(doc(db, "users", user.uid), { quiz: { [currentId]: record } }, { merge: true }).catch(() => {});
               }
             };
             q.appendChild(btn);
