@@ -167,7 +167,7 @@ if (!window.__ctfProgressLoaded) {
   // ---- Bandit token 框（作業區、一關一框、單行、即時存）----
   if (isLessonPage) {
     const content = document.querySelector(".post-content");
-    const m = content.textContent.match(/Bandit 對應挑戰[\s\S]{0,200}?Bandit (\d+)/);
+    const m = currentId.startsWith("lessons/unit1-") ? null : content.textContent.match(/Bandit 對應挑戰[\s\S]{0,200}?Bandit (\d+)/);
     if (m) {
       const lvl = "bandit" + m[1];
       const wrap = document.createElement("div");
