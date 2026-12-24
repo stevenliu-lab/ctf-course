@@ -169,8 +169,11 @@ if (!window.__ctfProgressLoaded) {
           box.appendChild(q);
         });
         const content = document.querySelector(".post-content");
+        const hintHead = [...content.querySelectorAll("h3")].find((h) => h.textContent.includes("分級提示"));
         const doneBox = document.querySelector("#ctf-done")?.closest("div");
-        if (doneBox) content.insertBefore(box, doneBox); else content.appendChild(box);
+        if (hintHead) content.insertBefore(box, hintHead);
+        else if (doneBox) content.insertBefore(box, doneBox);
+        else content.appendChild(box);
       })
       .catch(() => {});
   }
