@@ -128,3 +128,10 @@ details.unit-group.track-group li:last-child{border-bottom:none}
 .lesson-title,.post-content h1,.post-content h2,.post-content h3{overflow-wrap:anywhere;word-break:break-word}
 .post-content p,.post-content li{overflow-wrap:anywhere}
 .post-content img{max-width:100%;height:auto}
+
+/* 防單一寬元素撐寬整頁 */
+.page-main,.lesson{width:100%}
+.post-content *{max-width:100%}
+.post-content table{display:block;overflow-x:auto}
+.post-content pre{max-width:100%}
+.quiz-opt{white-space:normal;overflow-wrap:anywhere}
