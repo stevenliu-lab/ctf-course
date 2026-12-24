@@ -15,7 +15,6 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 ## 入門篇（已完成，16 課）
 
 完整教 Linux 入門，一條龍服務 Arch 用戶，日常操作為主力、安裝簡要。
-[入門篇目錄](tracks/intro.html)
 
 - 終端機與檔案操作、find/grep、權限 sudo、nano/vim
 - pacman、AUR/Flatpak/pip、systemctl/journalctl、磁碟掛載
@@ -25,12 +24,12 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 ## 基礎套（已完成，56 課）
 
 程度對照：picoCTF Easy、eJPT / Security+ 入門程度。
-[課程目錄](index.html)
+[課程目錄](https://stevenliu-lab.github.io/ctf-course/tracks/basic.html)
 
 - 網路怎麼通（Lesson 1-5）、Linux 指令補完（6-14，Bandit 0-33）
 - Web 怎麼運作（15-18）、工具實作（19-21）、Web 攻擊入門（22-26）、
   Natas 進階（27-29）
-- [Reverse 入門（Lesson 30-36）](advanced/reverse-r0.html)
+- Reverse 入門（Lesson 30-36）
 - Pwn 基礎（37-42）、Crypto 基礎（43-47）
 - Forensics 基礎（48-52）、Misc 基礎（53-56）
 
@@ -39,7 +38,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 程度對照：picoCTF Medium、OSCP 入門 / eCPPT 程度。
 官方對照：SANS FOR610（Reverse）、PortSwigger Academy 進階（Web）。
 
-- [Reverse：R101-R134](advanced/reverse-r1.html)（34 課：組合語言 →
+- Reverse：R101-R134（34 課：組合語言 →
   靜態/動態分析 → 加殼混淆 → Windows → Android → 綜合實戰 →
   惡意文件與腳本 → IOC 與行為監控）
 - Web（W1xx，規劃中）：邏輯漏洞、繞 WAF、漏洞鏈、SSRF/XXE/反序列化深入
@@ -52,7 +51,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 
 程度對照：picoCTF Hard、OSED / OSEE 程度。
 
-- [Reverse：R201-R221](advanced/reverse-r2.html)（21 課：kernel/driver、韌體與
+- Reverse：R201-R221（21 課：kernel/driver、韌體與
   IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘、連網驗證實戰）
 - Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊
 - Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念
@@ -64,7 +63,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 
 程度對照：研究級，SANS 進階課以上。
 
-- [Reverse：R301-R312](advanced/reverse-r3.html)（0day 挖掘與 fuzzing、
+- Reverse：R301-R312（0day 挖掘與 fuzzing、
   瀏覽器與作業系統漏洞研究、硬體攻擊、寫工具與發表）
 - 其他類別專家套之後再排
 
