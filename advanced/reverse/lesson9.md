@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 9：還原演算法改寫成 Python"
+title: "R109：還原演算法改寫成 Python"
 ---
 
 ### 概念講解
@@ -100,4 +100,4 @@ int main(int argc, char *argv[]) {
 
 ---
 
-[← 上一課：進階 Reverse 8 認出常見函式與加密迴圈](lesson8.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 10 符號執行 angr 與 z3 →](lesson10.html)
+[← 上一課：R108 認出常見函式與加密迴圈](lesson8.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R110 符號執行 angr 與 z3 →](lesson10.html)

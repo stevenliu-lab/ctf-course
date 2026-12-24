@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 27：jadx 與 apktool 改包重簽"
+title: "R127：jadx 與 apktool 改包重簽"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯。本章不重複講解彙編、ELF/PE 格式或工具安裝，直接進入 Android APK 改包與重簽流程。所有練習皆以讀者自行編譯的 Android 專案為主，並在隔離環境（Android 模擬器、adb 與虛擬機）中進行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -119,4 +119,4 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Android reverse 類題目�
 
 
 ---
-[← 上一課：進階 Reverse 26 APK 結構](lesson26.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 28 Frida hook Android →](lesson28.html)
+[← 上一課：R126 APK 結構](lesson26.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R128 Frida hook Android →](lesson28.html)

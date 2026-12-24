@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 2：常用指令精讀"
+title: "R102：常用指令精讀"
 ---
 
 ### 1. 概念講解
@@ -174,5 +174,5 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 1 x86-64 暫存器全貌](lesson1.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 3 System V 呼叫慣例 →](lesson3.html)
+[← 上一課：R101 x86-64 暫存器全貌](lesson1.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R103 System V 呼叫慣例 →](lesson3.html)
 ---

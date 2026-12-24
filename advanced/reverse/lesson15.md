@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 15：strace 與 ltrace 追蹤"
+title: "R115：strace 與 ltrace 追蹤"
 ---
 
 ### 概念講解
@@ -167,4 +167,4 @@ int main(void) {
 
 ---
 
-[← 上一課：進階 Reverse 14 Frida 動態插樁](lesson14.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 16 反除錯與對策 →](lesson16.html)
+[← 上一課：R114 Frida 動態插樁](lesson14.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R116 反除錯與對策 →](lesson16.html)

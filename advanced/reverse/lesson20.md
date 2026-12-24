@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 20：.NET 與 Java 逆向"
+title: "R120：.NET 與 Java 逆向"
 ---
 
 ### 1. 概念講解
@@ -112,4 +112,4 @@ public class JavaPractice {
 
 
 ---
-[← 上一課：進階 Reverse 19 字串混淆與控制流平坦化](lesson19.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 21 PyInstaller 解包還原 →](lesson21.html)
+[← 上一課：R119 字串混淆與控制流平坦化](lesson19.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R121 PyInstaller 解包還原 →](lesson21.html)

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "進階 Reverse 5：編譯器最佳化對反編譯的影響"
+title: "R105：編譯器最佳化對反編譯的影響"
 ---
 
-## 進階 Reverse 5：編譯器最佳化對反編譯的影響
+## R105：編譯器最佳化對反編譯的影響
 
 讀完基礎 Lesson 30-36、會用 Ghidra 與 gdb 做基本反編譯之後，你可能已經發現：同一份 C 原始碼，換個編譯選項，Ghidra 給出的假碼就完全不一樣。有時變數消失了、有時迴圈展開成一堆重複指令、有時函數呼叫直接被內嵌、甚至整個分支被編譯器直接刪除。這一課講的就是「編譯器最佳化（Compiler Optimization）對反編譯的影響」，以及面對經過最佳化的二進位檔時，反向工程該怎麼調整思路。
 
@@ -182,4 +182,4 @@ gcc -O2 -o const_o2 const.c
 
 ---
 
-[← 上一課：進階 Reverse 4 Stack frame 完整拆解](lesson4.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 6 ARM64 基礎對照 →](lesson6.html)
+[← 上一課：R104 Stack frame 完整拆解](lesson4.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R106 ARM64 基礎對照 →](lesson6.html)

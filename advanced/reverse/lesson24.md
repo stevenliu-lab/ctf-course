@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 24：x64dbg 實作"
+title: "R124：x64dbg 實作"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯（break、step、print、x）。本章不重複講解彙編基礎、PE 格式或工具安裝，直接進入 x64dbg 在 Windows 可執行檔逆向中的實際操作流程。練習程式請讀者自行編譯，講義僅提供原始碼切入點，不提供編譯指令或執行結果。
@@ -104,4 +104,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 23 Windows API 常用面](lesson23.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 25 惡意程式分析概念 →](lesson25.html)
+[← 上一課：R123 Windows API 常用面](lesson23.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R125 惡意程式分析概念 →](lesson25.html)

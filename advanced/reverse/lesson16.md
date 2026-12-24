@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 16：反除錯與對策"
+title: "R116：反除錯與對策"
 ---
 
 ### 概念講解
@@ -171,4 +171,4 @@ int main(void) {
 
 ---
 
-[← 上一課：進階 Reverse 15 strace 與 ltrace 追蹤](lesson15.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 17 常見殼辨識 →](lesson17.html)
+[← 上一課：R115 strace 與 ltrace 追蹤](lesson15.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R117 常見殼辨識 →](lesson17.html)

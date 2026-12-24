@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 23：Windows API 常用面"
+title: "R123：Windows API 常用面"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反編譯視窗與 gdb 基本指令（break、step、print、x）。本章不重複講解 PE 段落、呼叫約定或工具安裝，直接進入 Windows API 在逆向中的常見面貌。練習程式請讀者自行編譯，講義僅提供原始碼切入點，不提供編譯指令或執行結果。
@@ -120,4 +120,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 22 PE 格式深入](lesson22.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 24 x64dbg 實作 →](lesson24.html)
+[← 上一課：R122 PE 格式深入](lesson22.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R124 x64dbg 實作 →](lesson24.html)

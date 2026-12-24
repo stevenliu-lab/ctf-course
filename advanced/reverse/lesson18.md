@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 18：手動脫殼找 OEP"
+title: "R118：手動脫殼找 OEP"
 ---
 
 ### 1. 概念講解
@@ -89,4 +89,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 17 常見殼辨識](lesson17.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 19 字串混淆與控制流平坦化 →](lesson19.html)
+[← 上一課：R117 常見殼辨識](lesson17.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R119 字串混淆與控制流平坦化 →](lesson19.html)

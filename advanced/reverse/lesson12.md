@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 12：gdb 進階與 pwndbg"
+title: "R112：gdb 進階與 pwndbg"
 ---
 
 ### 概念講解
@@ -109,4 +109,4 @@ int main(int argc, char **argv) {
 
 ---
 
-[← 上一課：進階 Reverse 11 虛擬機保護概念](lesson11.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 13 Patch 與繞過檢查 →](lesson13.html)
+[← 上一課：R111 虛擬機保護概念](lesson11.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R113 Patch 與繞過檢查 →](lesson13.html)

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "進階 Reverse 8：認出常見函式與加密迴圈"
+title: "R108：認出常見函式與加密迴圈"
 ---
 
-# 進階 Reverse 8：認出常見函式與加密迴圈
+# R108：認出常見函式與加密迴圈
 
 讀完基礎 Lesson 30-36、會用 Ghidra 與 gdb 做基本匯入、假碼閱讀與簡易除錯之後，你已經能看懂一般二進位的控制流。進階 reverse 題目與實際二進位分析，經常遇到大量標準函式庫呼叫與自訂加密迴圈；如果每個函數都從頭推導，時間不夠用。本課重點在於「一眼認出常見函式」與「辨識加密迴圈結構」，讓你快速跳過標準庫程式碼，集中精力在自訂邏輯與金鑰處理上。本課不重教 Ghidra/gdb 基礎操作，也不提供任何挑戰密碼、flag 或惡意程式樣本；所有練習以原始碼區塊提供，請讀者自行編譯後實驗，惡意程式相關內容僅限概念與隔離環境分析。
 
@@ -164,4 +164,4 @@ gcc -O0 -o ex3 ex3.c
 
 ---
 
-[← 上一課：進階 Reverse 7 Ghidra 進階操作](lesson7.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 9 還原演算法改寫成 Python →](lesson9.html)
+[← 上一課：R107 Ghidra 進階操作](lesson7.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R109 還原演算法改寫成 Python →](lesson9.html)

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 30：CTF 逆向題解題流程"
+title: "R130：CTF 逆向題解題流程"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯操作。本章不重複教彙編指令、Ghidra 專案建立或 gdb 基本指令，而是講解面對一個陌生 CTF Reverse 題目時，如何從頭到尾建立完整的解題流程。所有練習請在隔離環境（Linux 虛擬機、容器或網路隔離主機）中進行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -92,4 +92,4 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Reverse 類題目，常見
 
 
 ---
-[← 上一課：進階 Reverse 29 Native .so 逆向](lesson29.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 31 加密 exe 完整分析報告 →](lesson31.html)
+[← 上一課：R129 Native .so 逆向](lesson29.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R131 加密 exe 完整分析報告 →](lesson31.html)

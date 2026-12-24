@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 4：Stack frame 完整拆解"
+title: "R104：Stack frame 完整拆解"
 ---
 
 ### 1. 概念講解
@@ -139,5 +139,5 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 3 System V 呼叫慣例](lesson3.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 5 編譯器最佳化對反編譯的影響 →](lesson5.html)
+[← 上一課：R103 System V 呼叫慣例](lesson3.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R105 編譯器最佳化對反編譯的影響 →](lesson5.html)
 ---

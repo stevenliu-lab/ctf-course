@@ -9,7 +9,7 @@ title: "R203：系統呼叫與 syscall table 怎麼看"
 x86_64 架構使用 `syscall` 指令進入核心，舊式 x86 架構則常用 `int 0x80` 或 `sysenter`，不同架構的 syscall 編號與約定不相同。
 syscall table（系統呼叫表，sys_call_table）是核心內部的一個陣列，索引值即為 syscall 編號，每個項目儲存對應核心函式的記憶體位址。
 當程式發出 `write(1, "hi", 2)` 時，核心會根據編號 1 在 syscall table 中找到 `sys_write` 函式位址，然後跳過去執行。
-逆向工程師要看 syscall table，是因為根kit 與惡意驅動常常修改這個表，把原本的 syscall 指向惡意函式，以攔截檔案、網路或鍵盤輸入。
+逆向工程師要看 syscall table，是因為rootkit 與惡意驅動常常修改這個表，把原本的 syscall 指向惡意函式，以攔截檔案、網路或鍵盤輸入。
 /proc/kallsyms 與 /boot/System.map 記錄核心符號位址，其中 sys_call_table 的位址可用來找到表格在記憶體中的確切地點。
 現代 Linux 核心預設將 syscall table 設為唯讀（透過 CR0.WP 與 KPP 等機制），直接寫入會導致核心恐慌，這是防止惡意模組輕易鉤住 syscall 的保護。
 strace 可監視一個程式發出了哪些 syscall 與傳入什麼參數，ltrace 則監視函式庫呼叫，兩者都是理解程式與核心互動的重要工具。
@@ -24,7 +24,7 @@ syscall 編號對照表通常位於核心原始碼與 header 檔中，不同架�
 核心在處理 syscall 時會將使用者空間的指標與資料複製到核心空間，這個過程稱為 copy_from_user / copy_to_user，若檢查不嚴格會產生權限提升漏洞。
 KASLR（核心地址空間配置隨機化）會讓 sys_call_table 等核心符號的位址每次開機都不同，逆向時需先洩漏或查表取得正確位址，不能假設固定地址。
 CR0.WP 位元控制核心是否允許寫入唯讀頁面，現代核心會開啟此機制防止惡意模組直接修改 syscall table，這也是直接 Hook syscall 變得困難的原因。
-syscall table 不僅用於正常分派，也是偵測根kit 的關鍵：若表格中的某個項目指向非核心模組區塊的位址，極可能是惡意鉤子。
+syscall table 不僅用於正常分派，也是偵測rootkit 的關鍵：若表格中的某個項目指向非核心模組區塊的位址，極可能是惡意鉤子。
 分析 syscall 時應區分「觀察」與「修改」：觀察 sys_call_table 與呼叫行為屬於安全分析，修改表格則涉及核心完整性破壞，僅在隔離虛擬機中嘗試。
 每個架構的 syscall 列表長度也不同，x86_64 有數百個 syscall，reverse 時應以目標系統的 header 檔為準，不要混用不同架構的對照表。
 

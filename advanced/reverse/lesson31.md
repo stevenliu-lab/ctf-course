@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 31：加密 exe 完整分析報告"
+title: "R131：加密 exe 完整分析報告"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本操作。本章不重複教彙編基礎、Ghidra 專案建立或 gdb 基本指令，而是講解面對「加密/壓縮過的可執行檔（encrypted/packed exe）」時，如何從靜態偵察到動態擷取解密後程式碼，並撰寫完整分析報告。所有實驗請在隔離環境（Linux 虛擬機、容器或網路隔離主機）進行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -102,4 +102,4 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Reverse 類題目，常見
 
 
 ---
-[← 上一課：進階 Reverse 30 CTF 逆向題解題流程](lesson30.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 32 寫自己的 crackme →](lesson32.html)
+[← 上一課：R130 CTF 逆向題解題流程](lesson30.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R132 寫自己的 crackme →](lesson32.html)

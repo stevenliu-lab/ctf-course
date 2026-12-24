@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 10：符號執行 angr 與 z3"
+title: "R110：符號執行 angr 與 z3"
 ---
 
 ### 概念講解
@@ -107,4 +107,4 @@ int main(int argc, char *argv[]) {
 
 ---
 
-[← 上一課：進階 Reverse 9 還原演算法改寫成 Python](lesson9.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 11 虛擬機保護概念 →](lesson11.html)
+[← 上一課：R109 還原演算法改寫成 Python](lesson9.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R111 虛擬機保護概念 →](lesson11.html)

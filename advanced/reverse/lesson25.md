@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 25：惡意程式分析概念"
+title: "R125：惡意程式分析概念"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯（break、step、print、x）。本章不重複講解彙編基礎、PE/ELF 格式或工具安裝，直接進入惡意程式分析的概念與工作流。所有練習皆以讀者自行編譯的乾淨 C 程式為主，並在虛擬機或隔離環境中執行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -156,4 +156,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 24 x64dbg 實作](lesson24.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 26 APK 結構 →](lesson26.html)
+[← 上一課：R124 x64dbg 實作](lesson24.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R126 APK 結構 →](lesson26.html)

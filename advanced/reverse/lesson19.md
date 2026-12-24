@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 19：字串混淆與控制流平坦化"
+title: "R119：字串混淆與控制流平坦化"
 ---
 
 ### 1. 概念講解
@@ -153,4 +153,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 18 手動脫殼找 OEP](lesson18.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 20 .NET 與 Java 逆向 →](lesson20.html)
+[← 上一課：R118 手動脫殼找 OEP](lesson18.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R120 .NET 與 Java 逆向 →](lesson20.html)

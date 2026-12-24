@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 32：寫自己的 crackme"
+title: "R132：寫自己的 crackme"
 ---
 
 ### 1. 概念講解
@@ -153,5 +153,5 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 31 加密 exe 完整分析報告](lesson31.html) | [回 Reverse 大綱](../reverse.html)
+[← 上一課：R131 加密 exe 完整分析報告](lesson31.html) | [回 Reverse 大綱](../reverse.html)
 ---

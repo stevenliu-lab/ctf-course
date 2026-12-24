@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 22：PE 格式深入"
+title: "R122：PE 格式深入"
 ---
 
 ### 1. 概念講解
@@ -106,4 +106,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 21 PyInstaller 解包還原](lesson21.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 23 Windows API 常用面 →](lesson23.html)
+[← 上一課：R121 PyInstaller 解包還原](lesson21.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R123 Windows API 常用面 →](lesson23.html)

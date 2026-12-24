@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 14：Frida 動態插樁"
+title: "R114：Frida 動態插樁"
 ---
 
 ### 概念講解
@@ -132,4 +132,4 @@ int main(void) {
 
 ---
 
-[← 上一課：進階 Reverse 13 Patch 與繞過檢查](lesson13.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 15 strace 與 ltrace 追蹤 →](lesson15.html)
+[← 上一課：R113 Patch 與繞過檢查](lesson13.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R115 strace 與 ltrace 追蹤 →](lesson15.html)

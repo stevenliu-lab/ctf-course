@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "進階 Reverse 6：ARM64 基礎對照"
+title: "R106：ARM64 基礎對照"
 ---
 
-## 進階 Reverse 6：ARM64 基礎對照
+## R106：ARM64 基礎對照
 
 讀完基礎 Lesson 30-36、會用 Ghidra 與 gdb 做基本反編譯之後，你可能已經習慣了 x86-64 的組裝語言與反編譯假碼。然而實戰中的 reverse 題目越來越多出現在行動裝置、IoT 固體韌體與嵌入式裝置上，這些二進位檔的目標架構往往是 ARM64（AArch64）。ARM64 與 x86-64 在暫存器、呼叫約定、指令格式與棧操作上都有顯著差異，直接套用 x86 的直覺去看 ARM64 的假碼，很容易誤判參數位置、分支條件或棧框架結構。
 
@@ -175,4 +175,4 @@ qemu-aarch64 ./practice1
 
 ---
 
-[← 上一課：進階 Reverse 5 編譯器最佳化對反編譯的影響](lesson5.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 7 Ghidra 進階操作 →](lesson7.html)
+[← 上一課：R105 編譯器最佳化對反編譯的影響](lesson5.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R107 Ghidra 進階操作 →](lesson7.html)

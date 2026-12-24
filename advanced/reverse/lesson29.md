@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 29：Native .so 逆向"
+title: "R129：Native .so 逆向"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯，並讀完上一課的 Frida Android hook。本章不重複講解彙編指令、Ghidra 專案建立或工具安裝，直接進入 Native .so 函式庫的靜態與動態逆向。所有練習請在隔離環境（Linux 虛擬機、容器或網路隔離主機）中進行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -86,4 +86,4 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Native reverse 類題目�
 
 
 ---
-[← 上一課：進階 Reverse 28 Frida hook Android](lesson28.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 30 CTF 逆向題解題流程 →](lesson30.html)
+[← 上一課：R128 Frida hook Android](lesson28.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R130 CTF 逆向題解題流程 →](lesson30.html)

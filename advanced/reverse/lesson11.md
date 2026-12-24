@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 11：虛擬機保護概念"
+title: "R111：虛擬機保護概念"
 ---
 
 ### 概念講解
@@ -261,4 +261,4 @@ int main(int argc, char *argv[]) {
 
 ---
 
-[← 上一課：進階 Reverse 10 符號執行 angr 與 z3](lesson10.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 12 gdb 進階與 pwndbg →](lesson12.html)
+[← 上一課：R110 符號執行 angr 與 z3](lesson10.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R112 gdb 進階與 pwndbg →](lesson12.html)

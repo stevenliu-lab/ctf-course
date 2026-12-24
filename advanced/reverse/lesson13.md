@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 13：Patch 與繞過檢查"
+title: "R113：Patch 與繞過檢查"
 ---
 
 ### 概念講解
@@ -129,4 +129,4 @@ int main(void) {
 
 ---
 
-[← 上一課：進階 Reverse 12 gdb 進階與 pwndbg](lesson12.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 14 Frida 動態插樁 →](lesson14.html)
+[← 上一課：R112 gdb 進階與 pwndbg](lesson12.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R114 Frida 動態插樁 →](lesson14.html)

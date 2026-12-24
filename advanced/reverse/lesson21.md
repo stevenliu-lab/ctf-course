@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 21：PyInstaller 解包還原"
+title: "R121：PyInstaller 解包還原"
 ---
 
 ### 1. 概念講解
@@ -93,4 +93,4 @@ if __name__ == "__main__":
 
 
 ---
-[← 上一課：進階 Reverse 20 .NET 與 Java 逆向](lesson20.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 22 PE 格式深入 →](lesson22.html)
+[← 上一課：R120 .NET 與 Java 逆向](lesson20.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R122 PE 格式深入 →](lesson22.html)

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "進階 Reverse 7：Ghidra 進階操作"
+title: "R107：Ghidra 進階操作"
 ---
 
-# 進階 Reverse 7：Ghidra 進階操作
+# R107：Ghidra 進階操作
 
 讀完基礎 Lesson 30-36、會用 Ghidra 做基本匯入、自動分析與假碼閱讀之後，你已經能看懂一般二進位的控制流與變數。但 CTF 進階 reverse 題目與實際惡意程式分析，經常遇到自訂結構體、C++ 名稱修飾、經過混淆的控制流、需要批次處理的大量樣本，或必須手動修正 Ghidra 自動分析錯誤的情況。單靠「開專案、按一下分析、讀假碼」的基礎操作，遠遠不夠。
 
@@ -188,4 +188,4 @@ gcc -O2 -o practice3 practice3.c
 
 ---
 
-[← 上一課：進階 Reverse 6 ARM64 基礎對照](lesson6.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 8 認出常見函式與加密迴圈 →](lesson8.html)
+[← 上一課：R106 ARM64 基礎對照](lesson6.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R108 認出常見函式與加密迴圈 →](lesson8.html)

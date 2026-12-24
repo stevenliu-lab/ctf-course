@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 17：常見殼辨識"
+title: "R117：常見殼辨識"
 ---
 
 ### 1. 概念講解
@@ -90,4 +90,4 @@ int main(void) {
 
 
 ---
-[← 上一課：進階 Reverse 16 反除錯與對策](lesson16.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 18 手動脫殼找 OEP →](lesson18.html)
+[← 上一課：R116 反除錯與對策](lesson16.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R118 手動脫殼找 OEP →](lesson18.html)

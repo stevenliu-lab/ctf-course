@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "課程結構：基礎 / 中階 / 進階 / 專家"
+title: "課程結構：入門 / 基礎 / 中階 / 進階 / 專家"
 ---
 
-四套難度，每套六大類（Web、Reverse、Pwn、Crypto、Forensics、Misc）各一面，
+入門篇之外，四套難度，每套六大類（Web、Reverse、Pwn、Crypto、Forensics、Misc）各一面，
 每一套都是完整結構：讀完一套，該難度該類別的東西都齊了，不用跳套找。
 
 代號規則：類別字母 + 三位數字。R=Reverse、W=Web、P=Pwn、C=Crypto、
@@ -11,6 +11,16 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 （基礎套照舊用 Lesson 編號），後兩位是課號。
 例：R101 = 中階 Reverse 第 1 課，R121 = 中階 Reverse 第 21 課
 （PyInstaller 解包），R201 = 進階 Reverse 第 1 課，R301 = 專家 Reverse 第 1 課。
+
+## 入門篇（已完成，16 課）
+
+完整教 Linux 入門，一條龍服務 Arch 用戶，日常操作為主力、安裝簡要。
+[入門篇目錄](tracks/intro.html)
+
+- 終端機與檔案操作、find/grep、權限 sudo、nano/vim
+- pacman、AUR/Flatpak/pip、systemctl/journalctl、磁碟掛載
+- 網路 ssh、Tailscale、KDE 桌面日常、程序管理、壓縮備份
+- Arch 安裝概覽、GRUB 雙系統、出事自救 chroot
 
 ## 基礎套（已完成，56 課）
 
@@ -24,7 +34,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 - Pwn 基礎（37-42）、Crypto 基礎（43-47）
 - Forensics 基礎（48-52）、Misc 基礎（53-56）
 
-## 中階套（進行中）
+## 中階套（Reverse 已完成，其他類規劃中）
 
 程度對照：picoCTF Medium、OSCP 入門 / eCPPT 程度。
 官方對照：SANS FOR610（Reverse）、PortSwigger Academy 進階（Web）。
@@ -38,12 +48,12 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 - Forensics（F1xx，規劃中）：記憶體鑑識實作、封包進階、檔案系統鑑識
 - Misc（M1xx，規劃中）：OSINT 進階、jail 逃逸實作
 
-## 進階套（之後開）
+## 進階套（Reverse 已完成，其他類規劃中）
 
 程度對照：picoCTF Hard、OSED / OSEE 程度。
 
-- [Reverse：R201-R220](advanced/reverse-r2.html)（kernel/driver、韌體與
-  IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘）
+- [Reverse：R201-R221](advanced/reverse-r2.html)（21 課：kernel/driver、韌體與
+  IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘、連網驗證實戰）
 - Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊
 - Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念
 - Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "進階 Reverse 28：Frida hook Android"
+title: "R128：Frida hook Android"
 ---
 
 讀者應已完成基礎 Lesson 30-36，熟悉 Ghidra 反組譯與 gdb 基本除錯，並讀完上一課的 jadx 與 apktool 改包重簽。本章不重複講解彙編、APK 簽名或工具安裝，直接進入以 Frida 進行 Android 執行期 hook。所有練習請在隔離環境（Android 模擬器、adb、虛擬機、網路隔離）中進行；講義不提供真實惡意樣本取得方式，也不提供任何挑戰密碼或 flag。
@@ -102,4 +102,4 @@ crackmes.one / picoCTF 對應題型：兩平台都有 Android reverse 類題目�
 
 
 ---
-[← 上一課：進階 Reverse 27 jadx 與 apktool 改包重簽](lesson27.html) | [回 Reverse 大綱](../reverse.html) | [下一課：進階 Reverse 29 Native .so 逆向 →](lesson29.html)
+[← 上一課：R127 jadx 與 apktool 改包重簽](lesson27.html) | [回 Reverse 大綱](../reverse.html) | [下一課：R129 Native .so 逆向 →](lesson29.html)
