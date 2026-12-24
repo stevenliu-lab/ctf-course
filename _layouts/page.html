@@ -111,7 +111,187 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* ==========================================================================
+       Jekyll {{ content }} Markdown Element Styles
+       ========================================================================== */
+    .lesson-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* h3 每節白卡 */
+    .lesson-content .lesson-card,
+    .lesson-content section.card-section {
+      background-color: #FFFFFF;
+      border: 1px solid #D5D9E6;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    @media (min-width: 768px) {
+      .lesson-content .lesson-card,
+      .lesson-content section.card-section {
+        padding: 32px;
+      }
+    }
+
+    .lesson-content h3 {
+      font-family: "Afacad Flux", sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 30px;
+      letter-spacing: -0.15px;
+      color: #191B23;
+      margin: 0;
+    }
+
+    .lesson-content h4 {
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 24px;
+      color: #191B23;
+      margin: 4px 0 0 0;
+    }
+
+    /* 段落 */
+    .lesson-content p {
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 16px;
+      line-height: 28px;
+      color: #191B23;
+      max-width: 65ch;
+      margin: 0;
+      overflow-wrap: break-word;
+    }
+
+    /* 清單 */
+    .lesson-content ul,
+    .lesson-content ol {
+      margin: 0;
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 16px;
+      line-height: 26px;
+      color: #191B23;
+      max-width: 65ch;
+    }
+    .lesson-content ul { list-style-type: disc; }
+    .lesson-content ol { list-style-type: decimal; }
+
+    /* 行內 code */
+    .lesson-content :not(pre) > code {
+      font-family: "Source Code Pro", monospace;
+      font-size: 14px;
+      font-weight: 500;
+      color: #004AC6;
+      background-color: #EBF2FC;
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    /* 深色 code block（高對比） */
+    .lesson-content pre {
+      background-color: #111827;
+      color: #F8FAFC;
+      border-radius: 12px;
+      padding: 16px;
+      font-family: "Source Code Pro", monospace;
+      font-size: 14px;
+      line-height: 22px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+      margin: 0;
+    }
+    .lesson-content pre .token-flag { color: #60A5FA; }
+    .lesson-content pre .token-string { color: #4ADE80; }
+    .lesson-content pre .token-number { color: #FACC15; }
+
+    /* 表格（手機可橫向捲動不破版） */
+    .lesson-content .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid #D5D9E6;
+      border-radius: 12px;
+    }
+    .lesson-content table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 14px;
+      line-height: 22px;
+      text-align: left;
+    }
+    .lesson-content thead {
+      background-color: #EBF2FC;
+      color: #172554;
+    }
+    .lesson-content th {
+      font-weight: 600;
+      padding: 12px 16px;
+      border-bottom: 1px solid #D5D9E6;
+      white-space: nowrap;
+    }
+    .lesson-content td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #E7E7F3;
+      color: #191B23;
+    }
+    .lesson-content tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* details 折疊（薰衣草紫標題列） */
+    .lesson-content details {
+      background-color: #F1EEFA;
+      border: 1px solid #D5D9E6;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .lesson-content details > summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 48px;
+      padding: 14px 20px;
+      cursor: pointer;
+      list-style: none;
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #3B0764;
+    }
+    .lesson-content details > summary::-webkit-details-marker { display: none; }
+    .lesson-content details[open] > summary .details-chevron {
+      transform: rotate(180deg);
+    }
+    .lesson-content details > .details-body {
+      background-color: #FFFFFF;
+      border-top: 1px solid #D5D9E6;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+  </style>
 <link rel="stylesheet" href="/ctf-course/assets/css/course.css?v=20261224h">
 </head>
 <body class="bg-background text-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -137,13 +317,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </nav>
     </div>
   </header>
-<main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
-  <a class="back-link" href="/ctf-course/">← 回課程目錄</a>
-  <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">{{ page.title }}</h1>
-  <div class="post-content">
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+    <!-- Lesson Header (Jekyll {{ page.title }}) -->
+    <div class="flex flex-col gap-gutter-md">
+      <a href="/ctf-course/#catalog" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs w-fit min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-surface border border-outline-variant text-primary font-label text-label-lg hover:bg-pastel-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">返回目錄</span>
+      </a>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">
+          {{ page.title }}
+        </h1>
+
+        </div>
+    </div>
+
+<div class="post-content">
 {{ content }}
-  </div>
-</main>
+</div>
+  </main>
+
+  <!-- Shared App Footer -->
   <footer class="bg-surface border-t border-outline-variant mt-section">
     <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
       <p class="font-body text-body-md text-on-surface-variant text-center sm:text-left" data-design-text-token="body-md">
@@ -167,12 +364,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     (function () {
       const questions = document.querySelectorAll('#quiz-container > div[data-question]');
       const scoreBadge = document.getElementById('quiz-score-badge');
-      const state = { 1: true, 2: true, 3: true, 4: true };
+      const state = { 1: true, 2: false };
 
       function updateScore() {
         const correct = Object.values(state).filter(Boolean).length;
         if (scoreBadge) {
-          scoreBadge.textContent = '得分：' + correct + ' / 4';
+          scoreBadge.textContent = '得分：' + correct + ' / ' + questions.length;
         }
       }
 
