@@ -165,36 +165,40 @@ if (!window.__ctfProgressLoaded) {
   }
 
   // ---- Bandit token 框（作業區、一關一框、單行、即時存）----
-  if (isLessonPage) {
+  if (isLessonPage && !currentId.startsWith("lessons/unit1-")) {
     const content = document.querySelector(".post-content");
-    const m = currentId.startsWith("lessons/unit1-") ? null : content.textContent.match(/Bandit 對應挑戰[\s\S]{0,200}?Bandit (\d+)/);
+    const m = content.textContent.match(/Bandit (\d+) 到 Bandit (\d+)/);
     if (m) {
-      const lvl = "bandit" + m[1];
-      const wrap = document.createElement("div");
-      wrap.style.cssText = "margin-top:14px";
-      wrap.innerHTML = `<label style="font-weight:700">${lvl} token（即時儲存）</label>
-        <input type="text" autocomplete="off" spellcheck="false" placeholder="貼上 ${lvl} 密碼"
-          style="display:block;width:100%;box-sizing:border-box;margin-top:8px;border:1px solid #DFE2ED;border-radius:12px;padding:12px;font-size:15px;font-family:monospace">
-        <span class="quiz-explain"></span>`;
       const heads = [...content.querySelectorAll("h3")];
       const hw = heads.find((h) => h.textContent.includes("作業"));
-      const card = hw?.closest(".lesson-card") || hw?.parentNode;
-      if (card) card.appendChild(wrap); else content.appendChild(wrap);
-      const inp = wrap.querySelector("input"), st = wrap.querySelector("span");
-      const loadTok = () => { try { inp.value = JSON.parse(localStorage.getItem("ctf-course-otw-tokens") || "{}")[lvl] || ""; } catch {} };
-      loadTok(); window.__loadTok = loadTok;
-      let timer = null;
-      inp.addEventListener("input", () => {
-        inp.value = inp.value.replace(/[\r\n]/g, "");
-        st.textContent = "儲存中…"; clearTimeout(timer);
-        timer = setTimeout(async () => {
-          const all = JSON.parse(localStorage.getItem("ctf-course-otw-tokens") || "{}");
-          if (inp.value.trim()) all[lvl] = inp.value.trim(); else delete all[lvl];
-          localStorage.setItem("ctf-course-otw-tokens", JSON.stringify(all));
-          if (user) { try { await setDoc(doc(db, "users", user.uid), { otwTokens: { [lvl]: inp.value.trim() } }, { merge: true }); st.textContent = "已即時同步 ✓"; } catch { st.textContent = "已存本機，同步失敗"; } }
-          else st.textContent = "已即時存本機，登入後同步";
-        }, 400);
-      });
+      const card = hw?.closest(".lesson-card") || hw?.parentNode || content;
+      const loadFns = [];
+      for (let n = +m[1]; n <= +m[2]; n++) {
+        const lvl = "bandit" + n;
+        const wrap = document.createElement("div");
+        wrap.style.cssText = "margin-top:14px";
+        wrap.innerHTML = `<label style="font-weight:700">${lvl} token（即時儲存）</label>
+          <input type="text" autocomplete="off" spellcheck="false" placeholder="貼上 ${lvl} 密碼"
+            style="display:block;width:100%;box-sizing:border-box;margin-top:8px;border:1px solid #DFE2ED;border-radius:12px;padding:12px;font-size:15px;font-family:monospace">
+          <span class="quiz-explain"></span>`;
+        card.appendChild(wrap);
+        const inp = wrap.querySelector("input"), st = wrap.querySelector("span");
+        const loadTok = () => { try { inp.value = JSON.parse(localStorage.getItem("ctf-course-otw-tokens") || "{}")[lvl] || ""; } catch {} };
+        loadTok(); loadFns.push(loadTok);
+        let timer = null;
+        inp.addEventListener("input", () => {
+          inp.value = inp.value.replace(/[\r\n]/g, "");
+          st.textContent = "儲存中…"; clearTimeout(timer);
+          timer = setTimeout(async () => {
+            const all = JSON.parse(localStorage.getItem("ctf-course-otw-tokens") || "{}");
+            if (inp.value.trim()) all[lvl] = inp.value.trim(); else delete all[lvl];
+            localStorage.setItem("ctf-course-otw-tokens", JSON.stringify(all));
+            if (user) { try { await setDoc(doc(db, "users", user.uid), { otwTokens: { [lvl]: inp.value.trim() } }, { merge: true }); st.textContent = "已即時同步 ✓"; } catch { st.textContent = "已存本機，同步失敗"; } }
+            else st.textContent = "已即時存本機，登入後同步";
+          }, 400);
+        });
+      }
+      window.__loadTok = () => loadFns.forEach((f) => f());
     }
   }
 
