@@ -123,3 +123,9 @@ details.unit-group.track-group li:last-child{border-bottom:none}
 .post-content .highlight .mi,.post-content .highlight .mf,.post-content .highlight .m{color:#FCD34D}
 .post-content .highlight .nv,.post-content .highlight .vi,.post-content .highlight .no{color:#FDA4AF}
 .post-content .highlight .o,.post-content .highlight .p{color:#E6E9F5}
+
+/* 手機版防溢出：長標題與內文強制換行 */
+html,body{overflow-x:hidden}
+.lesson-title,.post-content h1,.post-content h2,.post-content h3{overflow-wrap:anywhere;word-break:break-word}
+.post-content p,.post-content li{overflow-wrap:anywhere}
+.post-content img{max-width:100%;height:auto}
