@@ -111,6 +111,41 @@ if (!window.__ctfProgressLoaded) {
   }
 
 
+  // ---- 筆記欄（存 Bandit key 等私人筆記）----
+  if (isLessonPage) {
+    const content = document.querySelector(".post-content");
+    const box = document.createElement("div");
+    box.className = "quiz-box";
+    box.innerHTML = `<h3>我的筆記</h3>
+      <textarea id="ctf-note" rows="4" placeholder="存這課的 key、密碼、卡住的地方…（只有你自己看得到）"
+        style="width:100%;box-sizing:border-box;border:1px solid #DFE2ED;border-radius:12px;padding:12px;font-size:15px;font-family:inherit;resize:vertical"></textarea>
+      <p class="quiz-explain" id="ctf-note-status"></p>`;
+    const doneBox = document.querySelector("#ctf-done")?.closest("div");
+    if (doneBox) content.insertBefore(box, doneBox); else content.appendChild(box);
+    const ta = box.querySelector("#ctf-note");
+    const status = box.querySelector("#ctf-note-status");
+    const loadNote = () => {
+      try { ta.value = JSON.parse(localStorage.getItem("ctf-course-notes") || "{}")[currentId] || ""; } catch {}
+    };
+    loadNote(); window.__loadNote = loadNote;
+    let timer;
+    ta.addEventListener("input", () => {
+      status.textContent = "編輯中…";
+      clearTimeout(timer);
+      timer = setTimeout(async () => {
+        const all = JSON.parse(localStorage.getItem("ctf-course-notes") || "{}");
+        if (ta.value.trim()) all[currentId] = ta.value; else delete all[currentId];
+        localStorage.setItem("ctf-course-notes", JSON.stringify(all));
+        if (user) {
+          try {
+            await setDoc(doc(db, "users", user.uid), { notes: { [currentId]: ta.value } }, { merge: true });
+            status.textContent = "已同步 ✓";
+          } catch { status.textContent = "已存本機，同步失敗"; }
+        } else status.textContent = "已存本機，登入後同步";
+      }, 800);
+    });
+  }
+
   // ---- 課末測驗框 ----
   if (isLessonPage) {
     const quizId = currentId.replaceAll("/", "-");
@@ -199,6 +234,12 @@ if (!window.__ctfProgressLoaded) {
           const localQuiz = JSON.parse(localStorage.getItem("ctf-course-quiz") || "{}");
           localStorage.setItem("ctf-course-quiz", JSON.stringify({ ...remoteQuiz, ...localQuiz }));
           window.__showQuizPrev?.();
+        const remoteNotes = snap.exists() ? (snap.data().notes || {}) : {};
+        if (Object.keys(remoteNotes).length) {
+          const localNotes = JSON.parse(localStorage.getItem("ctf-course-notes") || "{}");
+          localStorage.setItem("ctf-course-notes", JSON.stringify({ ...remoteNotes, ...localNotes }));
+          window.__loadNote?.();
+        }
         }
         completed = { ...remote, ...completed }; // 本機與雲端聯集，不遺失
         saveLocal();
