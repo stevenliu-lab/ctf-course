@@ -113,3 +113,13 @@ details.unit-group.track-group li:last-child{border-bottom:none}
 .quiz-opt.quiz-wrong{background:#FBE3E3;border-color:#B3261E}
 .quiz-explain{color:#43474F;font-size:14px;min-height:1em}
 .quiz-score{font-weight:700;font-size:17px}
+
+/* code block 對比度：參數/選項亮藍，字串亮綠，註解灰 */
+.post-content .highlight, .post-content pre{color:#E6E9F5}
+.post-content .highlight .nt,.post-content .highlight .na,.post-content .highlight .nb{color:#7DD3FC}
+.post-content .highlight .s,.post-content .highlight .s1,.post-content .highlight .s2,.post-content .highlight .sb{color:#A5D6A7}
+.post-content .highlight .c,.post-content .highlight .c1,.post-content .highlight .cm{color:#9AA3B2;font-style:italic}
+.post-content .highlight .k,.post-content .highlight .kd,.post-content .highlight .ow{color:#F0ABFC}
+.post-content .highlight .mi,.post-content .highlight .mf,.post-content .highlight .m{color:#FCD34D}
+.post-content .highlight .nv,.post-content .highlight .vi,.post-content .highlight .no{color:#FDA4AF}
+.post-content .highlight .o,.post-content .highlight .p{color:#E6E9F5}
