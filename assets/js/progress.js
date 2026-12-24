@@ -140,7 +140,7 @@ if (!window.__ctfProgressLoaded) {
         style="width:100%;box-sizing:border-box;border:1px solid #DFE2ED;border-radius:12px;padding:12px;font-size:15px;font-family:inherit;resize:vertical"></textarea>
       <button id="ctf-note-save" style="margin-top:10px;padding:10px 22px;border:none;border-radius:999px;background:#30568B;color:#fff;font-size:15px;cursor:pointer">存檔</button> <span class="quiz-explain" id="ctf-note-status"></span>`;
     const doneBox = document.querySelector("#ctf-done")?.closest("div");
-    if (doneBox) content.insertBefore(box, doneBox); else content.appendChild(box);
+    if (doneBox) doneBox.parentNode.insertBefore(box, doneBox); else content.appendChild(box);
     const ta = box.querySelector("#ctf-note");
     const status = box.querySelector("#ctf-note-status");
     const loadNote = () => {
@@ -229,8 +229,8 @@ if (!window.__ctfProgressLoaded) {
         const content = document.querySelector(".post-content");
         const hintHead = [...content.querySelectorAll("h3")].find((h) => h.textContent.includes("分級提示"));
         const doneBox = document.querySelector("#ctf-done")?.closest("div");
-        if (hintHead) content.insertBefore(box, hintHead);
-        else if (doneBox) content.insertBefore(box, doneBox);
+        if (hintHead) hintHead.parentNode.parentNode.insertBefore(box, hintHead.parentNode);
+        else if (doneBox) doneBox.parentNode.insertBefore(box, doneBox);
         else content.appendChild(box);
       })
       .catch(() => {});
