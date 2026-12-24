@@ -172,3 +172,14 @@ body{background:#F6F8FB}
   .hero>div:first-child{padding:26px 22px}
   .tier-card{min-height:0}
 }
+
+/* 分類頁（tracks）照 Stitch reverse 設計 */
+.post-content details.track-group,.post-content details.unit-group{background:#fff;border:1px solid #DCE3EE;border-radius:24px;overflow:hidden;margin:0 0 20px;padding:0;box-shadow:0 1px 3px rgba(16,24,40,.05)}
+.post-content details.track-group>summary,.post-content details.unit-group>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;font-weight:700;font-size:18px;background:#F1EEFA;color:#3B0764}
+.post-content details>summary::-webkit-details-marker{display:none}
+.post-content details.track-group ul,.post-content details.unit-group ul{list-style:none;margin:0;padding:6px 0}
+.post-content details.track-group li,.post-content details.unit-group li{margin:0;border-top:1px solid #EEF1F6}
+.post-content details.track-group li:first-child,.post-content details.unit-group li:first-child{border-top:none}
+.post-content details.track-group li a,.post-content details.unit-group li a{display:block;padding:14px 26px;color:#0B4FCE;min-height:44px}
+.post-content details.track-group li a:hover,.post-content details.unit-group li a:hover{background:#F6F8FB;text-decoration:none}
+.course-group-meta{background:rgba(255,255,255,.8);border-radius:999px;padding:2px 12px;font-size:13px}
