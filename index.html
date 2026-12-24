@@ -326,6 +326,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   </main>
 
+<section class="max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg pb-gutter-xl">
+  <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+    <h2 class="font-headline text-headline-lg text-on-surface">OverTheWire Token 筆記</h2>
+    <p class="font-body text-body-md text-on-surface-variant">Bandit 等關卡密碼即時記錄，打字自動存，登入後同步（只有你自己看得到）。</p>
+    <textarea id="otw-notes" rows="8" placeholder="bandit0: ...&#10;bandit1: ..." class="w-full rounded-xl border border-outline-variant bg-surface-container-low p-gutter-md font-code text-body-md"></textarea>
+    <span id="otw-status" class="font-label text-label-sm text-on-surface-variant"></span>
+  </div>
+</section>
   <!-- Shared App Footer -->
   <footer class="bg-surface border-t border-outline-variant mt-section">
     <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
@@ -348,8 +356,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 
-<script type="module" src="assets/js/progress.js?v=20261224f"></script>
+<script type="module" src="assets/js/progress.js?v=20261224g"></script>
 <script>
 (function(){var total=127;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
+</script>
+<script>
+(function(){var ta=document.getElementById("otw-notes"),st=document.getElementById("otw-status");if(!ta)return;
+ta.value=localStorage.getItem("ctf-course-otw")||"";
+var timer=null;
+ta.addEventListener("input",function(){st.textContent="儲存中…";clearTimeout(timer);timer=setTimeout(function(){
+localStorage.setItem("ctf-course-otw",ta.value);
+if(window.__ctfSyncOtw)window.__ctfSyncOtw(ta.value);
+st.textContent="已即時儲存 "+new Date().toLocaleTimeString();},400);});
+setInterval(function(){var v=localStorage.getItem("ctf-course-otw")||"";if(document.activeElement!==ta&&v!==ta.value)ta.value=v;},2000);
+})();
 </script>
 </body></html>

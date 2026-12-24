@@ -259,6 +259,9 @@ if (!window.__ctfProgressLoaded) {
           window.__loadNote?.();
         }
         }
+        const remoteOtw = snap.exists() ? (snap.data().otw || "") : "";
+        if (remoteOtw && !localStorage.getItem("ctf-course-otw")) localStorage.setItem("ctf-course-otw", remoteOtw);
+        window.__ctfSyncOtw = (v) => { if (user) setDoc(doc(db, "users", user.uid), { otw: v }, { merge: true }).catch(() => {}); };
         completed = { ...remote, ...completed }; // 本機與雲端聯集，不遺失
         saveLocal();
         await saveRemote();
