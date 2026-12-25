@@ -9,12 +9,12 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCGD6QvV-wnoWPD-ycEgELU4kFLPBIR0EI",
-  authDomain: "cs-project-ad3s8tme.firebaseapp.com",
-  projectId: "cs-project-ad3s8tme",
-  storageBucket: "cs-project-ad3s8tme.firebasestorage.app",
-  messagingSenderId: "996167716852",
-  appId: "1:996167716852:web:d374c34e5af2f095c033a1",
+  apiKey: "AIzaSyDJgWr9Fj77HSerKxoBQqBO8odSItnbmII",
+  authDomain: "zelythur-15b64.firebaseapp.com",
+  projectId: "zelythur-15b64",
+  storageBucket: "zelythur-15b64.firebasestorage.app",
+  messagingSenderId: "863401166482",
+  appId: "1:863401166482:web:293b6ca0fc8e59ef14084b",
 };
 
 if (!window.__ctfProgressLoaded) {
