@@ -7,7 +7,7 @@ header_pages:
   - STRUCTURE.md
 exclude:
   - index.md
-url: https://stevenliu-lab.github.io
+url: https://zelythur.me
 baseurl: /ctf-course
 plugins:
   - jekyll-sitemap
