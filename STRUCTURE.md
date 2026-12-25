@@ -24,7 +24,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 ## 基礎套（已完成，56 課）
 
 程度對照：picoCTF Easy、eJPT / Security+ 入門程度。
-[課程目錄](https://zelythur.me/ctf-course/tracks/basic.html)
+[課程目錄](https://www.zelythur.me/ctf-course/tracks/basic.html)
 
 - 網路怎麼通（Lesson 1-5）、Linux 指令補完（6-14，Bandit 0-33）
 - Web 怎麼運作（15-18）、工具實作（19-21）、Web 攻擊入門（22-26）、

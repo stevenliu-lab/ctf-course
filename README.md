@@ -6,7 +6,7 @@
 Web、Reverse（逆向）、Pwn、Crypto、Forensics（鑑識）、Misc。
 每一套都是完整結構：讀完一套，該難度該類別的東西都齊了。
 
-線上閱讀：https://zelythur.me/ctf-course/
+線上閱讀：https://www.zelythur.me/ctf-course/
 
 ## 怎麼學
 

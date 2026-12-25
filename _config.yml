@@ -7,7 +7,7 @@ header_pages:
   - STRUCTURE.md
 exclude:
   - index.md
-url: https://zelythur.me
+url: https://www.zelythur.me
 baseurl: /ctf-course
 plugins:
   - jekyll-sitemap
