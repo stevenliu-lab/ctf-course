@@ -109,4 +109,4 @@ Ghidra 是美國國家安全局開發的免費反組譯工具，支援多種處�
 - 確認文件行數落在 110-160 行之間
 
 ---
-上一課：[R205 韌體提取（binwalk 深入、UART/JTAG 概念）](../lesson5.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R207 韌體漏洞分析與實戰](../lesson7.md)
+上一課：[R205 韌體提取（binwalk 深入、UART/JTAG 概念）](lesson5.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R207 韌體漏洞分析與實戰](lesson7.md)

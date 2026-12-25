@@ -107,4 +107,4 @@ print(f"page present: {bool(entry & (1 << 63))}")
 - 確認文件行數落在 110-160 行之間
 
 ---
-上一課：[R203 系統呼叫與 syscall table 怎麼看](../lesson3.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R205 韌體提取（binwalk 深入、UART/JTAG 概念）](../lesson5.md)
+上一課：[R203 系統呼叫與 syscall table 怎麼看](lesson3.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R205 韌體提取（binwalk 深入、UART/JTAG 概念）](lesson5.md)

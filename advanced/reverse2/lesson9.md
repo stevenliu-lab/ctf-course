@@ -90,4 +90,4 @@ x64dbg target.exe
 - 確認文件行數落在 110-160 行之間
 
 ---
-上一課：[R208 VMProtect / Themida 原理與對抗思路](../lesson8.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R210 待定](../lesson10.md)
+上一課：[R208 VMProtect / Themida 原理與對抗思路](lesson8.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R210 待定](lesson10.md)

@@ -113,4 +113,4 @@ UART 與 JTAG 僅介紹概念與連線思路，不進行實體操作示範：
 - 確認文件行數落在 110-160 行之間
 
 ---
-上一課：[R204 記憶體管理與 page table 概念](../lesson4.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R206 ARM/MIPS 韌體逆向（Ghidra 處理器設定）](../lesson6.md)
+上一課：[R204 記憶體管理與 page table 概念](lesson4.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R206 ARM/MIPS 韌體逆向（Ghidra 處理器設定）](lesson6.md)
