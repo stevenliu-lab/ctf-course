@@ -46,4 +46,4 @@ F=Forensics、M=Misc；百位數是套（1=中階、2=進階、3=專家），後
 
 ## 授權
 
-MITNC-1.0，見 [LICENSE](LICENSE)。
+GPL-3.0，見 [LICENSE](LICENSE)。
