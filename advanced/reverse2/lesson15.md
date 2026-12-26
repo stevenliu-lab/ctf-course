@@ -114,6 +114,13 @@ afl-qemu-trace -o trace_out ./closed_source_binary seed.bin
 - 作業 1-5 題皆已完成，且未複製其他人的答案
 - 未對真實服務、商業軟體或他人系統進行未經授權的模糊測試，所有練習皆使用自己編譯或公開 CTF 題目
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：fuzzing 賽題。拆解切入：harness 品質決定一切：輸入格式、覆蓋率回饋、字典，先讓 fuzzer 跑得動再談挖洞。
+配套練習在 ctf-labs 的 `r215/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R214](lesson14.md) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一套：專家 Reverse →](../reverse-r3.html)

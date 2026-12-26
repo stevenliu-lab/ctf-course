@@ -108,6 +108,13 @@ print base64.b64decode(data)
 - 已用 Ghidra 或 GDB 找出 main 與可疑函式，並記錄位址與控制流關係
 - 所有練習僅限公開 CTF 挑戰題或自己編譯的無害練習檔，未碰觸真實惡意樣本或商業軟體
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：FLARE-On 後段綜合題。拆解切入：先排題目層次：外殼、變換、比對各一層，一層一層拆，不要同時打全部。
+配套練習在 ctf-labs 的 `r220/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R219](lesson19.md) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一課 R221](lesson21.md)

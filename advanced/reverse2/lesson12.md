@@ -106,6 +106,13 @@ lldb ./practice_macho_demo
 - 作業 3-5 題皆已完成，且未複製其他人的答案
 - 未嘗試繞過 macOS 商業軟體的簽名或安全機制，所有練習皆使用自己編譯或公開 CTF 題目
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：macOS 逆向題。拆解切入：Mach-O 先看 load commands 與 Objective-C/Swift metadata，工具鏈與 ELF 不同但流程一樣：定位比對段。
+配套練習在 ctf-labs 的 `r212/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R211](lesson11.md) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一課 R213](lesson13.md)

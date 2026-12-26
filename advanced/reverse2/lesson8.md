@@ -97,5 +97,12 @@ x64dbg target.exe
 - 確認導覽列連結正確指向上一課 R207 與下一課 R209
 - 確認文件行數落在 110-160 行之間
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：FLARE-On 後段的 VM 保護題。拆解切入：不要硬讀 VM handler 全集，先找 bytecode 入口與 handler 表，把指令集還原成自己的小直譯器。
+配套練習在 ctf-labs 的 `r208/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 上一課：[R207 IoT 裝置攻擊面（web 介面、更新機制）](lesson7.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R209 反作弊系統怎麼運作（EAC/BattlEye 概念）](lesson9.md)

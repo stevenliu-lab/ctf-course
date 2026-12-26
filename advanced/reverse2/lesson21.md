@@ -142,6 +142,13 @@ with open("extracted/pyz_entry.pyc", "wb") as f:
 - 已用 dis 反組譯 entry .pyc，找出 is_safe 與 is_single 指令序列並說明回傳值判斷
 - 所有練習僅限自己有權分析的無害程式，在隔離環境執行，未連接真實驗證伺服器
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：PyInstaller 連網驗證題。拆解切入：解包找 entry 與驗證邏輯，分清本地檢查與伺服器回應，只分析自己有權的程式。
+配套練習在 ctf-labs 的 `r221/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R220](lesson20.md) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一套：專家 Reverse →](../reverse-r3.html)

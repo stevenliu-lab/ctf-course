@@ -168,7 +168,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div id="progress-fill" class="h-full bg-primary rounded-full" style="width:0"></div>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
-            <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg" id="progress-text">已完成 0 / 139 堂課</span>
+            <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg" id="progress-text">已完成 0 / 140 堂課</span>
             <span class="font-body text-body-md text-outline" data-design-text-token="body-md">登入後自動同步</span>
           </div>
         </div>
@@ -356,9 +356,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 
-<script type="module" src="assets/js/progress.js?v=20261224j"></script>
+<script type="module" src="assets/js/progress.js?v=20261226a"></script>
 <script>
-(function(){var total=139;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
+(function(){var total=140;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
 </script>
 <script>
 (function(){var ta=document.getElementById("otw-notes"),st=document.getElementById("otw-status");if(!ta)return;

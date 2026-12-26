@@ -106,5 +106,12 @@ print(f"page present: {bool(entry & (1 << 63))}")
 - 確認導覽列連結正確指向上一課 R203 與下一課 R205
 - 確認文件行數落在 110-160 行之間
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：pwn 進階題的 page table 題。拆解切入：先算虛擬位址怎麼拆成各級索引，再看題目改了哪一級的權限位元，flag 常藏在被改映射的那頁。
+配套練習在 ctf-labs 的 `r204/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 上一課：[R203 系統呼叫與 syscall table 怎麼看](lesson3.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R205 韌體提取（binwalk 深入、UART/JTAG 概念）](lesson5.md)

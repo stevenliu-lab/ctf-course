@@ -106,6 +106,13 @@ ltrace -e '*mprotect*|*memcpy*|*memset*' ./practice_integrity_demo
 - 作業 3-5 題皆已完成，且未複製其他人的答案
 - 未嘗試繞過任何商業軟體的授權，所有練習皆使用自己編譯或公開 CTF 題目
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：完整性檢查 / 自修改碼題。拆解切入：先找 checksum 檢查與自修改的寫入點，patch 前先想怎麼讓檢查看到原始值。
+配套練習在 ctf-labs 的 `r211/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R210](lesson10.md) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一課 R212](lesson12.md)

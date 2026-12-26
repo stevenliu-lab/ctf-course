@@ -107,5 +107,12 @@ Procmon：設定過濾器只顯示與 MyDriver 相關的檔案與註冊表操作
 - 確認導覽列連結正確指向上一課與下一課
 - 確認文件行數落在 110-160 行之間
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：FLARE-On / 惡意程式分析賽的 driver 題。拆解切入：先找 DriverEntry 與 MajorFunction 表，確認它攔哪類 IRP，再追 device 名稱與 IOCTL 碼；不要先讀全部函式。
+配套練習在 ctf-labs 的 `r201/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 上一課：中階 Reverse 目錄 ../reverse-r1.html | 回目錄：../reverse-r2.html | 下一課：R202

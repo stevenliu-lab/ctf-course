@@ -110,5 +110,12 @@ binwalk -e firmware.bin
 - 確認導覽列連結正確指向上一課 R206 與下一課 R208
 - 確認文件行數落在 110-160 行之間
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：IoT 攻擊面題（更新機制/web 介面）。拆解切入：先畫攻擊面：web 介面、更新包簽章、寫死帳密、debug 服務，哪個沒驗證就從哪個進。
+配套練習在 ctf-labs 的 `r207/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 上一課：[R206 ARM/MIPS 韌體逆向（Ghidra 處理器設定）](lesson6.md) | 回目錄：[進階 Reverse 目錄](../reverse-r2.html) | 下一課：[R208 VMProtect / Themida 原理與對抗思路](lesson8.md)

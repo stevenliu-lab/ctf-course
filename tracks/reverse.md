@@ -17,6 +17,16 @@ title: "Reverse 逆向工程"
 <li><a href="../lessons/unit7-lesson7.html">Lesson 36：加密 exe 實戰（連網驗證怎麼看）</a></li>
 </ul></details>
 
+## 架構分組（照 Hello-CTF 目錄方式編）
+
+- **環境工具**：Ghidra、x64dbg、gdb、Frida、jadx/apktool（Lesson 32–34、R114、R124、R127–R128）。
+- **專題**：組合語言與檔案格式（Lesson 30–32、R101–R110）、加殼混淆（R111–R121）、
+  Windows（R122–R125）、Android（R126–R129）、kernel／韌體／IoT（R201–R207）、
+  強保護對抗（R208–R211）、其他平台（R212–R214）。
+- **進階**：漏洞挖掘配合逆向（R215–R217）、專家研究地圖（R301–R312）。
+- **實戰**：crackme 與加密 exe（Lesson 35–36）、惡意程式與 IOC（R125、R131、R133–R134）、
+  中階賽題專題（R135）、進階每課後賽題拆解＋ctf-labs 材料包、FLARE-On 綜合（R220）。
+
 ## 之後路線
 
 目前全課程最完整的一條線，四套都有：基礎 Lesson 30-36 → [中階 R101-R134（34 課，已完成）](../advanced/reverse-r1.html) → [進階 R201-R221（21 課，已完成）](../advanced/reverse-r2.html) → [專家 R301-R312（12 課，已完成）](../advanced/reverse-r3.html)。

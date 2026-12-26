@@ -60,6 +60,10 @@ title: "中階 Reverse（R1xx）課程目錄"
 - [R133：惡意文件與腳本分析](reverse/lesson33.html)
 - [R134：IOC 萃取與行為監控](reverse/lesson34.html)
 
+## 階段八：賽題專題（獨立課）
+
+- [R135：中階賽題專題：從題目到 writeup](reverse/lesson35.html)
+
 ---
 
 [回課程結構](../STRUCTURE.html) | [回課程目錄](../index.html)

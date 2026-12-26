@@ -106,6 +106,13 @@ frida-trace -i "objc_msgSend" -F PracticeApp
 - 作業 1-5 題皆已完成，且未複製其他人的答案
 - 未嘗試砸殼、重簽名或安裝商業 iOS app，所有練習皆使用自己編譯或公開 CTF 題目
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：iOS app 逆向題。拆解切入：先看 Info.plist、entitlements 與主執行檔，賽題常把檢查放在本地、把 key 藏在資源檔。
+配套練習在 ctf-labs 的 `r213/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 
 [上一課 R212](../reverse-r1.html) | [回進階 Reverse 目錄](../reverse-r2.html) | [下一課 R214](lesson14.md)

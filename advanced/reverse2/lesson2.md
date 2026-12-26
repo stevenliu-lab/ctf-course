@@ -107,5 +107,12 @@ cat /sys/kernel/debug/tracing/trace_pipe
 - 確認導覽列連結正確指向上一課與下一課
 - 確認文件行數落在 110-160 行之間
 
+
+### 賽題拆解（進階附錄）
+
+這課對應的真實賽題型態：kernel pwn 入門賽的 module 題。拆解切入：先看 module_init 註冊了什麼裝置與 ioctl handler，逆向重點是使用者可控輸入進 kernel 的那條路。
+配套練習在 ctf-labs 的 `r202/` 資料夾（README 看任務、challenge.py 是題目、
+solution.md 做完再看）。先自己拆，卡住再對照本課概念，不要先看解答。
+
 ---
 上一課：R201 | 回目錄：../reverse-r2.html | 下一課：R203

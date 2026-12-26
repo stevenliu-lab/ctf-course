@@ -29,14 +29,22 @@ if (!window.__ctfProgressLoaded) {
     path.replace(/^\/ctf-course\//, "/").replace(/^\//, "").replace(/\.html$/, "").replace(/\/$/, "") || "index";
 
   const currentId = lessonIdFromPath(location.pathname);
-  const isLessonPage = /^(lessons\/|intro\/lesson|advanced\/reverse2?\/lesson)/.test(currentId);
+  const isLessonPage = /^(lessons\/|intro\/lesson|advanced\/reverse[23]?\/lesson)/.test(currentId);
+  const isExpertPage = /^advanced\/reverse3\/lesson/.test(currentId);
+  const isAdvancedPage = /^advanced\/reverse2\/lesson/.test(currentId);
 
   if (isLessonPage) {
-    const chars = (document.querySelector(".post-content")?.innerText || "").length;
-    const mins = Math.min(90, Math.max(15, Math.round(chars / 350 / 5) * 5));
     const meta = document.createElement("p");
     meta.className = "lesson-meta";
-    meta.textContent = `⏱ 預估學習時間：約 ${mins} 分鐘（含作業）`;
+    if (isExpertPage) {
+      meta.textContent = "⏱ 預估閱讀時間：約 15–20 分鐘（專家套先看地圖，實作另外排）";
+    } else if (isAdvancedPage) {
+      meta.textContent = "⏱ 預估學習時間：約 1.5–2 小時（含作業與 lab）";
+    } else {
+      const chars = (document.querySelector(".post-content")?.innerText || "").length;
+      const mins = Math.min(90, Math.max(15, Math.round(chars / 350 / 5) * 5));
+      meta.textContent = `⏱ 預估學習時間：約 ${mins} 分鐘（含作業）`;
+    }
     document.querySelector(".lesson-title")?.after(meta);
   }
 
@@ -202,6 +210,52 @@ if (!window.__ctfProgressLoaded) {
     }
   }
 
+  // ---- 作業清單可勾選（存本機，登入後同步 Firestore homework 欄位）----
+  const HW_KEY = "ctf-course-homework";
+  let homework = {};
+  try { homework = JSON.parse(localStorage.getItem(HW_KEY) || "{}"); } catch { homework = {}; }
+  const hwBoxes = [];
+  if (isLessonPage) {
+    const content = document.querySelector(".post-content");
+    const hwHead = [...content.querySelectorAll("h3")].find((h) => h.textContent.includes("作業"));
+    const card = hwHead?.closest(".lesson-card") || hwHead?.parentNode;
+    if (card) {
+      const items = [...card.querySelectorAll("ol > li, ul > li")].filter((li) => !li.closest("details"));
+      items.forEach((li, idx) => {
+        const box = document.createElement("input");
+        box.type = "checkbox";
+        box.style.cssText = "transform:scale(1.3);margin-right:8px;cursor:pointer";
+        box.checked = !!(homework[currentId] && homework[currentId][idx]);
+        if (box.checked) li.style.opacity = "0.55";
+        box.onchange = async () => {
+          homework[currentId] = homework[currentId] || {};
+          if (box.checked) homework[currentId][idx] = true; else delete homework[currentId][idx];
+          li.style.opacity = box.checked ? "0.55" : "";
+          localStorage.setItem(HW_KEY, JSON.stringify(homework));
+          if (user) {
+            try { await setDoc(doc(db, "users", user.uid), { homework: { [currentId]: homework[currentId] } }, { merge: true }); }
+            catch { console.warn("作業勾選同步失敗，已存本機"); }
+          }
+        };
+        li.prepend(box);
+        hwBoxes.push({ box, li, idx });
+      });
+      if (items.length) {
+        const note = document.createElement("p");
+        note.className = "quiz-explain";
+        note.textContent = "作業每一項做完就勾起來，進度會存本機，登入後同步。";
+        hwHead.after(note);
+      }
+    }
+  }
+  window.__refreshHomework = () => {
+    try { homework = JSON.parse(localStorage.getItem(HW_KEY) || "{}"); } catch {}
+    hwBoxes.forEach(({ box, li, idx }) => {
+      box.checked = !!(homework[currentId] && homework[currentId][idx]);
+      li.style.opacity = box.checked ? "0.55" : "";
+    });
+  };
+
   // ---- 課末測驗框 ----
   if (isLessonPage) {
     const quizId = currentId.replaceAll("/", "-");
@@ -299,6 +353,14 @@ if (!window.__ctfProgressLoaded) {
         }
         const remoteTok = snap.exists() ? (snap.data().otwTokens || {}) : {};
         if (Object.keys(remoteTok).length) { const lt = JSON.parse(localStorage.getItem("ctf-course-otw-tokens") || "{}"); localStorage.setItem("ctf-course-otw-tokens", JSON.stringify({ ...remoteTok, ...lt })); window.__loadTok?.(); }
+        const remoteHw = snap.exists() ? (snap.data().homework || {}) : {};
+        if (Object.keys(remoteHw).length) {
+          const localHw = JSON.parse(localStorage.getItem("ctf-course-homework") || "{}");
+          const mergedHw = { ...remoteHw };
+          Object.keys(localHw).forEach((k) => { mergedHw[k] = { ...(remoteHw[k] || {}), ...localHw[k] }; });
+          localStorage.setItem("ctf-course-homework", JSON.stringify(mergedHw));
+          window.__refreshHomework?.();
+        }
         const remoteOtw = snap.exists() ? (snap.data().otw || "") : "";
         if (remoteOtw && !localStorage.getItem("ctf-course-otw")) localStorage.setItem("ctf-course-otw", remoteOtw);
         window.__ctfSyncOtw = (v) => { if (user) setDoc(doc(db, "users", user.uid), { otw: v }, { merge: true }).catch(() => {}); };

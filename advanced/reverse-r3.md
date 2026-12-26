@@ -30,6 +30,13 @@ title: "專家 Reverse（R3xx）課程目錄"
 - [R311：負責任揭露與寫研究報告](reverse3/lesson11.html)
 - [R312：專家綜合挑戰（真實目標完整研究）](reverse3/lesson12.html)
 
+## 賽題方向（專家套只給方向，不附拆解）
+
+- FLARE-On 後段題（第 8 題之後）：強保護、VM、自訂加密，練的是耐心與工具自製。
+- DEF CON CTF 決賽的 reverse 題：常與 pwn 混合，先逆出協定再打利用。
+- Google CTF / HITCON CTF 的 hard reverse：題型新，靠的是自己建分析工具。
+- 方向原則：先選一題、寫下你缺哪個工具或知識，補完再回來，不要先看 writeup。
+
 ---
 
 [回課程結構](../STRUCTURE.html) | [回課程目錄](../index.html)

@@ -38,7 +38,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 程度對照：picoCTF Medium、OSCP 入門 / eCPPT 程度。
 官方對照：SANS FOR610（Reverse）、PortSwigger Academy 進階（Web）。
 
-- Reverse：R101-R134（34 課：組合語言 →
+- Reverse：R101-R135（35 課，含 R135 中階賽題專題獨立課：組合語言 →
   靜態/動態分析 → 加殼混淆 → Windows → Android → 綜合實戰 →
   惡意文件與腳本 → IOC 與行為監控）
 - Web（W1xx，規劃中）：邏輯漏洞、繞 WAF、漏洞鏈、SSRF/XXE/反序列化深入
@@ -52,7 +52,7 @@ F=Forensics、M=Misc；百位數是套：1=中階、2=進階、3=專家
 程度對照：picoCTF Hard、OSED / OSEE 程度。
 
 - Reverse：R201-R221（21 課：kernel/driver、韌體與
-  IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘、連網驗證實戰）
+  IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘、連網驗證實戰；每課後附賽題拆解方向，lab 材料包在 ctf-labs repo）
 - Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊
 - Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念
 - Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念

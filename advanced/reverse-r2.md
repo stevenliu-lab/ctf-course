@@ -4,7 +4,7 @@ title: "進階 Reverse（R2xx）課程目錄"
 ---
 
 進階套 Reverse：中階（R1xx）讀完再來。程度對照 OSED / OSEE。
-代號 R201 起，共 21 課已完成。
+代號 R201 起，共 21 課已完成。每課後附賽題拆解方向，配套 lab 材料包在 [ctf-labs](https://github.com/zelythur-lab/ctf-labs)（r201–r221 一課一資料夾）。
 
 ## 階段一：作業系統底層
 
